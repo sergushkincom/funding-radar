@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "companies": {
   "n8n": {
    "roles": {
@@ -123,7 +123,7 @@
      "other": 60
     },
     "source": "ashby",
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -268,6 +268,18 @@
        "data": 0,
        "other": 60
       }
+     },
+     {
+      "date": "2026-11-29",
+      "total": 77,
+      "design": 3,
+      "counts": {
+       "design": 3,
+       "engineering": 8,
+       "product": 6,
+       "data": 0,
+       "other": 60
+      }
      }
     ]
    },
@@ -289,15 +301,15 @@
      "tag": "other"
     },
     {
-     "title": "Build What’s Next: n8n Enterprise Night",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMWRSZDk0UVNmRWJ3Z1gyYncwbE5jbEVYeXZ1Mi0zMkdLcUppS1RtUDFGYlJRN0paUGp1Z0xVd0V3dERuSEFIYk94emxacjk4VzlReG1Bcmg2OXNhWF9sZVBlemUtVTQ3TUhmcGg3cDBDcWtjaUsxNnFMb1VjM2xRbVFPMDhYQzFRVU5QQjZSZnY1dnRRMHF1OGRYZzhXMzJMbGYzYjF6QVpoeElzWFFr?oc=5",
-     "source": "Superpower Daily",
-     "sourceUrl": "https://superpowerdaily.com",
+     "title": "How to use n8n WordPress note to create posts",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CdlItR3hXQ1RLSkpDUjFIcVBDd1FsV3RnSnRWMHF6bFVtVUpTWFNJMnFPOWlqamJ1U054a1RDTzVDYmJqeS1UVUMtNDdpeEJ0aFJISnE3elFGNXJhbzRicnZhYW5vMFJTUTlkLWd2TFdlemdObG4wT0V3?oc=5",
+     "source": "Hostinger",
+     "sourceUrl": "https://www.hostinger.com",
      "date": "2026-11-24",
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Synthesia": {
    "roles": {
@@ -349,7 +361,7 @@
      "other": 17
     },
     "source": "ashby",
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -494,10 +506,30 @@
        "data": 0,
        "other": 17
       }
+     },
+     {
+      "date": "2026-11-29",
+      "total": 22,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 2,
+       "product": 2,
+       "data": 0,
+       "other": 17
+      }
      }
     ]
    },
    "news": [
+    {
+     "title": "Best Synthesia alternatives in 2026",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOG9jSVhfalViaWJ3QjlNbXpIQ0JwM3JRREc4Uk5RcWFPb1Zadm5zLVdUbWJaZkYwck1FRGtPcTBMbmFybDJWR0V2bEhiRU15ZDA2M0dZNTFXYWQxc1RNVGs2ejN0Q3pUWWlrTkd6UC1YQmpCZjNmUEJxWTV6OFdzbW5PRnNfYUhUZXJN?oc=5",
+     "source": "iTWire",
+     "sourceUrl": "https://itwire.com",
+     "date": "2026-11-23",
+     "tag": "other"
+    },
     {
      "title": "Synthesia: AI Video Avatars, US$4bn Value & the Fortune 100",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUk9KOWFydzVVQkdaeDAyb0tvVkVkMU9SWDVhNTlZY0w4MXVYNVc1NjctWEozRlVHcWw2V19qTVc0RThWX0tpYnJKT3JoWHQ3TkJoSEVQMkl5NU1qMElFVnFIUkRyYjNjaUFCeEs1RzZfNTlySGlQV1EyTjA2dHJBN1pBYTZUNFFwZlpV?oc=5",
@@ -507,23 +539,15 @@
      "tag": "other"
     },
     {
-     "title": "I took on Synthesia’s AI-generated employee — and failed",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLWFiV3F2aVh4RWUwRk02alRXaVVZMlZCdENmdzZESEFKRDNFRU1jMXJNOVYyYzNlendEdzNNbklHLWlxNFMxV1NIUjloa2lqWFN3UVlQZ29pLXN3QTVic2Jxb3VEMHZ5SGVnQ3dxUnptOEZyZTJfS254blBnVGlqUWFTc3NqMHRSemU5TmwyQUU2STVuclpUS25nMncwZTY3MzhsQ01VSnBrZUlVNmtteDBNdENvYzJYZnFj?oc=5",
-     "source": "The Times",
-     "sourceUrl": "https://www.thetimes.com",
-     "date": "2026-10-09",
-     "tag": "other"
-    },
-    {
-     "title": "AI Platform Synthesia Moves HQ to 50K SF at GFP’s 675 Avenue of the Americas",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb3VycFFIRGFaQ0FiVDJuelppa09zUmFlYmw4UTA1a2J3VkVGeVQtalM2U2Y1TkNNdWlLLThvTXRkd0JuUTdoQkhmZ1dsbzFDdk5LSG9FekV2blVzal9kNWpzNlVRS0xhSDJETjBybmZ1eHdWS0N6elhqOGc0YmoycXFWOTQ1NXBzUlFxZ0hfWQ?oc=5",
-     "source": "Commercial Observer",
-     "sourceUrl": "https://commercialobserver.com",
-     "date": "2026-10-08",
+     "title": "BK Synthesia Pardubice vs SK Zabovresky scores & predictions",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNzlSWXpBOFRzOTh0Q19PNlZwN19hU05KTXg0NkRJM3IyOHlFRmNTTlpUdEZFZGNncTllV2R2cEIyY2I3cW9qdmY1NGxVN3MxWTlyWEI0N25VLUx6UnM0bTZVU2huUUtFTHhFSndxclIwOE1GSmdBS1M5YVl6ZUlfbzdxalVyTWFUZHBKY3NsOFNVcDA?oc=5",
+     "source": "Sofascore",
+     "sourceUrl": "https://www.sofascore.com",
+     "date": "2026-11-20",
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Parloa": {
    "roles": {
@@ -593,7 +617,7 @@
      "other": 31
     },
     "source": "ashby",
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -738,6 +762,18 @@
        "data": 0,
        "other": 31
       }
+     },
+     {
+      "date": "2026-11-29",
+      "total": 39,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 6,
+       "product": 1,
+       "data": 0,
+       "other": 31
+      }
      }
     ]
    },
@@ -767,7 +803,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Lovable": {
    "roles": {
@@ -1036,7 +1072,7 @@
      "other": 37
     },
     "source": "ashby",
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -1181,36 +1217,48 @@
        "data": 9,
        "other": 37
       }
+     },
+     {
+      "date": "2026-11-29",
+      "total": 78,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 26,
+       "product": 4,
+       "data": 9,
+       "other": 37
+      }
      }
     ]
    },
    "news": [
     {
-     "title": "Apps built on Lovable AI expose passport details and 200,000 chat messages",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQejVUc0Q4SWhQUG8yRGpNNVowTzNzU0djaklrWW9FV3lWSGVCYlZDUzMwVFVlaWRoVm5LYXNGLUFXY2VkUWJSNEtsVk5wZHV6TGtRMUszNEhYZ0c3OXJLblZ2UkJhem5GYzI1VHNJUUZrc1lYbUw4T1V4RnNDVVdkTQ?oc=5",
-     "source": "Cybernews",
-     "sourceUrl": "https://cybernews.com",
-     "date": "2026-11-04",
+     "title": "Anton Osika: Lovable users now build whole companies, not just apps",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNzVhck5rcFBrS3JaaFp4cUpuN00tZm0yOXpzS2J2cGJxY2Y0OEZpZlF6Z1pzVE5XNTFhcXdpNnFTOXl0VkJRWWZVTlAtN0ZNdktXU2xlMGpXelkzcmFCMld4NUpsUkdKZWRkQ1RIUzZ0VTNHZVVEUkpFRkRoaVJENDQ2M0VXNmRDcE9SSEo2Y2RmQjJ2aXJhRURNblpYT2Rm?oc=5",
+     "source": "Dealroom",
+     "sourceUrl": "https://app.dealroom.co",
+     "date": "2026-11-25",
      "tag": "other"
     },
     {
-     "title": "Lovable CEO says AI is collapsing barriers to starting a business",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vNnZOQkp5TkdYeWxiWTQyUDgyX0lIemJCbFc5VXEzMTdsckt3MmtVM1ZydFNYNUVOTDRrTVdLMGdCNGl1M05zMEJpR1Z3QUpVMWV6NURoSnpOcmwwNTczYV9BUUFpMnA4Ym5OWjZFWVBxekpVM2tVag?oc=5",
-     "source": "CNBC",
-     "sourceUrl": "https://www.cnbc.com",
-     "date": "2026-11-03",
+     "title": "Lovable AI, what it is and how credits work",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeVpFSC1FYVh2V2NuOVcxV0gyVDRubFgzNnNrNHN2YnlXdm1sMnlxSlRmbjdLV3M1TGRMTFNXdldjRnd1Vi1yX29PRjhtSkxBcFV6YzJSeWgwanhYR3pISHY5WERsUFpGS29nSXRmcThyeFR0RlJUZjBFWGVzZnRJeVJ5R2hnT1EzZFgwaHFPcFl3Rllsb2QzNA?oc=5",
+     "source": "Pasquale Pillitteri",
+     "sourceUrl": "https://pasqualepillitteri.it",
+     "date": "2026-11-25",
      "tag": "other"
     },
     {
-     "title": "Lovable: Europe’s Vibe Coding Platform Crosses US$600m ARR",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdHo0VVpjaXNwUlJab0VuMTc1TDdEQU9nZ0t4YnVkdVRjbjNYT3NNVkljMGFUcGo0TVV4anRmOVdaNDdaeWoyN2cyN2dLYXN0MXlBS3VMamkyNDg0aEQ3SHFieHFDTVZBd28yZGdRb3NibHpMMzZocWFtNm1EV1VrZ0ZGb19qenJQR3QyNg?oc=5",
-     "source": "AI Magazine",
-     "sourceUrl": "https://aimagazine.com",
-     "date": "2026-10-29",
+     "title": "Lovable at Two: 70M Projects Signal AI-Native Development Goes Mainstream",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZm1sMFJUbGVlQUl0OGZmOHc0Mm0zeFgyaTZGZXkwQlJsd1MwMVRSVEhqSVdCbmdUUjRaWUZRaFR6czZBeHkxWlZNSWdZSDk2VHZKanZ0eFpiVDg0UjB3eFFoSjhSWjFGNmJwb2FucmRSa0FVMUtFREhHdmctc095c2g3ZG1OejRhb0NjNTlKZzFlSjZlNDRnZHBRX3ZVWFMwbXloTzhjNWlEN1E?oc=5",
+     "source": "The Futurum Group",
+     "sourceUrl": "https://futurumgroup.com",
+     "date": "2026-11-20",
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Moss": {
    "roles": {
@@ -1267,7 +1315,7 @@
      "other": 28
     },
     "source": "ashby",
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -1412,11 +1460,23 @@
        "data": 0,
        "other": 28
       }
+     },
+     {
+      "date": "2026-11-29",
+      "total": 34,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 0,
+       "other": 28
+      }
      }
     ]
    },
    "news": [],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Langdock": {
    "roles": {
@@ -1479,7 +1539,7 @@
      "other": 5
     },
     "source": "ashby",
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -1624,6 +1684,18 @@
        "data": 0,
        "other": 5
       }
+     },
+     {
+      "date": "2026-11-29",
+      "total": 12,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 6,
+       "product": 0,
+       "data": 0,
+       "other": 5
+      }
      }
     ]
    },
@@ -1653,7 +1725,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Pennylane": {
    "roles": {
@@ -1754,7 +1826,7 @@
      "other": 193
     },
     "source": "ashby",
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -1899,6 +1971,18 @@
        "data": 3,
        "other": 193
       }
+     },
+     {
+      "date": "2026-11-29",
+      "total": 206,
+      "design": 3,
+      "counts": {
+       "design": 3,
+       "engineering": 5,
+       "product": 2,
+       "data": 3,
+       "other": 193
+      }
      }
     ]
    },
@@ -1928,7 +2012,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Skalar": {
    "roles": {
@@ -1980,7 +2064,7 @@
      "other": 9
     },
     "source": "ashby",
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -2125,6 +2209,18 @@
        "data": 2,
        "other": 9
       }
+     },
+     {
+      "date": "2026-11-29",
+      "total": 14,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 2,
+       "product": 0,
+       "data": 2,
+       "other": 9
+      }
      }
     ]
    },
@@ -2154,7 +2250,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Avelios Medical": {
    "roles": {
@@ -2273,7 +2369,7 @@
      "other": 34
     },
     "source": "ashby",
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -2418,6 +2514,18 @@
        "data": 2,
        "other": 34
       }
+     },
+     {
+      "date": "2026-11-29",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 9,
+       "product": 4,
+       "data": 2,
+       "other": 34
+      }
      }
     ]
    },
@@ -2447,7 +2555,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "1KOMMA5°": {
    "roles": {
@@ -2606,7 +2714,7 @@
      "other": 328
     },
     "source": "personio",
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -2751,6 +2859,18 @@
        "data": 0,
        "other": 328
       }
+     },
+     {
+      "date": "2026-11-29",
+      "total": 351,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 14,
+       "product": 9,
+       "data": 0,
+       "other": 328
+      }
      }
     ]
    },
@@ -2780,7 +2900,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Sereact": {
    "roles": {
@@ -2827,7 +2947,7 @@
      "other": 44
     },
     "source": "ashby",
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -2972,6 +3092,18 @@
        "data": 1,
        "other": 44
       }
+     },
+     {
+      "date": "2026-11-29",
+      "total": 48,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 1,
+       "product": 1,
+       "data": 1,
+       "other": 44
+      }
      }
     ]
    },
@@ -3001,7 +3133,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Lio": {
    "news": [
@@ -3030,7 +3162,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Tendos": {
    "news": [
@@ -3043,7 +3175,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Atira": {
    "news": [
@@ -3072,7 +3204,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "ClearOps": {
    "news": [
@@ -3101,7 +3233,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Causa Prima": {
    "news": [
@@ -3130,7 +3262,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Lanes & Planes": {
    "news": [
@@ -3159,7 +3291,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Secfix": {
    "news": [
@@ -3172,6 +3304,14 @@
      "tag": "funding"
     },
     {
+     "title": "Secfix raises $12M to cut compliance work 90% for European SMBs",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0tqTmYtWHJpV3JldEs3OG51czJNbk9hVy1INWI2cWNmVXZGMkxZS25NbEdsODItYW9hdDk5VU5jN2RGd29DTU5sWHJPdERPdm1mbjBScXFKSUZfMVoyTDM4bG1iS0I2Z09TTlQ3ZW0wSnc1X2U2S1p4TEFtQkdDNno2YUdXN0FCXzBMWTFENnJnTEhK?oc=5",
+     "source": "Tech Funding News",
+     "sourceUrl": "https://techfundingnews.com",
+     "date": "2026-02-25",
+     "tag": "funding"
+    },
+    {
      "title": "Secfix raises $12M Series A to build end-to-end security compliance platform",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcU13bHVkVlJFTk9RVXJfLXV2SDRLM0h2bENIQXFrUzgyQThkbXBEaExTbnVGeWhaZVZWUl9yR0FuNjVocU1xQTl6eXhfaEVzTUM3YzNOalNhUmpJWlR1V0pMVXpTX09Hei1HSDFPNTRHNVhuTlhIMU1DQUk1TkJOUHBQWDNJNUpKMHZQNkhmNEhJaUQzd1NZb0t5NTlieFUzdlN0UVF3?oc=5",
      "source": "Tech.eu",
@@ -3180,7 +3320,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Voiceline": {
    "roles": {
@@ -3191,7 +3331,7 @@
     "history": []
    },
    "news": [],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Sinpex": {
    "news": [
@@ -3220,7 +3360,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Rencore": {
    "news": [
@@ -3231,17 +3371,9 @@
      "sourceUrl": "https://technologyreseller.uk",
      "date": "2026-11-20",
      "tag": "launch"
-    },
-    {
-     "title": "Rencore Launches New Multi-AI Governance Functionality",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSUV6ckt4N2Y0TXJsbm1HeVBnUnFiejN6UGZYc1JkRURXQjJnT3lyU3FJUE4tVEg5VVhXbHpOcF94cXRKRlFMeG5xVlVYS091ZjdaQVMwWU91bjBlcV91LVFBeTcyZnFic016Y3lEeENucmFnMVBSOUp4aTRTR1NndjdvTDZJRklHOTJvRDdXM21WV2JxNnAxUGtRV0xuLUVvVmQ5d1Rfak1tVGRLcDE4?oc=5",
-     "source": "PR Newswire",
-     "sourceUrl": "https://www.prnewswire.com",
-     "date": "2026-10-07",
-     "tag": "launch"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Elevatry": {
    "news": [
@@ -3270,7 +3402,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Interloom": {
    "news": [
@@ -3291,40 +3423,40 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Finn": {
    "news": [],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "NavVis": {
    "news": [
     {
-     "title": "NavVis introduces agile handheld capture device for reliable as-built data at scale",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGpCOXM1WHVQaDdzdUxCZ0tZZ0hEbHF5QnFwU0t1ckdFa2RPcVdKeEM4Rm5EMjFKZGd4S1d6eGY0RDd2ZUxFaV9iNzZVNzJ2bHd5c1VJdmNKdnhnaVRhMU5vWU54NWxlNW45UV9nZGgwOW1HVjdoUFFmZDh4aG12eFRiRHhoUy1hcFJ0d2lIWkhSYkFEWTZGOTJVTVFkM1JKeGNwQ0cyNFVBdExudzExaXZvQlA5SnZ6Wk9aSHAzTQ?oc=5",
-     "source": "GIM International",
-     "sourceUrl": "https://www.gim-international.com",
-     "date": "2026-09-10",
-     "tag": "launch"
+     "title": "NavVis - Mapping the Built World",
+     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1EeFBJOFp0NnU5SmEwS1dIc2s5ZGlPbXRBZVd5Z3FueDAxRHJCbTM0QS0zVnlXd0I3TTFnd0w4MA?oc=5",
+     "source": "yespress.io",
+     "sourceUrl": "https://yespress.io",
+     "date": "2026-11-15",
+     "tag": "other"
     },
     {
-     "title": "NavVis Raises $85M to Own the Spatial Data Layer for Physical AI",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aVExLN3RKRnlQS0treHdYeXdWcW45WHF6X3ZLTHpCZEtfZHJVUFdXYl9GNHd2ZGVWNHZaUHhkQ251aF9ZblFkUEFwSmJkLWhhU3NMTWdLTndJTDR0SjlUY0xzMVJhbWtmbGtYa2sxc0xYdkVWUHN3?oc=5",
-     "source": "Geoawesome",
-     "sourceUrl": "https://geoawesome.com",
-     "date": "2026-08-15",
-     "tag": "funding"
+     "title": "Felix Reinshagen - CEO and Co-founder, NavVis",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAwUjBYanFWdkwyZzNjaEE1Q1ktbjNKeHRuczA1OHVnYTBqQW15ZVdvaTAtWlZjcUF5OVFiVjJZUEZqN2RzTWpjNllIRFQ?oc=5",
+     "source": "yespress.io",
+     "sourceUrl": "https://yespress.io",
+     "date": "2026-10-28",
+     "tag": "other"
     },
     {
-     "title": "Buildots adds laser scanning through NavVis partnership",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2pWbUVJWFRJU3A3QUJoaTNnZnZvN0MxcHRNZS1SWlE5cnd2QUpQUlZtcWdmeWxhUy1tSXRJbVNXZkdfOWtudy1vSzQzTFlSM1E2aU5DbHVIMk5EaHAxa0pBbGx6N2VIVUJuaHdZaGV4MDFmNXJSZzdDQ1MwZVhocDhxMUxjRTA?oc=5",
-     "source": "AEC Magazine",
-     "sourceUrl": "https://aecmag.com",
-     "date": "2026-08-11",
+     "title": "NavVis Announces Miami and Tampa, Florida IN TOWN Events Featuring NavVis CLX and VLX4",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeUg4cXpMN283X29ETUdnUmtxNUhtb09OcG01OWhkTnZwaTF2SmNEek1Hai00YXN2N0F2RnZ3U25TZ21BQnRjaERmNDFhUGVlS1piZjNkWG9vT1ZQTzgtaXBhVzdjNUFWanNpeXV4cklndGtzSVRjSDlzMWxjMUl2MlVOMDlkaENxS1I1M0RMaUpLajd0N0U2dWpDZ1haSzJ2dmhNTG1NX0xKOFF2OW9NVVdnVHVkRjVBQW4yc2swVVhVNHJJc1E?oc=5",
+     "source": "EIN News",
+     "sourceUrl": "https://www.einnews.com",
+     "date": "2026-09-29",
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Limehome": {
    "news": [
@@ -3353,7 +3485,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Microagi": {
    "news": [
@@ -3366,7 +3498,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Entrix": {
    "news": [
@@ -3395,7 +3527,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-11-28"
+   "newsChecked": "2026-11-29"
   },
   "Twaice": {},
   "Allo": {},
