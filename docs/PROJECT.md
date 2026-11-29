@@ -12,3 +12,4 @@ Owner: Denys Sergushkin.
 - Chance ring and factor bars draw in when a company opens. Reduced motion shows the finished score.
 - README demo and an Open Graph preview of the chart.
 - Filtering or searching the chart shrinks leaving bubbles away and pops returning ones in. The "N on the radar" count under the title rolls. Reduced motion updates both instantly.
+- Search, filters, the role and the open company stay in the link. Opening it restores that view, and anything in it that doesn't fit is ignored. Copy link copies the URL and confirms.

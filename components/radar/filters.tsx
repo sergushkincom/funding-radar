@@ -201,9 +201,9 @@ export function matches(row: TrackedRow, node: FilterNode): boolean {
     : node.rules.some((child) => matches(row, child))
 }
 
-let seq = 0
+// Stable ids: a counter in module scope drifted on the server and the filter chip hydrated with a different id.
 const rule = (path: string, operator: string, value: unknown) =>
-  createFilterRule({ id: `r${++seq}`, path: [path], operator, value })
+  createFilterRule({ id: `${path}:${operator}:${JSON.stringify(value)}`, path: [path], operator, value })
 
 /** Background companies (no round date) are only in the grid, and hidden until asked for. */
 const onRadar = () => rule("group", "is_any_of", ["apply", "check", "warm"])

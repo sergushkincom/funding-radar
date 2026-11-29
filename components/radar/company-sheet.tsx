@@ -24,6 +24,7 @@ import { Sheet, SheetContent, SheetDescription, SheetFooter, SheetHeader, SheetT
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip"
+import { CopyLink } from "@/components/radar/copy-link"
 import { StatusSelect } from "@/components/radar/status-select"
 import {
   FAMILY_VIEWS,
@@ -225,10 +226,13 @@ function Body({
   return (
     <>
       <SheetHeader className="gap-2 border-b pr-12">
-        <Badge variant="outline" className="w-fit gap-1.5">
-          <span className="size-2 rounded-full" style={{ backgroundColor: col }} />
-          {LABEL[c.group]}
-        </Badge>
+        <div className="flex items-center gap-2">
+          <Badge variant="outline" className="w-fit gap-1.5">
+            <span className="size-2 rounded-full" style={{ backgroundColor: col }} />
+            {LABEL[c.group]}
+          </Badge>
+          <CopyLink />
+        </div>
         <SheetTitle className="text-2xl">{c.name}</SheetTitle>
         <SheetDescription>
           {c.city}

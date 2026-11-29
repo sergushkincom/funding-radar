@@ -9,6 +9,8 @@ import { Card, CardAction, CardContent, CardDescription, CardHeader, CardTitle }
 import { Input } from "@/components/ui/input"
 import { CompaniesGrid } from "@/components/radar/companies-grid"
 import { CompanySheet } from "@/components/radar/company-sheet"
+import { CopyLink } from "@/components/radar/copy-link"
+import { useRadarLink } from "@/components/radar/view-url"
 import { KPI_QUERIES, PRESETS, defaultQuery, matches, type PresetId, type TrackedRow } from "@/components/radar/filters"
 import { ChanceExplainer } from "@/components/radar/chance-explainer"
 import { ChartLegend } from "@/components/radar/chart-legend"
@@ -36,6 +38,11 @@ export function RadarApp() {
   // Which roles the counts, bubbles and lists are about. The chance score is for the design profile only.
   const [family, setFamily] = React.useState<FamilyView>("designer")
   const view = FAMILY_VIEWS.find((f) => f.value === family)!
+
+  useRadarLink(
+    { search, family, company: selected, query },
+    { setSearch, setFamily, setCompany: setSelected, setQuery, setActive },
+  )
 
   const tracked = React.useMemo<TrackedRow[]>(
     () =>
@@ -99,11 +106,14 @@ export function RadarApp() {
     <div className="mx-auto flex w-full max-w-7xl flex-col gap-6 px-4 py-6 md:px-8 md:py-10">
       <header className="flex flex-col gap-6">
         <div className="flex flex-col gap-2">
-          <div className="flex items-center justify-between gap-4">
+          <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
             <p className="font-mono text-xs tracking-widest text-muted-foreground uppercase">
               Funding radar · rounds {DATA_DATE} · roles &amp; news {fmtDay(FEED.generated)}
             </p>
-            <ThemeToggle />
+            <div className="ml-auto flex items-center gap-1.5">
+              {selected ? null : <CopyLink />}
+              <ThemeToggle />
+            </div>
           </div>
           <h1 className="text-3xl font-semibold tracking-tight md:text-4xl">Who just raised, and my chances</h1>
           <p className="max-w-3xl text-muted-foreground">
