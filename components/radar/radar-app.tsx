@@ -19,6 +19,7 @@ import { RadarCount } from "@/components/radar/rolling-number"
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { BACKGROUND, DATA_DATE, JOBS, RADAR, ROWS } from "@/lib/radar"
+import { UpdatedBadge } from "@/components/radar/updated-badge"
 import { FAMILY_VIEWS, FEED, familyRoles, fmtDay, type FamilyView } from "@/lib/feed"
 import { newSince, usePreviousVisit } from "@/lib/seen"
 import { STATUSES, isDueThisWeek, useTrack, type Status } from "@/lib/track"
@@ -107,9 +108,12 @@ export function RadarApp() {
       <header className="flex flex-col gap-6">
         <div className="flex flex-col gap-2">
           <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-            <p className="font-mono text-xs tracking-widest text-muted-foreground uppercase">
-              Funding radar · rounds {DATA_DATE} · roles &amp; news {fmtDay(FEED.generated)}
-            </p>
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+              <p className="font-mono text-xs tracking-widest text-muted-foreground uppercase">
+                Funding radar · rounds {DATA_DATE}
+              </p>
+              <UpdatedBadge />
+            </div>
             <div className="ml-auto flex items-center gap-1.5">
               {selected ? null : <CopyLink />}
               <ThemeToggle />
