@@ -25,6 +25,7 @@ import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip"
 import { CopyLink } from "@/components/radar/copy-link"
+import { NewMark, useHighlightOnView } from "@/components/radar/new-mark"
 import { StatusSelect } from "@/components/radar/status-select"
 import {
   FAMILY_VIEWS,
@@ -35,8 +36,12 @@ import {
   hiringSignal,
   liveRoles,
   type FamilyView,
+  type NewsItem,
   type NewsTag,
+  type RoleLink,
 } from "@/lib/feed"
+import { addedSince, usePreviousVisit } from "@/lib/seen"
+import { cn } from "@/lib/utils"
 
 /** Long lists (All at a big company) end with a link to the careers page. */
 const ROLE_LIST_MAX = 10
@@ -62,6 +67,35 @@ export function Tbc({ children }: { children: string }) {
 
 /** The score's reasons are lowercase fragments; capitalise the first and close the sentence. */
 const sentence = (t: string) => (t ? t[0].toUpperCase() + t.slice(1) + "." : "")
+
+const rowLink =
+  "rounded-md border px-3 py-2 text-sm outline-none hover:bg-muted focus-visible:ring-3 focus-visible:ring-ring/50"
+
+function RoleRow({ role, isNew }: { role: RoleLink; isNew: boolean }) {
+  const [anchorRef, highlight] = useHighlightOnView(isNew)
+  return (
+    <li>
+      <a
+        ref={anchorRef}
+        href={role.url || undefined}
+        target="_blank"
+        rel="noreferrer"
+        data-new={isNew ? "true" : undefined}
+        className={cn("flex items-center justify-between gap-3", rowLink, highlight && "new-since")}
+      >
+        <span className="flex min-w-0 items-center gap-2">
+          {isNew && <NewMark />}
+          <span className="min-w-0">{role.title}</span>
+        </span>
+        <span className="flex shrink-0 items-center gap-1 font-mono text-[11px] text-muted-foreground">
+          <Tbc>{(role.loc || "").slice(0, 22)}</Tbc>
+          <ArrowUpRightIcon className="size-3" aria-hidden />
+          <span className="sr-only">(opens in a new tab)</span>
+        </span>
+      </a>
+    </li>
+  )
+}
 
 const RING_R = 36
 const RING_C = 2 * Math.PI * RING_R
@@ -203,11 +237,12 @@ function Body({
   family: FamilyView
 }) {
   const designView = family === "designer"
+  const since = usePreviousVisit()
   const drawKey = useDrawKey(open, c.name)
   const view = FAMILY_VIEWS.find((f) => f.value === family)!
   // The roles of the selected family; designer view falls back to the research's own role (e.g. Voiceline).
   const fam = familyRoles(c.name, family, JOBS[c.name])
-  const famList = fam ? fam.list : designView ? roles(c) : []
+  const famList: RoleLink[] = fam ? fam.list : designView ? roles(c) : []
   const shownRoles = famList.slice(0, ROLE_LIST_MAX)
   const hidden = (fam ? fam.count : famList.length) - shownRoles.length
   const col = GROUP_COLOR[c.group]
@@ -316,21 +351,7 @@ function Body({
           {shownRoles.length ? (
             <ul className="flex flex-col gap-1.5">
               {shownRoles.map((r) => (
-                <li key={r.url || r.title}>
-                  <a
-                    href={r.url || undefined}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="flex items-center justify-between gap-3 rounded-md border px-3 py-2 text-sm hover:bg-muted"
-                  >
-                    <span className="min-w-0">{r.title}</span>
-                    <span className="flex shrink-0 items-center gap-1 font-mono text-[11px] text-muted-foreground">
-                      <Tbc>{(r.loc || "").slice(0, 22)}</Tbc>
-                      <ArrowUpRightIcon className="size-3" aria-hidden />
-                      <span className="sr-only">(opens in a new tab)</span>
-                    </span>
-                  </a>
-                </li>
+                <RoleRow key={r.url || r.title} role={r} isNew={addedSince(r.published, since)} />
               ))}
             </ul>
           ) : (
@@ -362,7 +383,7 @@ function Body({
 
         <Separator />
 
-        <LatestNews name={c.name} />
+        <LatestNews name={c.name} since={since} />
 
         <Separator />
 
@@ -523,8 +544,41 @@ const TAG_CLASS: Record<Exclude<NewsTag, "other">, string> = {
   hire: "border-violet-500/40 text-violet-700 dark:text-violet-300",
 }
 
+function NewsRow({ item, isNew }: { item: NewsItem; isNew: boolean }) {
+  const [anchorRef, highlight] = useHighlightOnView(isNew)
+  return (
+    <li>
+      <a
+        ref={anchorRef}
+        href={item.url}
+        target="_blank"
+        rel="noreferrer"
+        data-new={isNew ? "true" : undefined}
+        className={cn("flex flex-col gap-1", rowLink, highlight && "new-since")}
+      >
+        <span className="flex items-start justify-between gap-3">
+          <span className="flex min-w-0 items-start gap-2">
+            {isNew && <NewMark className="mt-1.5" />}
+            <span className="min-w-0">{item.title}</span>
+          </span>
+          <ArrowUpRightIcon className="mt-0.5 size-3 shrink-0 text-muted-foreground" aria-hidden />
+          <span className="sr-only">(opens in a new tab)</span>
+        </span>
+        <span className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted-foreground">
+          <span className="tabular-nums">{fmtDay(item.date)}</span>·<span>{item.source || "[TBC]"}</span>
+          {item.tag !== "other" && (
+            <Badge variant="outline" className={`h-5 px-1.5 font-normal ${TAG_CLASS[item.tag]}`}>
+              {item.tag}
+            </Badge>
+          )}
+        </span>
+      </a>
+    </li>
+  )
+}
+
 /** The 3 newest items from the snapshot. Every item links to its source; nothing without one is shown. */
-function LatestNews({ name }: { name: string }) {
+function LatestNews({ name, since }: { name: string; since: string | null }) {
   const entry = FEED.companies[name]
   const filterOn = SOURCES[name]?.news
   const items = (entry?.news ?? []).filter((n) => n.url)
@@ -539,28 +593,7 @@ function LatestNews({ name }: { name: string }) {
       ) : (
         <ul className="flex flex-col gap-1.5">
           {items.map((n) => (
-            <li key={n.url}>
-              <a
-                href={n.url}
-                target="_blank"
-                rel="noreferrer"
-                className="flex flex-col gap-1 rounded-md border px-3 py-2 text-sm hover:bg-muted"
-              >
-                <span className="flex items-start justify-between gap-3">
-                  <span className="min-w-0">{n.title}</span>
-                  <ArrowUpRightIcon className="mt-0.5 size-3 shrink-0 text-muted-foreground" aria-hidden />
-                  <span className="sr-only">(opens in a new tab)</span>
-                </span>
-                <span className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted-foreground">
-                  <span className="tabular-nums">{fmtDay(n.date)}</span>·<span>{n.source || "[TBC]"}</span>
-                  {n.tag !== "other" && (
-                    <Badge variant="outline" className={`h-5 px-1.5 font-normal ${TAG_CLASS[n.tag]}`}>
-                      {n.tag}
-                    </Badge>
-                  )}
-                </span>
-              </a>
-            </li>
+            <NewsRow key={n.url} item={n} isNew={addedSince(n.date, since)} />
           ))}
         </ul>
       )}

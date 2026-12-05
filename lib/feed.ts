@@ -90,6 +90,13 @@ function familyList(r: FeedRoles, family: FamilyView): FeedRole[] | null {
   return [...r.design, ...r.families.engineering, ...r.families.product, ...r.families.data]
 }
 
+/** A role row in the company panel. `published` is the ATS date when the live snapshot has one. */
+export type RoleLink = { title: string; url: string; loc: string; published?: string | null }
+
+function asRoleLink(role: { title: string; url: string; loc: string; published?: string | null }): RoleLink {
+  return { title: role.title, url: role.url, loc: role.loc, published: role.published ?? null }
+}
+
 /**
  * Open roles of one family at one company: a count and the list behind it, or null = [TBC]
  * (no careers feed, or the refresh hasn't filled that family yet).
@@ -98,20 +105,20 @@ export function familyRoles(
   name: string,
   family: FamilyView,
   curated?: { total: number; design: { title: string; url: string; loc: string }[] },
-): { count: number; list: { title: string; url: string; loc: string }[]; more: number } | null {
+): { count: number; list: RoleLink[]; more: number } | null {
   const r = liveRoles(name)
   if (r) {
     const list = familyList(r, family)
     if (list) {
       const count = family === "all" ? (r.total ?? list.length) : list.length
-      return { count, list, more: count - list.length }
+      return { count, list: list.map(asRoleLink), more: count - list.length }
     }
   }
   // Static data (15.11) only has design titles; for "all" it also has the total.
   if (!curated) return null
-  if (family === "designer") return { count: curated.design.length, list: curated.design, more: 0 }
+  if (family === "designer") return { count: curated.design.length, list: curated.design.map(asRoleLink), more: 0 }
   if (family === "all")
-    return { count: curated.total, list: curated.design, more: curated.total - curated.design.length }
+    return { count: curated.total, list: curated.design.map(asRoleLink), more: curated.total - curated.design.length }
   return null
 }
 
@@ -119,4 +126,22 @@ export function fmtDay(iso: string | null | undefined) {
   if (!iso) return "[TBC]"
   const [y, m, d] = iso.split("-")
   return `${d}.${m}.${y}`
+}
+
+/** The visitor's calendar day, YYYY-MM-DD. The snapshot day is UTC, from the refresh. */
+export function localISODate(now = new Date()): string {
+  const y = now.getFullYear()
+  const m = String(now.getMonth() + 1).padStart(2, "0")
+  const d = String(now.getDate()).padStart(2, "0")
+  return `${y}-${m}-${d}`
+}
+
+/**
+ * Header label for the roles-and-news snapshot.
+ * "Updated today" when `generated` is this calendar day; otherwise "Updated 03.12.2026".
+ * Pass `today` as null when the clock is not the visitor's (the server render).
+ */
+export function updatedText(generated: string, today: string | null): string {
+  if (today && generated === today) return "Updated today"
+  return `Updated ${fmtDay(generated)}`
 }
