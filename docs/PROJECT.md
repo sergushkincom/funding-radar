@@ -13,3 +13,4 @@ Owner: Denys Sergushkin.
 - README demo and an Open Graph preview of the chart.
 - Filtering or searching the chart shrinks leaving bubbles away and pops returning ones in. The "N on the radar" count under the title rolls. Reduced motion updates both instantly.
 - Search, filters, the role and the open company stay in the link. Opening it restores that view, and anything in it that doesn't fit is ignored. Copy link copies the URL and confirms.
+- Header badge reads "Updated today" when the roles and news snapshot is from today, otherwise "Updated" and that date. Roles and news dated after the last visit get a New dot and a short highlight. The last visit stays in this browser; a first visit marks nothing. Reduced motion skips the highlight.

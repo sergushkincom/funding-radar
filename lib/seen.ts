@@ -31,13 +31,21 @@ export function usePreviousVisit() {
 
 export type NewReason = "round" | "role" | "hire"
 
+/**
+ * A dated item is new only after a previous visit, and only when its own date is later.
+ * A first visit (`since` null) and a missing date mark nothing.
+ */
+export function addedSince(date: string | null | undefined, since: string | null): boolean {
+  return !!since && !!date && date > since
+}
+
 /** What appeared after the previous visit: a round, a design role, or a hire-type news item. */
 export function newSince(row: Row, since: string | null): NewReason[] {
   if (!since) return []
   const out: NewReason[] = []
-  if (row.date_iso && row.date_iso > since) out.push("round")
-  if (liveRoles(row.name)?.design.some((d) => d.published && d.published > since)) out.push("role")
-  if (FEED.companies[row.name]?.news?.some((n) => n.tag === "hire" && n.date > since)) out.push("hire")
+  if (addedSince(row.date_iso, since)) out.push("round")
+  if (liveRoles(row.name)?.design.some((d) => addedSince(d.published, since))) out.push("role")
+  if (FEED.companies[row.name]?.news?.some((n) => n.tag === "hire" && addedSince(n.date, since))) out.push("hire")
   return out
 }
 
