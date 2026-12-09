@@ -1,16 +1,10 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "companies": {
   "n8n": {
    "roles": {
-    "total": 83,
+    "total": 81,
     "design": [
-     {
-      "title": "Senior/Staff Product Designer",
-      "url": "https://jobs.ashbyhq.com/n8n/fe05c209-8069-4a88-aeba-8da23488cd30",
-      "loc": "Germany",
-      "published": "2026-11-19"
-     },
      {
       "title": "Head of Product Design",
       "url": "https://jobs.ashbyhq.com/n8n/eee6e2dc-c565-4cef-adee-a054b59b1c28",
@@ -48,7 +42,7 @@
        "title": "Forward Deployed Engineer - US East Coast",
        "url": "https://jobs.ashbyhq.com/n8n/98dc8c86-b135-4803-8044-1d6f6a631aa8",
        "loc": "Massachusetts, United States",
-       "published": "2026-09-15"
+       "published": "2026-12-09"
       },
       {
        "title": "Forward Deployed Engineer - EMEA",
@@ -128,14 +122,14 @@
      "data": []
     },
     "counts": {
-     "design": 3,
+     "design": 2,
      "engineering": 10,
      "product": 6,
      "data": 0,
-     "other": 64
+     "other": 63
     },
     "source": "ashby",
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "history": [
      {
       "date": "2026-11-17",
@@ -388,40 +382,52 @@
        "data": 0,
        "other": 64
       }
+     },
+     {
+      "date": "2026-12-09",
+      "total": 81,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 10,
+       "product": 6,
+       "data": 0,
+       "other": 63
+      }
      }
     ]
    },
    "news": [
     {
-     "title": "n8n Women+ in Automation | Miami in-person",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiQXM0V3JCVmJubGlXZk1HMVJoMG9obWlfdkc2WW5fSE5QMmpJYjJSUFZQV0paU285WXZEVEFSckhCVFRYTDZhNndNWGdrV21rbUVrWnRQZUZ4MXhuLTZEb0M1RGlSQkljdHFWZVFUM1p1MkZDelZXUFJhVQ?oc=5",
-     "source": "Refresh Miami",
-     "sourceUrl": "https://refreshmiami.com",
-     "date": "2026-12-07",
+     "title": "n8n Sophia-Antipolis: meetup",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbDVFSGpoT0Z5RnNXeTBWei1fcFotSGwzVmE3emQtM0tnQjB4R2pXNWV5eldsMmxTRHJyZXo0SkJJZy1VNVNnUlFaZ0p6RVZRSWtGMTBzM2tDYl83Tms0ZENRTGd0blJ0bi16UnFpaW8xT1l1bVVwUjk3TXdCSjBzd3lMb05sakRtLWJhdE9wZHN4XzhTUExBUUk4RlZxX3hB?oc=5",
+     "source": "Superpower Daily",
+     "sourceUrl": "https://superpowerdaily.com",
+     "date": "2026-12-09",
+     "tag": "other"
+    },
+    {
+     "title": "n8n Kuala Lumpur: Workshop - Build Your First AI Automation in 2 Hours",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcEhfZmtDbjhUeDl2bkFjRzV1WmZsaEhjNUJvbExiM2hzYks2eHU5S09lUndMWENJNVNsTWI5bTkyZ3h2ejRGVzJMUWxpNU5Dc1ZBVnVqRWwxTFNYX2JacExnSG9wVlVWZEY0OTlaanEwczVHVW9mZC1iallja3kzRnZOemRENXdQb2NickV4dmRqTkNaNm54TERKQlBuOFNSaHJMbVgzcjk3SWRfbkhvemdmWmNzeTFGcndUU3RUXy13YWp1cFVBZDdibzY2ZlVjd3hmTF93?oc=5",
+     "source": "Superpower Daily",
+     "sourceUrl": "https://superpowerdaily.com",
+     "date": "2026-12-09",
      "tag": "other"
     },
     {
      "title": "Choosing an automation stack for small teams across Make, n8n, and custom code",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd2NaU1JaTTNJY1hvbUp3aS1YOUxVVTd4NERlMGE4NGRRMU9pUFFXTy1Vc25xQ3J0aGFMSEpWOUJLb2FzSFB1aUJNNmNBbjRUTkRmYXd5QXJ5Y3dfbEpreVlraFhiaDVaQUV3MGt2STI5Q3hCYmowMnB5UHBhaWJMMlZlWjJVcUZEbDdYZThaZEEya0hyeEgtbklhS0dDY0twMjZ1WXFvbW9ZT0E2VkwtYkFVQ2lWR21CUVpObDV0Z0VnOVZDRlhVZl9VY9IBywFBVV95cUxOd2NaU1JaTTNJY1hvbUp3aS1YOUxVVTd4NERlMGE4NGRRMU9pUFFXTy1Vc25xQ3J0aGFMSEpWOUJLb2FzSFB1aUJNNmNBbjRUTkRmYXd5QXJ5Y3dfbEpreVlraFhiaDVaQUV3MGt2STI5Q3hCYmowMnB5UHBhaWJMMlZlWjJVcUZEbDdYZThaZEEya0hyeEgtbklhS0dDY0twMjZ1WXFvbW9ZT0E2VkwtYkFVQ2lWR21CUVpObDV0Z0VnOVZDRlhVZl9VYw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLUhhQ3lPMExXYnVuN2QtZHBOZ094NlNLOXYyelFRN29QVGp1ZjJVSDgwNFJ5MEpROGYxamhwM3hYX1Y2WUJCRjNyRDV5NGNSN3ZGU0lWZldzS21YSWMwdjZnblFIbldpamgzcTZaSmNUNTByc29EZmhXQmcxek1XYUZKLU5sX0VBZ1VxdkFuN1pUY2hjM0hXTFBVZWJidk44WWVCQ3lrQm5GaFpnRTkxMXJnb19GTjVkU2ZqWEpuV3plVFVBbGfSAcsBQVVfeXFMTndjWlNSWk0zSWNYb21Kd2ktWDlMVVU3eDREZTBhODRkUTFPaVBRV08tVXNucUNydGhhTEhKVjlCS29hc0hQdWlCTTZjQW40VE5EZmF3eUFyeWN3X2xKa3lZa2hYYmg1WkFFdzBrdkkyOUN4QmJqMDJweVBwYWliTDJWZVoyVXFGRGw3WGU4WmRBMmtIcnhILW5JYUtHQ2NLcDI2dVlxb21vWU9BNlZMLWJBVUNpVkdtQlFaTmw1dGdFZzlWQ0ZYVWZfVWM?oc=5",
      "source": "TechGig",
      "sourceUrl": "https://techgig.com",
      "date": "2026-12-06",
      "tag": "other"
-    },
-    {
-     "title": "What can you automate with n8n? 11 workflow ideas",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MRU13ZzNWRFFzY2Q2UElmdm9sbWVQVmZtblBTVWdpUDNINUdmaHdLaXVtbkRkd2hwUzIxVUxjbnluaFdXclcxc0tHaFdsOHNCRU5zcTZ6MVNKZl9ZN2kwSjRFaDhJWDEyd192WG5RVlpHbmVHVUFuSnZB?oc=5",
-     "source": "Hostinger",
-     "sourceUrl": "https://www.hostinger.com",
-     "date": "2026-12-04",
-     "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Synthesia": {
    "roles": {
-    "total": 22,
+    "total": 21,
     "design": [
      {
       "title": "Product Designer, Enterprise (Staff/Principal-level)",
@@ -466,10 +472,10 @@
      "engineering": 3,
      "product": 1,
      "data": 0,
-     "other": 17
+     "other": 16
     },
     "source": "ashby",
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "history": [
      {
       "date": "2026-11-17",
@@ -722,10 +728,30 @@
        "data": 0,
        "other": 17
       }
+     },
+     {
+      "date": "2026-12-09",
+      "total": 21,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 3,
+       "product": 1,
+       "data": 0,
+       "other": 16
+      }
      }
     ]
    },
    "news": [
+    {
+     "title": "Synthesia Launches Free Detector for Its AI-Generated Videos",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTERfY3NneVFUYkFoYmE2Y29qSm9WUGZhR1c2STZaODV5bjVEWXVmV28tNWxudjJVZVpfdUNBNXUtMEc5bGNfb1VrQkRMZUlfV240ak9wV1BWcEdYeHpXdDZIQ1JlM2xqT0piUzE3SURsUENEMWF2SExQSEc3akRoYWtpZUtISm9lRGc?oc=5",
+     "source": "Unite.AI",
+     "sourceUrl": "https://www.unite.ai",
+     "date": "2026-12-09",
+     "tag": "launch"
+    },
     {
      "title": "Synthesia: AI Video Avatars, US$4bn Value & the Fortune 100",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUk9KOWFydzVVQkdaeDAyb0tvVkVkMU9SWDVhNTlZY0w4MXVYNVc1NjctWEozRlVHcWw2V19qTVc0RThWX0tpYnJKT3JoWHQ3TkJoSEVQMkl5NU1qMElFVnFIUkRyYjNjaUFCeEs1RzZfNTlySGlQV1EyTjA2dHJBN1pBYTZUNFFwZlpV?oc=5",
@@ -741,21 +767,13 @@
      "sourceUrl": "https://www.sofascore.com",
      "date": "2026-11-20",
      "tag": "other"
-    },
-    {
-     "title": "Synthesia Adds AI Video Creation and Editing to Claude Chats",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQnJob05jbUVfZlM3TE5WR1FSTm9UZVN1aTR2cEw1bDdyNjZFNkhTU0JrSWJiVGQ0UlZXQ0Itb3QteS1TT211N1M0cXJsR1NveDJHcWNOd3B6RGo0LTE3VFVhZnVOdENlZnZyak45cEloV3Y4VVZvVjEzeTlEcmpiQ3JSZEpmZGxRQ1E?oc=5",
-     "source": "Unite.AI",
-     "sourceUrl": "https://www.unite.ai",
-     "date": "2026-11-18",
-     "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Parloa": {
    "roles": {
-    "total": 42,
+    "total": 40,
     "design": [
      {
       "title": "Staff Product Designer - Expert Experience",
@@ -771,12 +789,6 @@
        "url": "https://jobs.ashbyhq.com/parloa/f6e08c53-5f00-4340-b5b0-6e5e4d819998",
        "loc": "New York",
        "published": "2026-11-07"
-      },
-      {
-       "title": "Senior Engineering Manager, Marketplace",
-       "url": "https://jobs.ashbyhq.com/parloa/8e720dd0-5e40-44f8-b7f5-0423fc2e963a",
-       "loc": "Berlin",
-       "published": "2026-11-06"
       },
       {
        "title": "Staff Product Engineer",
@@ -828,13 +840,13 @@
     },
     "counts": {
      "design": 1,
-     "engineering": 7,
+     "engineering": 6,
      "product": 1,
      "data": 1,
-     "other": 32
+     "other": 31
     },
     "source": "ashby",
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "history": [
      {
       "date": "2026-11-17",
@@ -1087,6 +1099,18 @@
        "data": 1,
        "other": 32
       }
+     },
+     {
+      "date": "2026-12-09",
+      "total": 40,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 6,
+       "product": 1,
+       "data": 1,
+       "other": 31
+      }
      }
     ]
    },
@@ -1116,11 +1140,11 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Lovable": {
    "roles": {
-    "total": 77,
+    "total": 80,
     "design": [
      {
       "title": "Staff / Principal Design Engineer, Web",
@@ -1382,10 +1406,10 @@
      "engineering": 28,
      "product": 4,
      "data": 7,
-     "other": 36
+     "other": 39
     },
     "source": "ashby",
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "history": [
      {
       "date": "2026-11-17",
@@ -1638,6 +1662,18 @@
        "data": 7,
        "other": 36
       }
+     },
+     {
+      "date": "2026-12-09",
+      "total": 80,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 28,
+       "product": 4,
+       "data": 7,
+       "other": 39
+      }
      }
     ]
    },
@@ -1667,11 +1703,11 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Moss": {
    "roles": {
-    "total": 32,
+    "total": 31,
     "design": [
      {
       "title": "Senior Product Designer",
@@ -1715,10 +1751,10 @@
      "engineering": 4,
      "product": 0,
      "data": 0,
-     "other": 27
+     "other": 26
     },
     "source": "ashby",
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "history": [
      {
       "date": "2026-11-17",
@@ -1971,11 +2007,23 @@
        "data": 0,
        "other": 27
       }
+     },
+     {
+      "date": "2026-12-09",
+      "total": 31,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 4,
+       "product": 0,
+       "data": 0,
+       "other": 26
+      }
      }
     ]
    },
    "news": [],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Langdock": {
    "roles": {
@@ -2026,7 +2074,7 @@
      "other": 0
     },
     "source": "ashby",
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "history": [
      {
       "date": "2026-11-17",
@@ -2279,6 +2327,18 @@
        "data": 0,
        "other": 0
       }
+     },
+     {
+      "date": "2026-12-09",
+      "total": 5,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 4,
+       "product": 0,
+       "data": 0,
+       "other": 0
+      }
      }
     ]
    },
@@ -2308,7 +2368,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Pennylane": {
    "roles": {
@@ -2318,7 +2378,7 @@
       "title": "Product Design Manager",
       "url": "https://jobs.ashbyhq.com/pennylane/5b5fa189-654f-483f-8287-b812862264a2",
       "loc": "Paris",
-      "published": "2026-03-03"
+      "published": "2026-12-09"
      },
      {
       "title": "Product Designer (Confirmed/Senior) - Germany (m/w/d)",
@@ -2427,7 +2487,7 @@
      "other": 185
     },
     "source": "ashby",
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "history": [
      {
       "date": "2026-11-17",
@@ -2680,6 +2740,18 @@
        "data": 2,
        "other": 185
       }
+     },
+     {
+      "date": "2026-12-09",
+      "total": 201,
+      "design": 5,
+      "counts": {
+       "design": 5,
+       "engineering": 7,
+       "product": 2,
+       "data": 2,
+       "other": 185
+      }
      }
     ]
    },
@@ -2709,7 +2781,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Skalar": {
    "roles": {
@@ -2768,7 +2840,7 @@
      "other": 9
     },
     "source": "ashby",
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "history": [
      {
       "date": "2026-11-17",
@@ -3021,6 +3093,18 @@
        "data": 2,
        "other": 9
       }
+     },
+     {
+      "date": "2026-12-09",
+      "total": 15,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 2,
+       "product": 1,
+       "data": 2,
+       "other": 9
+      }
      }
     ]
    },
@@ -3050,11 +3134,11 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Avelios Medical": {
    "roles": {
-    "total": 49,
+    "total": 48,
     "design": [
      {
       "title": "(Senior) Product Designer (all genders)",
@@ -3166,10 +3250,10 @@
      "engineering": 9,
      "product": 4,
      "data": 2,
-     "other": 33
+     "other": 32
     },
     "source": "ashby",
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "history": [
      {
       "date": "2026-11-17",
@@ -3422,6 +3506,18 @@
        "data": 2,
        "other": 33
       }
+     },
+     {
+      "date": "2026-12-09",
+      "total": 48,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 9,
+       "product": 4,
+       "data": 2,
+       "other": 32
+      }
      }
     ]
    },
@@ -3451,11 +3547,11 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "1KOMMA5°": {
    "roles": {
-    "total": 352,
+    "total": 350,
     "design": [],
     "families": {
      "engineering": [
@@ -3613,10 +3709,10 @@
      "engineering": 15,
      "product": 9,
      "data": 0,
-     "other": 328
+     "other": 326
     },
     "source": "personio",
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "history": [
      {
       "date": "2026-11-17",
@@ -3869,6 +3965,18 @@
        "data": 0,
        "other": 328
       }
+     },
+     {
+      "date": "2026-12-09",
+      "total": 350,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 15,
+       "product": 9,
+       "data": 0,
+       "other": 326
+      }
      }
     ]
    },
@@ -3898,11 +4006,11 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Sereact": {
    "roles": {
-    "total": 48,
+    "total": 49,
     "design": [
      {
       "title": "Product Designer (m/f/d)",
@@ -3918,6 +4026,12 @@
        "url": "https://jobs.ashbyhq.com/sereact/a8755452-ace3-4d71-bdf1-4659feb43496",
        "loc": "Stuttgart Schockenriedstr. 17",
        "published": "2026-12-07"
+      },
+      {
+       "title": "Project Engineer - Robotic Cells",
+       "url": "https://jobs.ashbyhq.com/sereact/425ffeaa-ec37-4a1f-aa8c-e864913546f9",
+       "loc": "Stuttgart Schockenriedstr. 17",
+       "published": "2026-12-09"
       },
       {
        "title": "Core Robotics Engineer",
@@ -3950,13 +4064,13 @@
     },
     "counts": {
      "design": 1,
-     "engineering": 4,
+     "engineering": 5,
      "product": 0,
      "data": 1,
      "other": 42
     },
     "source": "ashby",
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "history": [
      {
       "date": "2026-11-17",
@@ -4209,6 +4323,18 @@
        "data": 1,
        "other": 42
       }
+     },
+     {
+      "date": "2026-12-09",
+      "total": 49,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 1,
+       "other": 42
+      }
      }
     ]
    },
@@ -4222,23 +4348,23 @@
      "tag": "other"
     },
     {
-     "title": "Sereact, MS Direct and Bestsecret begin live operations of dual-arm robots for fashion returns",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMW4zMUdOX0J6eDMza0VsUmlJb0N6NW90VHlUcmc2WjVKNlA3NGdLZ1pyRlJxcDlPZTN1SVdoTENQSFRMQkg2M2doT2pWelJEQ3BrcGVlenBCS2R5TlVoTjctSFUwTVAzV2hWWUp3ZFNrM01qVFdMbVFrYmhXcXZtT3VoUlhiRkRYbUtBdUZCMTJ0T2FEZThqaWlKbGc1ZXVkVjhsYWFsOG9qNEQ5U0VFZEt4cmlCamsycGNSWHI4U0k1b3UyMktTekRlWmdPc2VaUG5pZWxkRW9SN2gzalpNZFRZQmk?oc=5",
-     "source": "Robotics & Automation News",
-     "sourceUrl": "https://roboticsandautomationnews.com",
-     "date": "2026-11-30",
-     "tag": "other"
-    },
-    {
      "title": "Sereact & MS Direct launch AI returns processing",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLUZ6T0ZxaHR5XzliNGxKZGZ6WXpuVE9LalZQcjBxRnVYUDdKZUQ2UF9EMDVMdGFBSzNTSjl4VVFNLTB4TFp6alB5OTZRaVR1Z05vd2NGMWFaYUdaTUdKaXJMN0FUVXMxMHk0cUEydnpnYzhnLUdVaEpOd05PTl85OG81SGRTNndnT3c4?oc=5",
      "source": "Loginfo24",
      "sourceUrl": "https://loginfo24.com",
      "date": "2026-11-30",
      "tag": "launch"
+    },
+    {
+     "title": "Sereact, MS Direct and BESTSECRET Start Live Operations of NVIDIA-Powered Dual-Arm Returns Handling Program for Fashion",
+     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPbVlYVEo0RGJycHphSEc5SHpjV2pYTkI4aFNEbFpFSFRQbllGeEhKT2ZTd1ZWZ0JMOWZteWVValROMGFfc2J3bTlUc3dmTzAzekJ4N0hfUm9OYy1qRjVNX0YwTl9ndUduajRpZVVFZGd0dHFINkdacTU4dVdLWDJKLW9Ba3FoMC1fNm84SzRCQVJaVEpSN2Jkbmxxb0JMbWRFbmZzNlZ6WmNOZzMwNk1vbkhRZmNBaUlpLVRHTXJ4SjFfR0JsQl9RWS13dWJTVVVkRk9NSV9nb1pBSjkxNWpqZzNRQVZ2UUlENlpDVDJiVVEtVWdTYXpReTVLWktFcUNJckdSREJsTktGZEhmVGMxandTM2MzX0dudWRkUNIBogJBVV95cUxOWlo0a1Fyem4yVlgtOHhpeVhwUzhjY1JEQXZvQnlpQldFdmc1Q0I5Mk9sS1l0eXE1Rzc5WlhhN3ZNNFc3Y3dKc01XVWRhdGdyX3lMSHRWdERSaE5FWEczRkV4dHhfMnNwN3BybG1BMlUxM1RZWG91YklHOTVaUExBakhHdkZrZkw2VHFSd3llalY1Y245Qk1DZ0d3Zm5SVUMzaG1IclYwTTJFX0xfdUtRdk55ZmF4b2xNd0NOc2RPdEx3bDM0MV94Z01OZV9CbkwxQ2VuVWFveU9FV2dpTUFKT04xb1dVVFUtYV94endjNFU2UzdXR2JJNnpBRnRPOU53azJKM3VZZHB2V1lrZGM2UTFOUmszLU5mb2RHS2FwUk1odw?oc=5",
+     "source": "The Manila Times",
+     "sourceUrl": "https://www.manilatimes.net",
+     "date": "2026-11-30",
+     "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Lio": {
    "news": [
@@ -4259,15 +4385,15 @@
      "tag": "other"
     },
     {
-     "title": "Lio CEO Vladimir Keil explains how its AI offerings solve procurement challenges",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VbVZDWEoyeEZKM3RGb0lQVk5MeldGbi1qa1VBdmxiSjRIYVJNSXBQakZtTDBMZ2hkMnJwdjEwMlNnVVF5b19qWFRFN2NfdC1Xb2hldU5EbHZZQUhSak5NWUdJNGJYN19peUQzZXduY3hCR3BaRmc?oc=5",
-     "source": "qz.com",
-     "sourceUrl": "https://qz.com",
-     "date": "2026-06-05",
-     "tag": "other"
+     "title": "Why has Lio Appointed Jared Petras to Lead US Growth?",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTGNvbUt0ZEg3RTFBMGhKa2hGcHJ2WUxXZFBPdE1JVnNkOG5JMzF4SXkybjJVaTB0eGZFMTYzak82OFVXaDdUTzdjMEdKYVEyLWV1c1FFYjdUV1BZRXBFMTA0cm16NE5GQ0wyQmRyN191VVJTOVVkMWlQdm54S1lxOUh2ajRTT2xoc1k0RA?oc=5",
+     "source": "Procurement Magazine",
+     "sourceUrl": "https://procurementmag.com",
+     "date": "2026-07-16",
+     "tag": "hire"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Tendos": {
    "news": [
@@ -4288,7 +4414,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Atira": {
    "news": [
@@ -4317,7 +4443,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "ClearOps": {
    "news": [
@@ -4338,7 +4464,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Causa Prima": {
    "news": [
@@ -4367,7 +4493,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Lanes & Planes": {
    "news": [
@@ -4396,7 +4522,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Secfix": {
    "news": [
@@ -4425,7 +4551,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Voiceline": {
    "roles": {
@@ -4436,7 +4562,7 @@
     "history": []
    },
    "news": [],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Sinpex": {
    "news": [
@@ -4465,18 +4591,10 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Rencore": {
    "news": [
-    {
-     "title": "Elovade debuts AI Technologies category with nexos.ai and Rencore signings",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcG05c3BrS3lNbjZicmh4VWFxTGpuYjQyYzFnN245bm9nQnV0SkNoeGxUU3dsRkMwcFhEdTByUGh0UFlRSjFOSG1peXFDSktodDk2bUNBYTNnSlBMcm5uRE5uX0VJbl9SeWc0akZ2cjFKV21vWW96OHAwNWQtS2dCRXFuTDROTE5OTHNfaVJfazR1SEpSaVBfRUt5SkpCa0UtRWthTGQ5Q3Y?oc=5",
-     "source": "TECHNOLOGY RESELLER",
-     "sourceUrl": "https://technologyreseller.uk",
-     "date": "2026-11-20",
-     "tag": "launch"
-    },
     {
      "title": "Rencore Launches New Multi-AI Governance Functionality",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLUUwZFBMd21nQjF3ZEFJb1dvM3kwUFJpVnJPdXhvYzUtYW0wbV8wQjZVOE91dk8yLTE4eWRUYndZakJnVllOMzNyV1Znbm9WQXhmRXJpV281Qy1HVGNsYmE3d0s4ZEtkLVJBY1lnX0lvYlQ2c01wS0pLQzNJRS0tOXN5Y20tRC1rdW9RNkZ1bklJRUpGbS02Tzg1ekxMaUFYUEE?oc=5",
@@ -4494,7 +4612,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Elevatry": {
    "news": [
@@ -4523,7 +4641,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Interloom": {
    "news": [
@@ -4544,11 +4662,11 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Finn": {
    "news": [],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "NavVis": {
    "news": [
@@ -4577,7 +4695,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Limehome": {
    "news": [
@@ -4598,15 +4716,15 @@
      "tag": "other"
     },
     {
-     "title": "Limehome opens prime London location steps from St. Paul's Cathedral",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY2lhWmNreFVTQy1qUEJhZHczZ2k5N3FpdVJ5Sm8zQWk5U3VoSEkwU1B2c0Y1ZEg1QVdpQS1lMngwTEhYMnB5aWlBbjhRNnVaaXhtaDJhb3NfdGlDcUlTazJJUFNQZUl1d2x0RXBhZUQ2SUliVm1UaFZYM1N6TG16M2NFLWJ6dUY5MDFlQWJaQ1h3NWhfMnZveG5kdG9UNldaS1ktcjBjWW0zSjhkU0JxNk9hUC1iMDNYc1RN?oc=5",
-     "source": "Hospitality Net",
-     "sourceUrl": "https://www.hospitalitynet.org",
-     "date": "2026-06-18",
+     "title": "Limehome expands in London with St Paul’s opening",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14SEdJQ1dLdFZLOTg1SUJaRzNDUVRVMF8tTG1SM215RHdqX2l5S1o4UGlpczdzd1Z1OGliNHVMS1VZWXFZbFc1bEZveXAyYlJ6b2U1WXBsQ0NDcHBPQ1dvUGoyd3MtMHJ1QWJCZ2p0b0FXYWpvOTJqNGhhNVRaUQ?oc=5",
+     "source": "Serviced Apartment News",
+     "sourceUrl": "https://servicedapartmentnews.com",
+     "date": "2026-06-19",
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Microagi": {
    "news": [
@@ -4619,7 +4737,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Entrix": {
    "news": [
@@ -4648,7 +4766,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-08"
+   "newsChecked": "2026-12-09"
   },
   "Twaice": {},
   "Allo": {},
