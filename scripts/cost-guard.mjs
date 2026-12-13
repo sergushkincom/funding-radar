@@ -58,10 +58,29 @@ for (const route of appRoutes) {
   if (!allowRoutes.has(route)) failures.push(`dynamic route ${route} (ƒ)`)
 }
 
+// Cloudflare Pages publishes `out/`. functions/ or _worker.js there would run on requests.
+const out = new URL("out/", ROOT)
+if (!existsSync(out)) {
+  failures.push("no out/ directory (static export did not run)")
+} else {
+  if (existsSync(new URL("functions", out))) failures.push("build output contains functions/")
+  if (existsSync(new URL("_worker.js", out))) failures.push("build output contains _worker.js")
+}
+
+const configName = ["next.config.ts", "next.config.mjs", "next.config.js"].find((name) =>
+  existsSync(new URL(name, ROOT)),
+)
+const configText = configName ? readFileSync(new URL(configName, ROOT), "utf8") : ""
+if (!/output\s*:\s*["']export["']/.test(configText)) {
+  failures.push("next.config is missing output: 'export'")
+}
+
 if (failures.length) {
   console.error("cost guard: failed")
   for (const f of failures) console.error(`  ${f}`)
-  console.error("  List an exception in cost-allowlist.json.")
+  if (failures.some((f) => f.startsWith("middleware") || f.startsWith("dynamic route"))) {
+    console.error("  List an exception in cost-allowlist.json.")
+  }
   process.exit(1)
 }
 

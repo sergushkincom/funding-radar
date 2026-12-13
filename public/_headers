@@ -1,0 +1,4 @@
+# Next writes the Open Graph image with no file extension, so the type has to be set here.
+/opengraph-image
+  Content-Type: image/png
+  Cache-Control: public, max-age=0, must-revalidate

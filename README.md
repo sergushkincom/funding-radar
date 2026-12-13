@@ -2,13 +2,13 @@
 
 [![Refresh roles and news](https://github.com/sergushkincom/funding-radar/actions/workflows/refresh.yml/badge.svg)](https://github.com/sergushkincom/funding-radar/actions/workflows/refresh.yml)
 [![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Live](https://img.shields.io/badge/Live-funding--radar--two.vercel.app-000000?logo=vercel)](https://funding-radar-two.vercel.app)
+[![Live](https://img.shields.io/badge/Live-funding--radar--4zo.pages.dev-000000)](https://funding-radar-4zo.pages.dev)
 
 Which Munich-area startups just raised money, which of them are hiring, and where a product designer's chances are best.
 
 One screen for one question a job search keeps coming back to: **who has fresh money, an open role, and a reason to talk to me now?**
 
-**Live:** [funding-radar-two.vercel.app](https://funding-radar-two.vercel.app)
+**Live:** [funding-radar-4zo.pages.dev](https://funding-radar-4zo.pages.dev)
 
 ![Demo: Fresh money, then a company panel](docs/demo.gif)
 
@@ -62,7 +62,7 @@ The rules live in `lib/radar.ts`. Gaps in the data stay `[TBC]`; nothing is esti
 
 ## Daily refresh
 
-A GitHub Actions workflow runs `scripts/refresh.mjs` every morning (05:15 UTC). It commits the new `data/feed.json`, and Vercel redeploys.
+A GitHub Actions workflow runs `scripts/refresh.mjs` every morning (05:15 UTC). It commits the new `data/feed.json`, and Cloudflare Pages redeploys.
 
 There are no API keys, no database and no backend: public feeds in, a JSON file out.
 
@@ -96,7 +96,7 @@ pnpm dlx shadcn@latest add chart sheet card badge button toggle-group popover se
 ## What I learned
 
 - **shadcn registries aren't packages.** `shadcn add @reui/data-grid` copies the source into the repo. The Filters component only holds the query tree; turning it into a row filter is a short function you write yourself (`components/radar/filters.tsx`).
-- **A scheduled job can be just Git.** A daily GitHub Action that commits a JSON file and lets Vercel redeploy replaces a cron server, a database and their secrets.
+- **A scheduled job can be just Git.** A daily GitHub Action that commits a JSON file and lets Cloudflare Pages redeploy replaces a cron server, a database and their secrets.
 - **Matching news to a company is the hard part.** "Moss", "Lio" or "Finn" match anything. Exact names plus a context word, and showing nothing when unsure, beat a long list of wrong headlines.
 - **Keep rules in one file.** The job-title rules are shared by the refresh script and the UI, so a fix lands everywhere.
 
