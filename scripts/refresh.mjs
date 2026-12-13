@@ -1,7 +1,9 @@
 // Daily refresh of open roles and company news into data/feed.json.
 // Runs in GitHub Actions (.github/workflows/refresh.yml) or locally: `node scripts/refresh.mjs`.
+// Rewrites the file only when the roles or news changed. A new check date is not a change.
 // No dependencies, no API keys: public Ashby posting API, Personio XML, Google News RSS.
-import { readFileSync, writeFileSync, existsSync } from "node:fs"
+import { existsSync, readFileSync, realpathSync, writeFileSync } from "node:fs"
+import { pathToFileURL } from "node:url"
 import { familyOf } from "../lib/role-family.mjs"
 
 const ROOT = new URL("../", import.meta.url)
@@ -161,33 +163,108 @@ async function news(name, src) {
     }))
 }
 
+/* -------------------------------- compare --------------------------------- */
+
+// Check dates (`generated`, `checked`, `newsChecked`, and the date on a history
+// row) move every run. They are not a change. A history row that repeats the
+// previous counts is only that date, so it does not count either. Role lists
+// are compared by url so a reshuffle from the API is not a change.
+const byUrl = (list) =>
+  [...(list ?? [])].sort(
+    (a, b) => (a.url || "").localeCompare(b.url || "") || (a.title || "").localeCompare(b.title || ""),
+  )
+
+function historyContent(history) {
+  const points = []
+  for (const h of history ?? []) {
+    const point = { total: h.total ?? null, design: h.design ?? null, counts: h.counts ?? null }
+    const prevPoint = points.at(-1)
+    if (prevPoint && JSON.stringify(prevPoint) === JSON.stringify(point)) continue
+    points.push(point)
+  }
+  return points
+}
+
+function rolesContent(roles) {
+  if (!roles) return null
+  return {
+    total: roles.total ?? null,
+    counts: roles.counts ?? null,
+    source: roles.source ?? null,
+    error: roles.error ?? null,
+    design: byUrl(roles.design),
+    families: roles.families
+      ? {
+          engineering: byUrl(roles.families.engineering),
+          product: byUrl(roles.families.product),
+          data: byUrl(roles.families.data),
+        }
+      : null,
+    history: historyContent(roles.history),
+  }
+}
+
+/** True when roles and news match. Dates and repeated history rows are ignored. */
+export function sameContent(a, b) {
+  const view = (feed) => {
+    const companiesOut = {}
+    for (const name of Object.keys(feed?.companies ?? {}).sort()) {
+      const entry = feed.companies[name]
+      const row = { roles: rolesContent(entry.roles) }
+      if ("news" in entry) {
+        row.news =
+          entry.news == null
+            ? null
+            : [...entry.news].sort((x, y) => (x.url || "").localeCompare(y.url || "") || (x.title || "").localeCompare(y.title || ""))
+      }
+      if ("newsError" in entry) row.newsError = entry.newsError ?? null
+      companiesOut[name] = row
+    }
+    return JSON.stringify(companiesOut)
+  }
+  return view(a) === view(b)
+}
+
 /* ---------------------------------- run ----------------------------------- */
 
-const out = { generated: today, companies: {} }
-for (const c of companies) {
-  const src = sources[c.name]
-  const before = prev.companies?.[c.name] ?? {}
-  const entry = {}
-  const r = await roles(c.name, src, before.roles)
-  if (r) entry.roles = r
-  if (src?.news) {
-    try {
-      entry.news = await news(c.name, src)
-      entry.newsChecked = today
-    } catch (e) {
-      console.warn(`news ${c.name}: ${e.message}`)
-      entry.news = before.news ?? []
-      entry.newsChecked = before.newsChecked ?? null
-      entry.newsError = e.message
+async function main() {
+  const out = { generated: today, companies: {} }
+  for (const c of companies) {
+    const src = sources[c.name]
+    const before = prev.companies?.[c.name] ?? {}
+    const entry = {}
+    const r = await roles(c.name, src, before.roles)
+    if (r) entry.roles = r
+    if (src?.news) {
+      try {
+        entry.news = await news(c.name, src)
+        entry.newsChecked = today
+      } catch (e) {
+        console.warn(`news ${c.name}: ${e.message}`)
+        entry.news = before.news ?? []
+        entry.newsChecked = before.newsChecked ?? null
+        entry.newsError = e.message
+      }
+      await sleep(2500)
     }
-    await sleep(2500)
+    out.companies[c.name] = entry
+    await sleep(300)
   }
-  out.companies[c.name] = entry
-  await sleep(300)
+  const n = Object.values(out.companies)
+  const summary =
+    `roles: ${n.filter((e) => e.roles && !e.roles.error).length} ok, ${n.filter((e) => e.roles?.error).length} failed · ` +
+    `news: ${n.filter((e) => e.news?.length).length} companies with items`
+  // Keep the previous dates. The site shows when the roles or news last changed.
+  if (existsSync(feedPath) && sameContent(prev, out)) {
+    console.log(`${summary} · no content change, left data/feed.json`)
+    return
+  }
+  writeFileSync(feedPath, JSON.stringify(out, null, 1) + "\n")
+  console.log(summary)
 }
-writeFileSync(feedPath, JSON.stringify(out, null, 1) + "\n")
-const n = Object.values(out.companies)
-console.log(
-  `roles: ${n.filter((e) => e.roles && !e.roles.error).length} ok, ${n.filter((e) => e.roles?.error).length} failed · ` +
-    `news: ${n.filter((e) => e.news?.length).length} companies with items`,
-)
+
+const invokedDirectly =
+  process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href
+if (invokedDirectly) {
+  await main()
+}

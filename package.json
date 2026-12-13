@@ -16,7 +16,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "cost-guard": "node scripts/cost-guard.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

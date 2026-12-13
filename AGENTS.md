@@ -7,3 +7,14 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+## Cost rules
+
+A visit should cost nothing. The page is static files.
+
+- Static first. No server work for a request.
+- No middleware, and no `proxy.ts`. Next 16 renamed middleware to proxy. Both run on every request.
+- Don't read the query string on the server. The open view is in the URL, and the browser reads it.
+- Remote images stay unoptimized. The image optimizer is a function.
+- Outside data comes from the scheduled GitHub Action. `scripts/refresh.mjs` writes `data/feed.json`, and the workflow commits it only when the roles or news changed. The check dates (`generated`, `checked`, `newsChecked`) don't count. The site keeps the date of the last real change.
+- After `next build`, `pnpm cost-guard` has to pass. It fails if middleware is present or a route is server-rendered on demand (ƒ), unless that path is listed in `cost-allowlist.json`.
