@@ -1,6 +1,6 @@
 # Funding radar
 
-Which Munich-area startups just raised, who is hiring, and where a product designer's chances are best. Live at [funding-radar.pages.dev](https://funding-radar.pages.dev).
+Which Munich-area startups just raised, who is hiring, and where a product designer's chances are best. Live at [funding-radar-4zo.pages.dev](https://funding-radar-4zo.pages.dev).
 
 Hosted on Cloudflare Pages, static files only. Build command `pnpm build`, output directory `out`. No server code. The old [funding-radar-two.vercel.app](https://funding-radar-two.vercel.app) deployment stays up for now.
 
