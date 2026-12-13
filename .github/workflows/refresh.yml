@@ -1,7 +1,9 @@
 name: Refresh roles and news
 
 # Once a day: re-fetch open roles (Ashby, Personio) and company news (Google News RSS) into data/feed.json.
-# The commit to main triggers the Vercel deploy. No secrets: public sources and the built-in GITHUB_TOKEN.
+# The script leaves the file untouched when only the check dates would change, so a quiet morning
+# does not commit and does not start a Vercel build. A real change committed to main does.
+# No secrets: public sources and the built-in GITHUB_TOKEN.
 on:
   schedule:
     - cron: "15 5 * * *" # 05:15 UTC, about 06:15/07:15 in Munich
