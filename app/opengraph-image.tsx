@@ -8,6 +8,8 @@ import { RADAR, ROWS, TODAY, type Group, type Row } from "@/lib/radar"
 export const alt = "Funding radar: who just raised, and where the chances are"
 export const size = { width: 1200, height: 630 }
 export const contentType = "image/png"
+// Special route handler. Static export refuses it unless the image is generated at build time.
+export const dynamic = "force-static"
 
 // Same hues the chart paints (teal Apply, amber "open with a catch", pink Warm intro).
 const GROUP_FILL: Record<Group, string> = {

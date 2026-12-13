@@ -1,6 +1,6 @@
 name: CI
 
-# Build, then refuse middleware or a route that renders on demand.
+# Build, then refuse middleware, a route that renders on demand, or a Pages Function.
 on:
   pull_request:
   push:

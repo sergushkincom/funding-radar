@@ -13,18 +13,13 @@ const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono"
 const title = "Funding radar"
 const description = "Who just raised, and my chances: Munich-area companies with recent rounds and open design roles."
 
-// Preview deploys point the card at themselves. Production stays on the public URL.
-const siteUrl =
-  process.env.VERCEL_ENV === "preview" && process.env.VERCEL_URL
-    ? `https://${process.env.VERCEL_URL}`
-    : process.env.VERCEL_PROJECT_PRODUCTION_URL
-      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-      : "https://funding-radar-two.vercel.app"
+const siteUrl = "https://funding-radar.pages.dev"
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title,
   description,
+  alternates: { canonical: "/" },
   robots: { index: false, follow: false },
   openGraph: {
     title,
