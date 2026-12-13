@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "companies": {
   "n8n": {
    "roles": {
-    "total": 84,
+    "total": 80,
     "design": [
      {
       "title": "Head of Product Design",
@@ -126,10 +126,10 @@
      "engineering": 10,
      "product": 6,
      "data": 0,
-     "other": 66
+     "other": 62
     },
     "source": "ashby",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "history": [
      {
       "date": "2026-11-17",
@@ -430,24 +430,28 @@
        "data": 0,
        "other": 66
       }
+     },
+     {
+      "date": "2026-12-13",
+      "total": 80,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 10,
+       "product": 6,
+       "data": 0,
+       "other": 62
+      }
      }
     ]
    },
    "news": [
     {
      "title": "How to self-host n8n with Docker",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91eTF3ZS1lcE95ZEJjRkJaLW52Y2VyMi1NSVJHWWpwc2ZCblk2dktxNHJkTXhMSE1relA1cXQtNXlZRXE5STVKRE9rdjVQVWNjQ2NvYTYyaldaYkpWTTFnTEpYVjVvemVrbWRzalNGM0lXWjFqQjg4bHpiajQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vVDYxUFEwMzlLbGVTbmx6M0NTbjBmenZ3bjdraFl6b0lfV21xbHlkZlZkMTQzdjRBUmpxYUVpWURxZlRTWEF4SDlZbWtuQzA2S040RUpkZFMwbEREcW43a2lDcVlWaS0wWVJLVlBDSG5TTkZCeDdEb184N1k?oc=5",
      "source": "Hostinger",
      "sourceUrl": "https://www.hostinger.com",
-     "date": "2026-12-12",
-     "tag": "other"
-    },
-    {
-     "title": "Hostinger Managed apps: How to set up and manage n8n",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVTZscFFNUnNTWEhzS2VyLXBfbXdYV1NPUU1UdnY0VmczUmpDMUJfbnVKYmZ5Q0hYNG5tbXJUZFlFN0sxbTgxOTZpRks1cXRvWV9YWFJWOWllZnlYWExPbFRwZUgtM3N2X3dfNEJycDE2N2FwOVF3eDA1WndNcWlYdlJxclRkV2RaQVBqS1RVbw?oc=5",
-     "source": "Hostinger",
-     "sourceUrl": "https://www.hostinger.com",
-     "date": "2026-12-12",
+     "date": "2026-12-11",
      "tag": "other"
     },
     {
@@ -457,9 +461,17 @@
      "sourceUrl": "https://www.crn.com",
      "date": "2026-12-11",
      "tag": "other"
+    },
+    {
+     "title": "Another Duo and n8n Crush the AI Black Box, Without AI — LBB",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDBFdEpJRm5tNHlJVmQtcExhUk5xOXpmX2QwSjMxWTNFRWlCVTU1aTNCcmRwWU16ekp1eUlxVnU5MGs0WTdUNHhWdFhCZTgxMHJWRUhtNTlDRHFDWDhHVHFjWWkyc2dfeS15bWNTc0Vjcjg2ZldmdkhvdHlNQUNtdE9EcjlUTnM?oc=5",
+     "source": "LBB - Little Black Book",
+     "sourceUrl": "https://lbbonline.com",
+     "date": "2026-12-11",
+     "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Synthesia": {
    "roles": {
@@ -511,7 +523,7 @@
      "other": 14
     },
     "source": "ashby",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "history": [
      {
       "date": "2026-11-17",
@@ -812,10 +824,30 @@
        "data": 0,
        "other": 14
       }
+     },
+     {
+      "date": "2026-12-13",
+      "total": 19,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 3,
+       "product": 1,
+       "data": 0,
+       "other": 14
+      }
      }
     ]
    },
    "news": [
+    {
+     "title": "BK NJ vs BK Synthesia Pardubice scores & predictions",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaXFLTkg5TXdoWmRkSTFPc1ZOWDFxRndqekE2RU1Id2ZhYmIzUnNxLVpnRzFvcTZMZG8xWnZ1cFVkRFd3blpUQ3JpcGJIaVp1VTVQdmJtR3JkYnptSmJRQ2dhLW85Yy14N0JFM2g4VHNQT25QUkYtdy02anYwZkREcWVKNF9Ud0pKY29rNjg1RzZmUQ?oc=5",
+     "source": "Sofascore",
+     "sourceUrl": "https://www.sofascore.com",
+     "date": "2026-12-11",
+     "tag": "other"
+    },
     {
      "title": "Synthesia Launches Free Detector for Its AI-Generated Videos",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTERfY3NneVFUYkFoYmE2Y29qSm9WUGZhR1c2STZaODV5bjVEWXVmV28tNWxudjJVZVpfdUNBNXUtMEc5bGNfb1VrQkRMZUlfV240ak9wV1BWcEdYeHpXdDZIQ1JlM2xqT0piUzE3SURsUENEMWF2SExQSEc3akRoYWtpZUtISm9lRGc?oc=5",
@@ -831,17 +863,9 @@
      "sourceUrl": "https://appinventiv.com",
      "date": "2026-12-01",
      "tag": "other"
-    },
-    {
-     "title": "Synthesia: AI Video Avatars, US$4bn Value & the Fortune 100",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUk9KOWFydzVVQkdaeDAyb0tvVkVkMU9SWDVhNTlZY0w4MXVYNVc1NjctWEozRlVHcWw2V19qTVc0RThWX0tpYnJKT3JoWHQ3TkJoSEVQMkl5NU1qMElFVnFIUkRyYjNjaUFCeEs1RzZfNTlySGlQV1EyTjA2dHJBN1pBYTZUNFFwZlpV?oc=5",
-     "source": "AI Magazine",
-     "sourceUrl": "https://aimagazine.com",
-     "date": "2026-11-20",
-     "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Parloa": {
    "roles": {
@@ -918,7 +942,7 @@
      "other": 28
     },
     "source": "ashby",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "history": [
      {
       "date": "2026-11-17",
@@ -1219,6 +1243,18 @@
        "data": 1,
        "other": 28
       }
+     },
+     {
+      "date": "2026-12-13",
+      "total": 37,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 6,
+       "product": 1,
+       "data": 1,
+       "other": 28
+      }
      }
     ]
    },
@@ -1248,7 +1284,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Lovable": {
    "roles": {
@@ -1517,7 +1553,7 @@
      "other": 38
     },
     "source": "ashby",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "history": [
      {
       "date": "2026-11-17",
@@ -1818,10 +1854,30 @@
        "data": 7,
        "other": 38
       }
+     },
+     {
+      "date": "2026-12-13",
+      "total": 79,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 28,
+       "product": 4,
+       "data": 7,
+       "other": 38
+      }
      }
     ]
    },
    "news": [
+    {
+     "title": "Build a Client Onboarding & Job-Tracking Platform Using Lovable AI",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jV1IzRGJWYkh4TlMzQjZHMnF2WXMySlRQcDFCejZlelhDa3o2T3hCcFMtR3pNVnZwTmlCdDNmTmRJTFJUOWRiZHFEQ1VOUHkwSF9kbjFhTnhaTGlzZzJvZ0lnQ2wzSGM?oc=5",
+     "source": "The Economic Times",
+     "sourceUrl": "https://economictimes.indiatimes.com",
+     "date": "2026-12-13",
+     "tag": "other"
+    },
     {
      "title": "Lovable grew from regex to 100-agent fleets",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOVhYbF9ORFpfMDFSX2RSdXhQdGw2dzhhVW13M2lJTC1ORE1LT3FGbGtWdk1PT3dkVmJFWWEwdFF3azNsUGpvdlJLcHlaN1VaWGw0SDZFd0ZucjUxeVlVQUJGVEEyZzBncHVOSnhRRW55NFp1UG5VblY2aTNNaENXMzBVY3pXQ0lVQWZBNUY1Vk15OUZENi1MTXBmUERRNjJFZkRsRG12ZDcxQQ?oc=5",
@@ -1831,23 +1887,15 @@
      "tag": "other"
     },
     {
-     "title": "59 European tech leaders, from ElevenLabs, Lovable and DeepL to LeCun and Aghion, demand a dedicated AI budget from the EU",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRGtQelJtUHV5RUM4NER6OFYzOTVLRjl0ZGdGczNXMjZoNU5QQ1lsNmd4ME9XUURaVDRyWk9KZldMQm9oanVaTHh1cFFkZC15Zks5eldoWUFzbkN6aktGSFhYMF9WLUk1YVpJZElDWUhxTFRfTkFPd3F6UGlBcWVmaF9la0YyRm9qbTU0dTFvUktKdHFPdDZKdmhOSHhPUDNQcl9xaVVHRXR0c242WVZtbHdSUTVVNU1hTDk2ZEsyTFlyYXg5Y0I0Nk96dE9sanBhTVg2ckFKcDl5ZUV4eFp5WG8zSVJfRE9k?oc=5",
+     "title": "Anton Osika: Lovable users now build whole companies, not just apps",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNzVhck5rcFBrS3JaaFp4cUpuN00tZm0yOXpzS2J2cGJxY2Y0OEZpZlF6Z1pzVE5XNTFhcXdpNnFTOXl0VkJRWWZVTlAtN0ZNdktXU2xlMGpXelkzcmFCMld4NUpsUkdKZWRkQ1RIUzZ0VTNHZVVEUkpFRkRoaVJENDQ2M0VXNmRDcE9SSEo2Y2RmQjJ2aXJhRURNblpYT2Rm?oc=5",
      "source": "Dealroom",
      "sourceUrl": "https://app.dealroom.co",
-     "date": "2026-11-20",
-     "tag": "other"
-    },
-    {
-     "title": "Lovable at Two: 70M Projects Signal AI-Native Development Goes Mainstream",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZm1sMFJUbGVlQUl0OGZmOHc0Mm0zeFgyaTZGZXkwQlJsd1MwMVRSVEhqSVdCbmdUUjRaWUZRaFR6czZBeHkxWlZNSWdZSDk2VHZKanZ0eFpiVDg0UjB3eFFoSjhSWjFGNmJwb2FucmRSa0FVMUtFREhHdmctc095c2g3ZG1OejRhb0NjNTlKZzFlSjZlNDRnZHBRX3ZVWFMwbXloTzhjNWlEN1E?oc=5",
-     "source": "The Futurum Group",
-     "sourceUrl": "https://futurumgroup.com",
-     "date": "2026-11-20",
+     "date": "2026-11-25",
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Moss": {
    "roles": {
@@ -1898,7 +1946,7 @@
      "other": 27
     },
     "source": "ashby",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "history": [
      {
       "date": "2026-11-17",
@@ -2199,11 +2247,23 @@
        "data": 0,
        "other": 27
       }
+     },
+     {
+      "date": "2026-12-13",
+      "total": 32,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 4,
+       "product": 0,
+       "data": 0,
+       "other": 27
+      }
      }
     ]
    },
    "news": [],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Langdock": {
    "roles": {
@@ -2248,7 +2308,7 @@
      "other": 0
     },
     "source": "ashby",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "history": [
      {
       "date": "2026-11-17",
@@ -2549,18 +2609,22 @@
        "data": 0,
        "other": 0
       }
+     },
+     {
+      "date": "2026-12-13",
+      "total": 4,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 0
+      }
      }
     ]
    },
    "news": [
-    {
-     "title": "Welcoming Pretty Technologies to Langdock | Langdock Blog",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HbjdPZXlXOHNwSEVmek5ycFpjMjdRWExVYUc0dXpNdXdDS1ViQ3pxY1dyUG9xY0NBd2Y0?oc=5",
-     "source": "Howl.Link",
-     "sourceUrl": "https://t.co",
-     "date": "2026-12-10",
-     "tag": "other"
-    },
     {
      "title": "Hendrik Hofstadt joins Langdock as CTO",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HbFdtenkyRzN4NzJ5UHN4M3ZaaVhnR1AtNzA0U0ltY25zREMwVWluMmEyOURLLW9IQ3d5V2U1Nm45RnR6a3VXbld2d1l3QzZoenhRX01XYjRCVngzaXhFdTJGTm9oc2NoREs2QXUxRWd6VURUMWt5c2ZweXI?oc=5",
@@ -2576,9 +2640,17 @@
      "sourceUrl": "https://startupfortune.com",
      "date": "2026-09-19",
      "tag": "other"
+    },
+    {
+     "title": "Langdock Relocates Legal Headquarters to Germany, Aims to Become Europe's Next Hyperscaler",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vZHl3djR2NThEbThuYlhQSG9ULUVYTktYcG5NTDJfZWxxWGdlekhna1pPY3llbWJvc2x5Z2pHLWJLdkJaeDlCU01vWW9xZU9XRTZUSlhfZ2Q1QlV1ejVTT1VibWZERWxOT0N2MzJWenZwR0hUdnc?oc=5",
+     "source": "finance.biggo.com",
+     "sourceUrl": "https://finance.biggo.com",
+     "date": "2026-09-16",
+     "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Pennylane": {
    "roles": {
@@ -2697,7 +2769,7 @@
      "other": 190
     },
     "source": "ashby",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "history": [
      {
       "date": "2026-11-17",
@@ -2998,6 +3070,18 @@
        "data": 2,
        "other": 190
       }
+     },
+     {
+      "date": "2026-12-13",
+      "total": 206,
+      "design": 5,
+      "counts": {
+       "design": 5,
+       "engineering": 7,
+       "product": 2,
+       "data": 2,
+       "other": 190
+      }
      }
     ]
    },
@@ -3027,7 +3111,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Skalar": {
    "roles": {
@@ -3086,7 +3170,7 @@
      "other": 9
     },
     "source": "ashby",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "history": [
      {
       "date": "2026-11-17",
@@ -3387,6 +3471,18 @@
        "data": 2,
        "other": 9
       }
+     },
+     {
+      "date": "2026-12-13",
+      "total": 15,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 2,
+       "product": 1,
+       "data": 2,
+       "other": 9
+      }
      }
     ]
    },
@@ -3408,7 +3504,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Avelios Medical": {
    "roles": {
@@ -3527,7 +3623,7 @@
      "other": 32
     },
     "source": "ashby",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "history": [
      {
       "date": "2026-11-17",
@@ -3828,6 +3924,18 @@
        "data": 2,
        "other": 32
       }
+     },
+     {
+      "date": "2026-12-13",
+      "total": 48,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 9,
+       "product": 4,
+       "data": 2,
+       "other": 32
+      }
      }
     ]
    },
@@ -3857,7 +3965,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "1KOMMA5°": {
    "roles": {
@@ -4022,7 +4130,7 @@
      "other": 331
     },
     "source": "personio",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "history": [
      {
       "date": "2026-11-17",
@@ -4323,18 +4431,22 @@
        "data": 0,
        "other": 331
       }
+     },
+     {
+      "date": "2026-12-13",
+      "total": 355,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 16,
+       "product": 8,
+       "data": 0,
+       "other": 331
+      }
      }
     ]
    },
    "news": [
-    {
-     "title": "1KOMMA5° - Home Energy and Solar",
-     "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9EOUEwNGVZdnBwS1YzWFRjeTNlMzdhNnJvTHRUU21QWVFVbGxsT0FqNVJ3SmdMTUM1bWJIYVp1ODE?oc=5",
-     "source": "yespress.io",
-     "sourceUrl": "https://yespress.io",
-     "date": "2026-12-04",
-     "tag": "other"
-    },
     {
      "title": "Powering on together: Adelaide United and 1KOMMA5° extend partnership",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT3labVl0bWJNMGFJWjlWV2liUlBORThYZ3RVSS1hazdpcmR2SGM0NmFrdkJkREl2TGxhZm5ickJyQzVmNXBjRkYxMU53N0pIRWJNZ0xDN19pb2otTGp4WElzc3JBdThKbHdGM3VocWZocFhlQzZJZ2ZkdUxJVWNWWHNjdk9RN0E5U0hBN3NLeEcwS3ZDQ042VWpWelZENWZaemlJRmdR?oc=5",
@@ -4350,9 +4462,17 @@
      "sourceUrl": "https://www.osborneclarke.com",
      "date": "2026-10-19",
      "tag": "funding"
+    },
+    {
+     "title": "Home Energy Cleantech Startup 1KOMMA5° Raises €70 Million at Unicorn $1.35 Billion Valuation",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUGVxMmFlc2F6T2RHZEFpdHc4ajVnUGh2WU0xbm5jYllTNjg0Tl9FZ3NTTUJkSkE4bWtwZUlkRU9QdkhoTlNlMnAzRER4Mnlscm5NT3kxR1JqbTE4YUVnSElidFZKNUJiT2xYWjNMa2Fob3pDUU1oeWhuV1FiVnB1LVBLZHJNWE1aVUt3N1dTMklaSnpDRkQzSVZxNFZaX0NuVURLZjQxMDVvbEttNEhybUgtYUVUams?oc=5",
+     "source": "ESG Today",
+     "sourceUrl": "https://www.esgtoday.com",
+     "date": "2026-10-14",
+     "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Sereact": {
    "roles": {
@@ -4416,7 +4536,7 @@
      "other": 42
     },
     "source": "ashby",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "history": [
      {
       "date": "2026-11-17",
@@ -4717,6 +4837,18 @@
        "data": 1,
        "other": 42
       }
+     },
+     {
+      "date": "2026-12-13",
+      "total": 49,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 1,
+       "other": 42
+      }
      }
     ]
    },
@@ -4731,9 +4863,9 @@
     },
     {
      "title": "Sereact, MS Direct and BESTSECRET Start Live Operations of NVIDIA-Powered Dual-Arm Returns Handling Program for Fashion",
-     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPbVlYVEo0RGJycHphSEc5SHpjV2pYTkI4aFNEbFpFSFRQbllGeEhKT2ZTd1ZWZ0JMOWZteWVValROMGFfc2J3bTlUc3dmTzAzekJ4N0hfUm9OYy1qRjVNX0YwTl9ndUduajRpZVVFZGd0dHFINkdacTU4dVdLWDJKLW9Ba3FoMC1fNm84SzRCQVJaVEpSN2Jkbmxxb0JMbWRFbmZzNlZ6WmNOZzMwNk1vbkhRZmNBaUlpLVRHTXJ4SjFfR0JsQl9RWS13dWJTVVVkRk9NSV9nb1pBSjkxNWpqZzNRQVZ2UUlENlpDVDJiVVEtVWdTYXpReTVLWktFcUNJckdSREJsTktGZEhmVGMxandTM2MzX0dudWRkUNIBogJBVV95cUxOWlo0a1Fyem4yVlgtOHhpeVhwUzhjY1JEQXZvQnlpQldFdmc1Q0I5Mk9sS1l0eXE1Rzc5WlhhN3ZNNFc3Y3dKc01XVWRhdGdyX3lMSHRWdERSaE5FWEczRkV4dHhfMnNwN3BybG1BMlUxM1RZWG91YklHOTVaUExBakhHdkZrZkw2VHFSd3llalY1Y245Qk1DZ0d3Zm5SVUMzaG1IclYwTTJFX0xfdUtRdk55ZmF4b2xNd0NOc2RPdEx3bDM0MV94Z01OZV9CbkwxQ2VuVWFveU9FV2dpTUFKT04xb1dVVFUtYV94endjNFU2UzdXR2JJNnpBRnRPOU53azJKM3VZZHB2V1lrZGM2UTFOUmszLU5mb2RHS2FwUk1odw?oc=5",
-     "source": "The Manila Times",
-     "sourceUrl": "https://www.manilatimes.net",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTdSeFgtbE5Ya2IzV3dLd3M4eVF3NS1GOFMzM1Nxd1J6MllZc0FMaFlObUlET09xMkNqbjFSLTBrOEIyT2hiOW1LM1llVGlsbTNxMGI3WWZkY19KQXQ2bkpCaGY4Yl9tR1lseTlBRS02WXB3UHdiY05vOXdVQUFiNEVaU1NuNXBMQ0VTMUpqbC1vWEF1SzVfZ1hxVTdHa0U?oc=5",
+     "source": "Yahoo Finance",
+     "sourceUrl": "https://finance.yahoo.com",
      "date": "2026-11-30",
      "tag": "other"
     },
@@ -4746,7 +4878,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Lio": {
    "news": [
@@ -4775,7 +4907,7 @@
      "tag": "hire"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Tendos": {
    "news": [
@@ -4796,7 +4928,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Atira": {
    "news": [
@@ -4825,7 +4957,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "ClearOps": {
    "news": [
@@ -4854,7 +4986,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Causa Prima": {
    "news": [
@@ -4867,23 +4999,23 @@
      "tag": "funding"
     },
     {
-     "title": "Causa Prima Raises $20M to Expand US Operations, Deploy AI Agents for B2B Payments",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZW16UnhoOWcwU2oyOUdxUnd5cDFaY214ZDBaMm1rUk93RDA0WmRvek1xZDVFMDQzUFFWSi1XYWM3dUdaUkZlODdOUUJMRUtRYkVmdEZjalpCSTFSdXZYQjI2ZUd1eEFZYTNHVXJYcVNLLVUxTl93TGhHTXJpZmc3SWdkYndlQTZRWUxIZlh1NXBMRUJSREZXZk5pNHloUENvRlk2cnFrYnVwNjlGOTZIUkFyOGhMSENWRG4w?oc=5",
-     "source": "citybiz",
-     "sourceUrl": "https://www.citybiz.co",
-     "date": "2026-10-14",
-     "tag": "funding"
-    },
-    {
      "title": "Causa Prima raises $20m to end B2B billing disputes",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUWRJaEZvVGhMTUpuOTI1dDRwczJpcjdGMFZTOE9mU2h3eHNsVlNIMnBIUGRLQUdoWVBiOW0yVEVQa3dSSnJOcFk1SlBaelhpNXJyaWlUZDhDZjVxdm10cEdfdFlxTWdkcnoyWF9zWTNlVmc0R0JxM3ZDcWVGRjFsLTZzdlF3QzhvZE8tN2ln?oc=5",
      "source": "FinTech Global",
      "sourceUrl": "https://fintech.global",
      "date": "2026-10-14",
      "tag": "funding"
+    },
+    {
+     "title": "Causa Prima Raises $20M to Expand US Operations, Deploy AI Agents for B2B Payments",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZW16UnhoOWcwU2oyOUdxUnd5cDFaY214ZDBaMm1rUk93RDA0WmRvek1xZDVFMDQzUFFWSi1XYWM3dUdaUkZlODdOUUJMRUtRYkVmdEZjalpCSTFSdXZYQjI2ZUd1eEFZYTNHVXJYcVNLLVUxTl93TGhHTXJpZmc3SWdkYndlQTZRWUxIZlh1NXBMRUJSREZXZk5pNHloUENvRlk2cnFrYnVwNjlGOTZIUkFyOGhMSENWRG4w?oc=5",
+     "source": "citybiz",
+     "sourceUrl": "https://www.citybiz.co",
+     "date": "2026-10-14",
+     "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Lanes & Planes": {
    "news": [
@@ -4912,7 +5044,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Secfix": {
    "news": [
@@ -4933,7 +5065,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Voiceline": {
    "roles": {
@@ -4944,7 +5076,7 @@
     "history": []
    },
    "news": [],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Sinpex": {
    "news": [
@@ -4973,7 +5105,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Rencore": {
    "news": [
@@ -4986,7 +5118,7 @@
      "tag": "hire"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Elevatry": {
    "news": [
@@ -5015,18 +5147,10 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Interloom": {
    "news": [
-    {
-     "title": "Interloom’s new chapter: agents that improve with every case",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9nRTFoT1QyWldZdC1JY01COVdtZFh5NW02RzhCc1p2Y1JIa2lDT1dsa3daN0dTU1hHOHNj?oc=5",
-     "source": "Howl.Link",
-     "sourceUrl": "https://t.co",
-     "date": "2026-12-10",
-     "tag": "other"
-    },
     {
      "title": "Exclusive: Interloom, which wants to solve AI agents' 'tacit knowledge' problem, raises $16.5 million in VC funding",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWjRsSmNmQ3M4clY5alRPV1VSZVNrazQ5U3BwTWlGQzBtVHpHOXV6QnQxNDAyOGo4N2M2YXBQT1k5cjItbVBxUnkxWTRlTWh4S1pXbm9CbEZoN1FwMXM4blAzeE5HY2ZySGlGVFRwWUdTTW1icFdnRVo3aEFJdm5IYkdmWC14WkVQUndFTWpB?oc=5",
@@ -5044,11 +5168,11 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Finn": {
    "news": [],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "NavVis": {
    "news": [
@@ -5069,18 +5193,26 @@
      "tag": "other"
     },
     {
-     "title": "Eyeing a Billion-Dollar Market: Fresh Capital for NavVis",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdnIwYW9NbDZ5bTUtRWZhSkdLRmYzOVhPMklLbGd6c0gyLXpBQVJUMGFNYWJGMld6TWhsN1IxUTJNc2VwWnd2dTlueUJiRTFVQmlQdDFMWnlVS185eVc4dzN0cVV6SG9pbVpydmpPMDN5Zkp1MFFNV09FZmR0UzdjVVpLNG54Y19idmN6c1ZsX2F1NXdBVzlEZQ?oc=5",
-     "source": "Munich Startup",
-     "sourceUrl": "https://www.munich-startup.de",
-     "date": "2026-09-30",
-     "tag": "other"
+     "title": "NavVis introduces agile handheld capture device for reliable as-built data at scale",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGpCOXM1WHVQaDdzdUxCZ0tZZ0hEbHF5QnFwU0t1ckdFa2RPcVdKeEM4Rm5EMjFKZGd4S1d6eGY0RDd2ZUxFaV9iNzZVNzJ2bHd5c1VJdmNKdnhnaVRhMU5vWU54NWxlNW45UV9nZGgwOW1HVjdoUFFmZDh4aG12eFRiRHhoUy1hcFJ0d2lIWkhSYkFEWTZGOTJVTVFkM1JKeGNwQ0cyNFVBdExudzExaXZvQlA5SnZ6Wk9aSHAzTQ?oc=5",
+     "source": "GIM International",
+     "sourceUrl": "https://www.gim-international.com",
+     "date": "2026-09-10",
+     "tag": "launch"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Limehome": {
    "news": [
+    {
+     "title": "Neue Standorte in sieben Ländern: Limehome setzt auf Sylt und Spanien",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOazhNdnAzX0czbC1RVm9CRzYyNmZiaGptUkFlUTdnV1gxR0d6TzlUcUJlX2VDYWZwZ1d0NGtOZHlab0stcm5xaXhlY1draTl3VnRjMFFTVzdnakxmM3NRYS14YThDZ3F4T2ZyWE0telNiZUpsYnhyUC1NWTlXRkZWS2JXR3lnXzVpRlJOc0Fib1VIQ05PeHA3WFlfTWxQcUo3alRkby1RU0tHeHZVemhfVWJUd2s4LWs?oc=5",
+     "source": "fvw|TravelTalk",
+     "sourceUrl": "https://www.fvw.de",
+     "date": "2026-12-10",
+     "tag": "other"
+    },
     {
      "title": "Conversion: Limehome bringt Serviced Apartments in Frankfurter Bürohaus",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQks4VTZZWW0zU2plTVFkY2dGU3dNMG56dTVIQmJJSTFlbk5wdFlENmF4Ukp2eXpEamxkOVBTZlFHd3lFR1JWSUdsNFU2TGNhWU9tVGE0TXNCTk14N0RFZ3c3Q3pHNkszeEgzQzBNZjdrb05XMVFqWnhEN08tMmlJNm1ORFE4LXNmVFY1YkRldzJpUE9FaWxTN1U3MG9KUVJGVnhXeDNNemFGekRsZDNVUkhPeG0?oc=5",
@@ -5096,17 +5228,9 @@
      "sourceUrl": "https://assetphysics.com",
      "date": "2026-10-22",
      "tag": "other"
-    },
-    {
-     "title": "Limehome signs first lease with Aroundtown in Frankfurt",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa3pDTlJIanNnOTdMa2RibEh5SEtQQ0Vsa3hhVk05OFNlbE1Ndm16Z0w4QXhoWkJqWnhqRWZLejdvZWdFTzRtQUpIZTZuZHctcERqZkVCMGlxVHJTZkw1T2xPMS11N29ZaE9HM1NtNjFMYVRuUnlYUG5raVM3bzFKaG5JNXg?oc=5",
-     "source": "Serviced Apartment News",
-     "sourceUrl": "https://servicedapartmentnews.com",
-     "date": "2026-08-28",
-     "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Microagi": {
    "news": [
@@ -5119,7 +5243,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Entrix": {
    "news": [
@@ -5148,7 +5272,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-12"
+   "newsChecked": "2026-12-13"
   },
   "Twaice": {},
   "Allo": {},
