@@ -1,7 +1,7 @@
 "use client"
 
 import * as React from "react"
-import { ArrowDownRightIcon, ArrowUpRightIcon, MinusIcon, SparklesIcon, TrendingUpIcon } from "lucide-react"
+import { ArrowUpRightIcon, SparklesIcon, TrendingUpIcon } from "lucide-react"
 
 import {
   GROUP_COLOR,
@@ -26,6 +26,7 @@ import { Label } from "@/components/ui/label"
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip"
 import { CopyLink } from "@/components/radar/copy-link"
 import { NewMark, useHighlightOnView } from "@/components/radar/new-mark"
+import { RolesSparkline } from "@/components/radar/roles-sparkline"
 import { StatusSelect } from "@/components/radar/status-select"
 import {
   FAMILY_VIEWS,
@@ -41,6 +42,7 @@ import {
   type RoleLink,
 } from "@/lib/feed"
 import { addedSince, usePreviousVisit } from "@/lib/seen"
+import { seriesTone, type RolePoint } from "@/lib/sparkline"
 import { cn } from "@/lib/utils"
 
 /** Long lists (All at a big company) end with a link to the careers page. */
@@ -484,7 +486,33 @@ function Tracking({
   )
 }
 
-/** Hiring signal from the daily snapshot: new design roles in 30 days and the total-roles trend. */
+const TONE = {
+  up: "text-emerald-600 dark:text-emerald-400",
+  down: "text-rose-600 dark:text-rose-400",
+  flat: "text-muted-foreground",
+} as const
+
+/** "design roles" for the selected family. All stays "roles". */
+function familyRolesNoun(family: FamilyView): string {
+  if (family === "designer") return "design roles"
+  if (family === "developer") return "engineering roles"
+  if (family === "pm") return "product roles"
+  return "roles"
+}
+
+/** Screen-reader sentence for the sparkline. Counts and dates, no invented days. */
+function seriesText(series: readonly RolePoint[], family: FamilyView): string {
+  const noun = familyRolesNoun(family)
+  if (series.length === 1) {
+    const n = series[0].count
+    return `${n} open ${n === 1 ? noun.replace(/roles$/, "role") : noun}`
+  }
+  const first = series[0]
+  const last = series[series.length - 1]
+  return `Open ${noun} per day, from ${first.count} on ${fmtDay(first.date)} to ${last.count} on ${fmtDay(last.date)}, ${series.length} recorded days`
+}
+
+/** Hiring signal from the daily snapshot: new roles in 30 days, and open roles per stored day. */
 function HiringLine({ name, family }: { name: string; family: FamilyView }) {
   const sig = hiringSignal(name, family)
   const noun = FAMILY_VIEWS.find((f) => f.value === family)!.kpi.replace("open ", "")
@@ -498,40 +526,41 @@ function HiringLine({ name, family }: { name: string; family: FamilyView }) {
       </p>
     )
   }
-  const t = sig.trend
-  const delta = t ? t.to - t.from : 0
+  const series = sig.series
+  const tone = seriesTone(series)
+  const text = seriesText(series, family)
   return (
-    <div className="flex flex-col gap-1 rounded-md bg-muted/50 px-3 py-2 text-xs">
+    <div className="flex flex-col gap-1.5 rounded-md bg-muted/50 px-3 py-2 text-xs">
       <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
         <span className="flex items-center gap-1 font-medium">
           <TrendingUpIcon className="size-3.5" aria-hidden />
           Hiring signal
         </span>
-        {/* From the ATS publish dates, so this is real from day one; only the trend needs history. */}
+        {/* From the ATS publish dates, so this is real from day one; the sparkline needs stored days. */}
         <span>
           {sig.new30 > 0
             ? `${sig.new30} ${sig.new30 === 1 ? noun.replace(/s$/, "") : noun} posted in the last 30 days`
             : `No new ${noun} in 30 days${sig.newestPublished ? ` (newest posted ${fmtDay(sig.newestPublished)})` : ""}`}
         </span>
-        <span className="flex items-center gap-1">
-          {t ? (
-            <>
-              {delta > 0 ? (
-                <ArrowUpRightIcon className="size-3.5 text-emerald-600 dark:text-emerald-400" aria-hidden />
-              ) : delta < 0 ? (
-                <ArrowDownRightIcon className="size-3.5 text-rose-600 dark:text-rose-400" aria-hidden />
-              ) : (
-                <MinusIcon className="size-3.5" aria-hidden />
-              )}
-              {`${t.from} → ${t.to} open roles since ${fmtDay(t.since)}`}
-            </>
-          ) : (
-            <span className="text-muted-foreground">
-              Tracking since {fmtDay(sig.since)} · the roles trend shows after a week
-            </span>
-          )}
-        </span>
       </p>
+      {series.length >= 2 ? (
+        <div className="flex items-center gap-2">
+          <RolesSparkline points={series} className={cn("min-w-0 flex-1", TONE[tone])} />
+          <p className="shrink-0 tabular-nums text-muted-foreground">
+            <span className="sr-only">{text}</span>
+            <span aria-hidden="true">
+              <span className={TONE[tone]}>
+                {series[0].count} → {series[series.length - 1].count}
+              </span>
+              {` since ${fmtDay(series[0].date)}`}
+            </span>
+          </p>
+        </div>
+      ) : series.length === 1 ? (
+        <p className="tabular-nums">{text}</p>
+      ) : (
+        <p className="text-muted-foreground">No daily counts stored yet · tracking since {fmtDay(sig.since)}</p>
+      )}
       <p className="text-muted-foreground">Roles checked {fmtDay(sig.checked)}</p>
     </div>
   )

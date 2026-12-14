@@ -14,6 +14,8 @@ const feedPath = new URL("data/feed.json", ROOT)
 const prev = existsSync(feedPath) ? JSON.parse(readFileSync(feedPath, "utf8")) : { companies: {} }
 
 const today = new Date().toISOString().slice(0, 10)
+// One open-role count per company per day. Older than this drops off the snapshot.
+const HISTORY_DAYS = 90
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 const UA = { "user-agent": "funding-radar-refresh/1.0 (funding radar)" }
 
@@ -77,7 +79,7 @@ async function roles(name, src, before) {
     const history = [
       ...(before?.history ?? []).filter((h) => h.date !== today),
       { date: today, total: all.length, design: design.length, counts },
-    ].slice(-60)
+    ].slice(-HISTORY_DAYS)
     return { total: all.length, design, families, counts, source: careers.type, checked: today, history }
   } catch (e) {
     console.warn(`roles ${name}: ${e.message}`)

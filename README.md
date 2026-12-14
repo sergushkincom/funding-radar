@@ -25,7 +25,7 @@ One screen for one question a job search keeps coming back to: **who has fresh m
 - **Find.** Search, quick presets (Best bets, Fresh money, Munich only, Warm intros, Staff+ roles), clickable KPIs, and [ReUI](https://reui.io) Filters for group, chance, role level, workplace, round stage, freshness and amount.
 - **Company panel:**
   - the chance with its five factors;
-  - the round, the open roles with links, and the hiring signal (roles posted in the last 30 days);
+  - the round, the open roles with links, and the hiring signal (roles posted in the last 30 days, and a sparkline of open roles per day);
   - the latest news with source links;
   - links to the site and the careers page.
 - **Track.** Status per company (Saved, Applied, Intro sent, Interviewing, Rejected, Offer), a follow-up date and a one-line note. They are stored in your browser only (localStorage).
@@ -62,7 +62,7 @@ The rules live in `lib/radar.ts`. Gaps in the data stay `[TBC]`; nothing is esti
 
 ## Daily refresh
 
-A GitHub Actions workflow runs `scripts/refresh.mjs` every morning (05:15 UTC). It commits the new `data/feed.json`, and Cloudflare Pages redeploys.
+A GitHub Actions workflow runs `scripts/refresh.mjs` every morning (05:15 UTC). It commits the new `data/feed.json`, and Cloudflare Pages redeploys. Each company keeps the last 90 daily open-role counts. A run that only repeats those counts does not commit, so a quiet morning does not redeploy the site.
 
 There are no API keys, no database and no backend: public feeds in, a JSON file out.
 
