@@ -1,6 +1,9 @@
 // The daily snapshot from scripts/refresh.mjs (GitHub Actions): open roles and company news.
 import feedJson from "@/data/feed.json"
 import sourcesJson from "@/data/sources.json"
+import { rolePoints, type RolePoint } from "@/lib/sparkline"
+
+export type { RolePoint }
 
 export type FeedRole = { title: string; url: string; loc: string; published: string | null }
 export type FamilyCounts = { design: number; engineering: number; product: number; data: number; other: number }
@@ -41,8 +44,8 @@ export type HiringSignal = {
   new30: number
   /** The newest publish date among those roles, to say when the current role went up. */
   newestPublished: string | null
-  /** Total open roles now vs. the oldest snapshot within the last 7–30 days (null until there is one). */
-  trend: { from: number; to: number; since: string } | null
+  /** Stored daily open-role counts for this family. Only days the refresh wrote down. */
+  series: RolePoint[]
   /** First snapshot day: "tracking since". */
   since: string
   checked: string
@@ -55,15 +58,10 @@ export function hiringSignal(name: string, family: FamilyView): HiringSignal | n
   const list = familyList(r, family) ?? []
   const dated = list.map((d) => d.published).filter((d): d is string => !!d)
   const new30 = dated.filter((d) => now - day(d) <= 30 * 864e5).length
-  // A week back at least, so one day's noise doesn't read as a trend.
-  const base = r.history.find((h) => {
-    const age = now - day(h.date)
-    return age >= 7 * 864e5 && age <= 30 * 864e5
-  })
   return {
     new30,
     newestPublished: dated.sort().at(-1) ?? null,
-    trend: base && r.total !== null ? { from: base.total, to: r.total, since: base.date } : null,
+    series: rolePoints(r.history, family),
     since: r.history[0]?.date ?? r.checked,
     checked: r.checked,
   }
