@@ -3,7 +3,7 @@
  "companies": {
   "n8n": {
    "roles": {
-    "total": 78,
+    "total": 77,
     "design": [
      {
       "title": "Head of Product Design",
@@ -89,12 +89,6 @@
        "published": "2026-10-22"
       },
       {
-       "title": "Senior Product Manager - Core Experience",
-       "url": "https://jobs.ashbyhq.com/n8n/98d8bc2f-ee58-4732-8977-61a761aac8b0",
-       "loc": "Germany",
-       "published": "2026-11-19"
-      },
-      {
        "title": "Senior Product Manager (Licensing & Billing)",
        "url": "https://jobs.ashbyhq.com/n8n/163162f1-9873-45b4-932e-aff27beea78a",
        "loc": "Germany",
@@ -118,7 +112,7 @@
     "counts": {
      "design": 2,
      "engineering": 9,
-     "product": 6,
+     "product": 5,
      "data": 0,
      "other": 61
     },
@@ -451,12 +445,12 @@
      },
      {
       "date": "2026-12-16",
-      "total": 78,
+      "total": 77,
       "design": 2,
       "counts": {
        "design": 2,
        "engineering": 9,
-       "product": 6,
+       "product": 5,
        "data": 0,
        "other": 61
       }
@@ -464,6 +458,14 @@
     ]
    },
    "news": [
+    {
+     "title": "n8n Kuala Lumpur: Workshop - Build It. Let AI Build It. Let the Agent Run It",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYUgzRjN6OUdHWWNQVml2dkJFOXRNUzdkUy00WTk4T25wMzdMYm1EbVgxNWk5Mjd1SzVSdGdsUW9Kekk0OTdRUTY3MEFKQnRfdG5ZYXlKLWdzSlBPbkUzMkZKdmU3Y2h0a3FmRGc2dUhiSmRoa2EwNWdHeXhSTFhMNEFaREF6bF9QN1VRMmh6b3FqRlFWeHNtOGVOTjB0eDhPSXRXc3VpR0N4bnZaYmtBdlN4RW9aS1E5OTJxN1d1Nm1nSTllOE5pV2VVR2lVSzRodTZzbjJlSXRiU3M?oc=5",
+     "source": "Superpower Daily",
+     "sourceUrl": "https://superpowerdaily.com",
+     "date": "2026-12-16",
+     "tag": "other"
+    },
     {
      "title": "Hostinger Managed apps: How to set up and manage n8n",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVTZscFFNUnNTWEhzS2VyLXBfbXdYV1NPUU1UdnY0VmczUmpDMUJfbnVKYmZ5Q0hYNG5tbXJUZFlFN0sxbTgxOTZpRks1cXRvWV9YWFJWOWllZnlYWExPbFRwZUgtM3N2X3dfNEJycDE2N2FwOVF3eDA1WndNcWlYdlJxclRkV2RaQVBqS1RVbw?oc=5",
@@ -478,14 +480,6 @@
      "source": "remio",
      "sourceUrl": "https://www.remio.ai",
      "date": "2026-12-14",
-     "tag": "other"
-    },
-    {
-     "title": "n8n | The 10 Coolest Open-Source Software Tools Of 2026",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd0FMQTlpeEFDOXJuck5iX1FxYzRFNFNYb0RFeS1rOEtuV0FJNTVyV2NGTkdWc3hQcmtISlhnT1k2Rm55eFFRQnFheVA0ZFJXNHJvTmY4WFlWTVBxdFFnbHhaUFJPNE56eXIyMHo1a2hoOGVNMzd5MmdPT1k4bFRJOS1wX1dpWURSYnZqNHBDMW5qal9RbW00OE81MA?oc=5",
-     "source": "www.crn.com",
-     "sourceUrl": "https://www.crn.com",
-     "date": "2026-12-11",
      "tag": "other"
     }
    ],
@@ -1960,6 +1954,14 @@
    },
    "news": [
     {
+     "title": "Lovable Completes First Tender Offer for Eligible Staff and Alumni",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV3A1eDEwQjVscW5fSnZMTTVrY0ROZ01QaTFsS1hMbmNhMXkwNkJ4SFNuZDE3LU5jRHhuVEwxMXFmOWxzaHZicHEzbzBuV2tBMnl1SUU0eC1neDV6Q2hScDJlM0ZWd3YxaE1rRURhc0RnVUExQUw2elU5VXdnVkU4aXp3QTdtd05LM3dUNlBlN19wQQ?oc=5",
+     "source": "Unite.AI",
+     "sourceUrl": "https://www.unite.ai",
+     "date": "2026-12-16",
+     "tag": "other"
+    },
+    {
      "title": "Lovable Adds Databricks Workspace Deployment for AI-Built Apps",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUx5RUdQVFVmcFFKMVk4SGQ1UmxLRURWT29JeS1hekdIbHlqbUJWOUhSV3NJZ3RNQldoSG9KZDVKVW9vS1BSdExtT1BCV25lemF1RUM5ZEFZSjk1bEFua2czX203Rjhtblpxc0lud2FzMTJ4Qmg0bEJad2RFUjV2NUhEak13U0VLdVY3Mg?oc=5",
      "source": "Unite.AI",
@@ -1973,14 +1975,6 @@
      "source": "The Economic Times",
      "sourceUrl": "https://economictimes.indiatimes.com",
      "date": "2026-12-13",
-     "tag": "other"
-    },
-    {
-     "title": "Anton Osika: Lovable users now build whole companies, not just apps",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNzVhck5rcFBrS3JaaFp4cUpuN00tZm0yOXpzS2J2cGJxY2Y0OEZpZlF6Z1pzVE5XNTFhcXdpNnFTOXl0VkJRWWZVTlAtN0ZNdktXU2xlMGpXelkzcmFCMld4NUpsUkdKZWRkQ1RIUzZ0VTNHZVVEUkpFRkRoaVJENDQ2M0VXNmRDcE9SSEo2Y2RmQjJ2aXJhRURNblpYT2Rm?oc=5",
-     "source": "Dealroom",
-     "sourceUrl": "https://app.dealroom.co",
-     "date": "2026-11-25",
      "tag": "other"
     }
    ],
@@ -2022,6 +2016,12 @@
        "url": "https://jobs.ashbyhq.com/moss/285befa2-ad9e-4106-801a-593b73ef0cce",
        "loc": "Berlin",
        "published": "2026-10-27"
+      },
+      {
+       "title": "Senior Security Engineer, Detection & Response (f/m/d)",
+       "url": "https://jobs.ashbyhq.com/moss/4bf6e4e3-6b54-40b4-98fc-89b0413c0e49",
+       "loc": "Berlin",
+       "published": "2026-12-16"
       }
      ],
      "product": [],
@@ -2029,10 +2029,10 @@
     },
     "counts": {
      "design": 1,
-     "engineering": 4,
+     "engineering": 5,
      "product": 0,
      "data": 0,
-     "other": 25
+     "other": 24
     },
     "source": "ashby",
     "checked": "2026-12-16",
@@ -2367,10 +2367,10 @@
       "design": 1,
       "counts": {
        "design": 1,
-       "engineering": 4,
+       "engineering": 5,
        "product": 0,
        "data": 0,
-       "other": 25
+       "other": 24
       }
      }
     ]
@@ -2791,7 +2791,7 @@
   },
   "Pennylane": {
    "roles": {
-    "total": 208,
+    "total": 210,
     "design": [
      {
       "title": "Product Design Manager",
@@ -2903,7 +2903,7 @@
      "engineering": 7,
      "product": 2,
      "data": 2,
-     "other": 192
+     "other": 194
     },
     "source": "ashby",
     "checked": "2026-12-16",
@@ -3234,14 +3234,14 @@
      },
      {
       "date": "2026-12-16",
-      "total": 208,
+      "total": 210,
       "design": 5,
       "counts": {
        "design": 5,
        "engineering": 7,
        "product": 2,
        "data": 2,
-       "other": 192
+       "other": 194
       }
      }
     ]
@@ -3719,7 +3719,7 @@
        "published": "2025-11-13"
       },
       {
-       "title": "Frontend Engineer (all genders)",
+       "title": "(Senior) Frontend Engineer (all genders)",
        "url": "https://jobs.ashbyhq.com/avelios-medical/dc59bf48-4640-451e-853d-f5b610596bb0",
        "loc": "Munich",
        "published": "2025-11-13"
@@ -3731,7 +3731,7 @@
        "published": "2025-11-13"
       },
       {
-       "title": "Full Stack Engineer (all genders)",
+       "title": "(Senior) Full Stack Engineer (all genders)",
        "url": "https://jobs.ashbyhq.com/avelios-medical/9adc378c-a2c8-4e79-9161-5cff10602eef",
        "loc": "Munich",
        "published": "2025-11-13"
@@ -4186,7 +4186,7 @@
   },
   "1KOMMA5°": {
    "roles": {
-    "total": 345,
+    "total": 338,
     "design": [],
     "families": {
      "engineering": [
@@ -4229,7 +4229,7 @@
       {
        "title": "Cost & Value Engineer – Technical Procurement Expert (m/w/d)",
        "url": "https://1komma5grad.jobs.personio.de/job/2932390",
-       "loc": "Köln",
+       "loc": "Berlin",
        "published": "2026-12-11"
       },
       {
@@ -4338,7 +4338,7 @@
      "engineering": 16,
      "product": 7,
      "data": 0,
-     "other": 322
+     "other": 315
     },
     "source": "personio",
     "checked": "2026-12-16",
@@ -4669,14 +4669,14 @@
      },
      {
       "date": "2026-12-16",
-      "total": 345,
+      "total": 338,
       "design": 0,
       "counts": {
        "design": 0,
        "engineering": 16,
        "product": 7,
        "data": 0,
-       "other": 322
+       "other": 315
       }
      }
     ]
@@ -5113,6 +5113,14 @@
    },
    "news": [
     {
+     "title": "Paxon expands fleet to ten with eight additional AI robots from Sereact",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRDRNcXY5NENRLUEySFg3bW0wZFhFWlNVWVQtd3JJZVdjMGZtM0hlR28tVjFON3ZCZVlxRTM1TVNVX3JOV25nSTV0OFlXU0dzWFZmc083RnItY0w3MjVxYWVmdmdtRXZlYnpnZnU3Y1JmMXJRRFl2SjVxYnlQSXZEbFhCOTh5QzFuY01xYmRmMlZiTjlFeFJpczlPWmE3ZVAxWVpqZWJfOFhpQVZabWZIOXpQZUs2UElZSnZRV3NLWnNIQQ?oc=5",
+     "source": "www.marketscreener.com",
+     "sourceUrl": "https://www.marketscreener.com",
+     "date": "2026-12-16",
+     "tag": "other"
+    },
+    {
      "title": "Sereact, MS Direct and BESTSECRET go live in Switzerland with AI powered fashion returns initiative",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQnR6YnBBWEZPeHdxdnhfdGZlbmNJNWdGaDNNb0VNRDRMLTZ6bWg3dUhWZWdxaERmZnRsSDB5ak5MQkxjN1RpRU9fNVFSMWUzNmRCRUxEZEx3cDU4dmI0SFNxdUQ1NE9jd2FCZmRUWnpnVTlvbGJvQmVsSF80M3JScmNvUnkxMUtjMEl0Rm9FNzdaeFRhM2xUdlM4VkgtaDNOVVZuSHZld2txWU1wclJtUXRIQm0tUnlBZmJmMEFjLXJmZTVBc0puQlhaRlhOMEtyR3RuV1VCMkZFTEdBM2RIOWcwbw?oc=5",
      "source": "Retail Technology Innovation Hub",
@@ -5122,18 +5130,10 @@
     },
     {
      "title": "Sereact, MS Direct and BESTSECRET Start Live Operations of NVIDIA-Powered Dual-Arm Returns Handling Program for Fashion",
-     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPbVlYVEo0RGJycHphSEc5SHpjV2pYTkI4aFNEbFpFSFRQbllGeEhKT2ZTd1ZWZ0JMOWZteWVValROMGFfc2J3bTlUc3dmTzAzekJ4N0hfUm9OYy1qRjVNX0YwTl9ndUduajRpZVVFZGd0dHFINkdacTU4dVdLWDJKLW9Ba3FoMC1fNm84SzRCQVJaVEpSN2Jkbmxxb0JMbWRFbmZzNlZ6WmNOZzMwNk1vbkhRZmNBaUlpLVRHTXJ4SjFfR0JsQl9RWS13dWJTVVVkRk9NSV9nb1pBSjkxNWpqZzNRQVZ2UUlENlpDVDJiVVEtVWdTYXpReTVLWktFcUNJckdSREJsTktGZEhmVGMxandTM2MzX0dudWRkUNIBogJBVV95cUxOWlo0a1Fyem4yVlgtOHhpeVhwUzhjY1JEQXZvQnlpQldFdmc1Q0I5Mk9sS1l0eXE1Rzc5WlhhN3ZNNFc3Y3dKc01XVWRhdGdyX3lMSHRWdERSaE5FWEczRkV4dHhfMnNwN3BybG1BMlUxM1RZWG91YklHOTVaUExBakhHdkZrZkw2VHFSd3llalY1Y245Qk1DZ0d3Zm5SVUMzaG1IclYwTTJFX0xfdUtRdk55ZmF4b2xNd0NOc2RPdEx3bDM0MV94Z01OZV9CbkwxQ2VuVWFveU9FV2dpTUFKT04xb1dVVFUtYV94endjNFU2UzdXR2JJNnpBRnRPOU53azJKM3VZZHB2V1lrZGM2UTFOUmszLU5mb2RHS2FwUk1odw?oc=5",
-     "source": "The Manila Times",
-     "sourceUrl": "https://www.manilatimes.net",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTdSeFgtbE5Ya2IzV3dLd3M4eVF3NS1GOFMzM1Nxd1J6MllZc0FMaFlObUlET09xMkNqbjFSLTBrOEIyT2hiOW1LM1llVGlsbTNxMGI3WWZkY19KQXQ2bkpCaGY4Yl9tR1lseTlBRS02WXB3UHdiY05vOXdVQUFiNEVaU1NuNXBMQ0VTMUpqbC1vWEF1SzVfZ1hxVTdHa0U?oc=5",
+     "source": "Yahoo Finance",
+     "sourceUrl": "https://finance.yahoo.com",
      "date": "2026-11-30",
-     "tag": "other"
-    },
-    {
-     "title": "Teradyne stock gains a broader angle through Sereact robotics partnership",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbzM4dXFQZnFIWTZSNTlqREo2RHJLTC1jbTg5U0MyNjlob204c2NhV3NzcmVPS3RPYU9ZTl9Eanh0bXFHZU43dXVYNlpnSHdXdVJnUW5xT01OQXlFeE9RQ0txdUtGSVZSME4xRi02Ulh4WGhtN0xZVjhsN0NycU5fTkVVa0paWjU4RlpFQW0tZFRaY002NUFRZDluNDhWZHdJMWJJYkVDTk5SVWplUTNiRzFyYU0yYjltQnI5WlZaMEZmak1lZUFKRkllQTN5dlJtZlE?oc=5",
-     "source": "AD HOC NEWS",
-     "sourceUrl": "https://www.ad-hoc-news.de",
-     "date": "2026-11-07",
      "tag": "other"
     }
    ],
@@ -5206,14 +5206,6 @@
      "sourceUrl": "https://tech.eu",
      "date": "2026-09-03",
      "tag": "funding"
-    },
-    {
-     "title": "Atira raises $15M seed to automate industrial sales engineering",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGFMcHBWTTR6NVJlNGlSUzdJNzlRdWNRTmljWERXX0RxNjQtUXh6akhHaGpuZEFNcFVWQktzVVBDQUw2YU1aaDMxcVRZdDhfVUZCeEhkVUlLNERwWF9TMk1uODdGNURkQnltMlZHVm9HdGQwRHVzMi1iWWpodjJsT0xhTnVva3FVYm5WbTd0djZ0THMyV3NuRnFoVnk?oc=5",
-     "source": "Dealroom",
-     "sourceUrl": "https://app.dealroom.co",
-     "date": "2026-09-03",
-     "tag": "funding"
     }
    ],
    "newsChecked": "2026-12-16"
@@ -5250,18 +5242,18 @@
   "Causa Prima": {
    "news": [
     {
-     "title": "Causa Prima raises $20m to end B2B billing disputes",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUWRJaEZvVGhMTUpuOTI1dDRwczJpcjdGMFZTOE9mU2h3eHNsVlNIMnBIUGRLQUdoWVBiOW0yVEVQa3dSSnJOcFk1SlBaelhpNXJyaWlUZDhDZjVxdm10cEdfdFlxTWdkcnoyWF9zWTNlVmc0R0JxM3ZDcWVGRjFsLTZzdlF3QzhvZE8tN2ln?oc=5",
-     "source": "FinTech Global",
-     "sourceUrl": "https://fintech.global",
-     "date": "2026-10-14",
-     "tag": "funding"
-    },
-    {
      "title": "Causa Prima Raises $20M to Expand US Operations, Deploy AI Agents for B2B Payments",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZW16UnhoOWcwU2oyOUdxUnd5cDFaY214ZDBaMm1rUk93RDA0WmRvek1xZDVFMDQzUFFWSi1XYWM3dUdaUkZlODdOUUJMRUtRYkVmdEZjalpCSTFSdXZYQjI2ZUd1eEFZYTNHVXJYcVNLLVUxTl93TGhHTXJpZmc3SWdkYndlQTZRWUxIZlh1NXBMRUJSREZXZk5pNHloUENvRlk2cnFrYnVwNjlGOTZIUkFyOGhMSENWRG4w?oc=5",
      "source": "citybiz",
      "sourceUrl": "https://www.citybiz.co",
+     "date": "2026-10-14",
+     "tag": "funding"
+    },
+    {
+     "title": "Causa Prima raises $20m to end B2B billing disputes",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUWRJaEZvVGhMTUpuOTI1dDRwczJpcjdGMFZTOE9mU2h3eHNsVlNIMnBIUGRLQUdoWVBiOW0yVEVQa3dSSnJOcFk1SlBaelhpNXJyaWlUZDhDZjVxdm10cEdfdFlxTWdkcnoyWF9zWTNlVmc0R0JxM3ZDcWVGRjFsLTZzdlF3QzhvZE8tN2ln?oc=5",
+     "source": "FinTech Global",
+     "sourceUrl": "https://fintech.global",
      "date": "2026-10-14",
      "tag": "funding"
     },
@@ -5308,6 +5300,14 @@
   "Secfix": {
    "news": [
     {
+     "title": "Secfix lands $12m to automate European compliance",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY01ocldmSXRwZzFtTEF6ZldqdUUwWHhUbExSQmdBR0JIQUhYNkh6eFE0WXdPTGpEQzJPc3NIQTdNNFpQYWVSQVN4MTJJX0tUOFZEWlZiRy1QSk11cy1rZjBDWFJfOHkyMjJpWm1aMnVGUmFsRnF4WVpUNVJuMy1PRDlnNTduRVlKZlc0?oc=5",
+     "source": "FinTech Global",
+     "sourceUrl": "https://fintech.global",
+     "date": "2026-02-26",
+     "tag": "funding"
+    },
+    {
      "title": "Secfix raises $12M Series A to build end-to-end security compliance platform",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcU13bHVkVlJFTk9RVXJfLXV2SDRLM0h2bENIQXFrUzgyQThkbXBEaExTbnVGeWhaZVZWUl9yR0FuNjVocU1xQTl6eXhfaEVzTUM3YzNOalNhUmpJWlR1V0pMVXpTX09Hei1HSDFPNTRHNVhuTlhIMU1DQUk1TkJOUHBQWDNJNUpKMHZQNkhmNEhJaUQzd1NZb0t5NTlieFUzdlN0UVF3?oc=5",
      "source": "Tech.eu",
@@ -5334,28 +5334,11 @@
     "total": null,
     "history": []
    },
-   "news": [
-    {
-     "title": "Voiceline: AI assistance for field sales",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOFpEcVNVUWxvZjVSRDUzclc5Q1I1eUdKVE9vMzZFS1ltaEtxQjUxZ1RnT0toWk1UWFdPbmVHOUVsRkZmSU5BdmtrWDh0WWMwdzZ4aG5TQWNkZDM2TlZYN3NuTUlPcGhSWnlsSThWc3pIWXRKc05oM05VX2xMNjNob3BYbw?oc=5",
-     "source": "Munich Startup",
-     "sourceUrl": "https://www.munich-startup.de",
-     "date": "2026-07-18",
-     "tag": "other"
-    }
-   ],
+   "news": [],
    "newsChecked": "2026-12-16"
   },
   "Sinpex": {
    "news": [
-    {
-     "title": "Sinpex expands its management team",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NZEtZQjNxci10UTJJbWJZYlREV0o5Z1hOR1QweFNnSHFUcFBBQXlfLUd5NW9pd0RjZnpkejZhYjFGWEJhXzZlRjRKdS11YU5nVWFZMThQQ2hQajJITDFjQkpWVlVTeWxIeWtKbURIdi1RcklaTmhPTVBneWc?oc=5",
-     "source": "Munich Startup",
-     "sourceUrl": "https://www.munich-startup.de",
-     "date": "2026-07-23",
-     "tag": "other"
-    },
     {
      "title": "Fighting money laundering: Sinpex automates customer verification",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcWdIUFNLMTdxa0FMNEdaRVVZMjJBRXFYb2R2dEthZzROVmdzeHFPSlRGOXJqdlFXeHNMZV95QjhNWGR3OGxMZWt6emQzbzc2QWRVU3VGekQ4elYwSHhFc3Nqb1N2X2RlUVBpUmtwc1dSWWlFaHdzSVVYYkdPZFYtTW95Q0JDUEFQT0FKTG11Njg2X1UzWnQwN0NMUFlVQ2ducTE1bA?oc=5",
@@ -5371,12 +5354,29 @@
      "sourceUrl": "https://startupvalley.news",
      "date": "2026-01-20",
      "tag": "funding"
+    },
+    {
+     "title": "Taylor Wessing advises BlackFin Capital Partners on €10 million Series A financing round for Sinpex",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVXNzaFlaOVp0R242a3lUSzUyX19laTQtWG15TEdpb28xaEJWSWlzTFlaQkZqVzJfWjI3STF4RDA2VG43Qlpvd1Q1d2VtSnprNFlVNHBWZk4yQ2p3N0FuWFVuR0ZFSnZKQXIzcjVqVmxJX2lTQ1pobllaMnFMUzdQVGtmTDNTeUI3SGg3QTM3UEhVb2RaejVmZ0pKTHJXYlhLYzB5N0FtTlNFZmJGbGZvSnVHTGowdDcteEZ2Q0R0dXY0YTFMZzRVN204dEpnVzVoU0JnUU5lX00?oc=5",
+     "source": "Taylor Wessing",
+     "sourceUrl": "https://www.taylorwessing.com",
+     "date": "2026-01-20",
+     "tag": "funding"
     }
    ],
    "newsChecked": "2026-12-16"
   },
   "Rencore": {
-   "news": [],
+   "news": [
+    {
+     "title": "Rencore appoints James Westlake as Chief Revenue Officer to drive next stage of global growth",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcnc4X3hJenhxeEJxQXhoM2N2RWtXb1V0bDdYOEo2NUR1VTkyVm5iTHIxSTMwRG9VNldUVHl4czhZZUktYmgxVVBLeE11WFY5ZjhUb0FPb2tJR1Y0NmIxX0pWNENWZjJIcWlzYVFCZ0l2a28wZWNMN3p6a2FWakc1amNUelh1T2lDajAzTlR5c1NSSTlQU1Fqb294bndmYVV0WnYyMFh6Z21VS1ZVSkNPUUlVSGJUdTh4QWhlRHBBdHNVeVdWc0RNVWlKd1AwVWdRY3BuVWRPbGxFUnNLVUx6SWRWWQ?oc=5",
+     "source": "PR Newswire",
+     "sourceUrl": "https://www.prnewswire.com",
+     "date": "2026-01-13",
+     "tag": "hire"
+    }
+   ],
    "newsChecked": "2026-12-16"
   },
   "Elevatry": {
@@ -5492,16 +5492,7 @@
    "newsChecked": "2026-12-16"
   },
   "Microagi": {
-   "news": [
-    {
-     "title": "Robot-data startup Microagi raises largest seed round ever in Germany",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUlFWZll5ekQzQ2NLeWVRd1hKcnJsalBfS0xrWXpYVDRqYkd2V1BQa1RGX3lDSi1wY0ZBNGVVTWNCZVhpSHpjNF83SXgtLVNhVjN2N3lYRThCNnVZNkIzaWxnQ0owbXJCOUhOUlVoUGtqdEx1cUxGbW5xcnNaLWoxVk5qMUtkdjNTQnJyWXJnZm8xanRFTEtfZ0hyV3RvSUFDa2NpeFFPV1htYmhCTU5yVlhR?oc=5",
-     "source": "Semafor",
-     "sourceUrl": "https://www.semafor.com",
-     "date": "2026-07-16",
-     "tag": "funding"
-    }
-   ],
+   "news": [],
    "newsChecked": "2026-12-16"
   },
   "Entrix": {
