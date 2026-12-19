@@ -1,6 +1,7 @@
 name: CI
 
-# Build, then refuse middleware, a route that renders on demand, or a Pages Function.
+# Build, then refuse middleware, a route that renders on demand, force-dynamic,
+# an Edge OG route, image optimization left on, or a Pages Function.
 on:
   pull_request:
   push:

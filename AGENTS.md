@@ -17,7 +17,7 @@ A visit should cost nothing. The page is static files.
 - Don't read the query string on the server. The open view is in the URL, and the browser reads it.
 - Remote images stay unoptimized. The image optimizer is a function.
 - Outside data comes from the scheduled GitHub Action. `scripts/refresh.mjs` writes `data/feed.json`, and the workflow commits it only when the roles or news changed. The check dates (`generated`, `checked`, `newsChecked`) don't count. The site keeps the date of the last real change.
-- After `next build`, `pnpm cost-guard` has to pass. It fails if middleware is present or a route is server-rendered on demand (ƒ), unless that path is listed in `cost-allowlist.json`. It also fails if `out/` contains `functions/` or `_worker.js`, or if `next.config` drops `output: 'export'`.
+- After `next build`, `pnpm cost-guard` has to pass. It fails if middleware is present or a route is server-rendered on demand (ƒ), unless that path is listed in `cost-allowlist.json`. It also fails on `force-dynamic`, an Edge OG route, image optimization left on, `out/` containing `functions/` or `_worker.js`, or `next.config` dropping `output: 'export'`. The `cost-guard` GitHub Action runs that check on every pull request.
 
 ## Hosting
 
