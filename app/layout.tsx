@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono"
 const title = "Funding radar"
 const description = "Who just raised, and my chances: Munich-area companies with recent rounds and open design roles."
 
-const siteUrl = "https://funding-radar-4zo.pages.dev"
+const siteUrl = "https://funding-radar.sergushkin.dev"
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
