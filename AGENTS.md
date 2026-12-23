@@ -21,4 +21,4 @@ A visit should cost nothing. The page is static files.
 
 ## Hosting
 
-Cloudflare Pages at https://funding-radar-4zo.pages.dev. Static only. Build command `pnpm build`, output directory `out`. The old https://funding-radar-two.vercel.app deployment stays up for now. No server code: no API routes, middleware, proxy, server actions, Pages Functions (`functions/`), or `_worker.js`. Cache Components and Partial Prefetching stay off, because static export needs `dynamic = "force-static"` on the Open Graph image and Cache Components rejects that.
+Cloudflare Pages at https://funding-radar.sergushkin.dev. Static only. Build command `pnpm build`, output directory `out`. No server code: no API routes, middleware, proxy, server actions, Pages Functions (`functions/`), or `_worker.js`. Cache Components and Partial Prefetching stay off, because static export needs `dynamic = "force-static"` on the Open Graph image and Cache Components rejects that.

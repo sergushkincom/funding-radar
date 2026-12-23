@@ -1,14 +1,14 @@
 # funding-radar
 
+**Live:** [funding-radar.sergushkin.dev](https://funding-radar.sergushkin.dev)
+
 [![Refresh roles and news](https://github.com/sergushkincom/funding-radar/actions/workflows/refresh.yml/badge.svg)](https://github.com/sergushkincom/funding-radar/actions/workflows/refresh.yml)
 [![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Live](https://img.shields.io/badge/Live-funding--radar--4zo.pages.dev-000000)](https://funding-radar-4zo.pages.dev)
+[![Live](https://img.shields.io/badge/Live-funding--radar.sergushkin.dev-000000)](https://funding-radar.sergushkin.dev)
 
 Which Munich-area startups just raised money, which of them are hiring, and where a product designer's chances are best.
 
 One screen for one question a job search keeps coming back to: **who has fresh money, an open role, and a reason to talk to me now?**
-
-**Live:** [funding-radar-4zo.pages.dev](https://funding-radar-4zo.pages.dev)
 
 ![Demo: Fresh money, then a company panel](docs/demo.gif)
 
