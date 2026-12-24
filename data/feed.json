@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "companies": {
   "n8n": {
    "roles": {
@@ -105,7 +105,7 @@
      "other": 62
     },
     "source": "ashby",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "history": [
      {
       "date": "2026-11-17",
@@ -526,10 +526,38 @@
        "data": 0,
        "other": 62
       }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 76,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 7,
+       "product": 5,
+       "data": 0,
+       "other": 62
+      }
      }
     ]
    },
    "news": [
+    {
+     "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZlJBZVdSelJJc0c3LVV2TGdydWtqNEIwa0FnZkdYVEdGNXFrZDI1ZmV1SGVfdjJoY0M1TzRobU9JYy1pS2V0QllIRWpkd1R2RGwwUXdfVVZDMXh3VEZ5eW5hbXlWUDFUa3U3eDRERkhxZFM1M0xrM2dUdXJuTzJBTjU1U202T3laYUJ4dkJHa3NJaW9YSk9PWEhfQ0pZdWVOaGVHb0VNODQ?oc=5",
+     "source": "KDnuggets",
+     "sourceUrl": "https://www.kdnuggets.com",
+     "date": "2026-12-23",
+     "tag": "other"
+    },
+    {
+     "title": "n8n Meetup Charlotte",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTXpBT1VfT3hvbFFGbVdKTXB5M291WkI1djVQU3hleDR6NklkLUo2VDBTbWd6eFc0Nzg4aDN4SFMyR0lXbF9RTDFzeTQyeldCVlVzVlRUX0hRbmlwWFE0NTdnYzBaZ19lV01YRXJISGlPbHpDZHNha3MtQXV4SmJuc3c0bWE5MXhLaEdKWC13TE5jVGpLRnZF?oc=5",
+     "source": "Superpower Daily",
+     "sourceUrl": "https://superpowerdaily.com",
+     "date": "2026-12-23",
+     "tag": "other"
+    },
     {
      "title": "AI sales automation n8n: a case study with Zoho CRM without overpayments",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGSW5jWGlaRG85cE4tQlRrTGdOLWppTXM1SU9Fa0pUcEZ4ekhKV3JxX3d2NEFSS0dZUWl1S2hNMHFsQWpFU1phazZMRkZ5R2VrcXdJQmZYSkhqNjV1Z2ZRZnlybDNWVkxwTEZBRWxXYmZ6VFdMVjhv?oc=5",
@@ -537,25 +565,9 @@
      "sourceUrl": "https://expert.com.ua",
      "date": "2026-12-23",
      "tag": "other"
-    },
-    {
-     "title": "Automation on Tap · n8n + Lovable Hackathon Austin",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ0ZhSm9fSXg5NHFiRlBWbU5qQ2FxcnJNMVIwWjJRU0sxWm5SYUtOeTQ4UGNBc1VlQ3owSXFHcGU3UzJhMkNqYVlnME5tT3ZHaEJTNWhVZkpXU3FvM0hKcnVqbG1xVmo2dUFaNlBaaDAwbWpPQ09DeWp0MmU1ckg2M3padUpiWF93WDZ4NkdBY3M2VHRNZ3Zlcm14dDNraHRyQWM2Z2lUTTVMd2dIOXhnS3I0NWo1MlFYa3c?oc=5",
-     "source": "Superpower Daily",
-     "sourceUrl": "https://superpowerdaily.com",
-     "date": "2026-12-20",
-     "tag": "other"
-    },
-    {
-     "title": "n8n Agents Adds Guardrails in Preview",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94LU9EdmxEZWRPcWt6NDdfUjZtcDdoSDMtWldpTUpkM3k0b0VhQnBuWW01X2dUSnJqOGlSVzA2Vnp5TDdfZmZzSjI0STVYblFGLXdqNm5ZMjRxek9ZWmw0SXcyQXI0QUdOSjlaUXJ0cHBHOEgyWkE?oc=5",
-     "source": "remio",
-     "sourceUrl": "https://www.remio.ai",
-     "date": "2026-12-19",
-     "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Synthesia": {
    "roles": {
@@ -593,7 +605,7 @@
      "other": 11
     },
     "source": "ashby",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "history": [
      {
       "date": "2026-11-17",
@@ -1014,6 +1026,18 @@
        "data": 0,
        "other": 11
       }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 14,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 11
+      }
      }
     ]
    },
@@ -1043,11 +1067,11 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Parloa": {
    "roles": {
-    "total": 28,
+    "total": 26,
     "design": [],
     "families": {
      "engineering": [
@@ -1103,10 +1127,10 @@
      "engineering": 6,
      "product": 1,
      "data": 0,
-     "other": 21
+     "other": 19
     },
     "source": "ashby",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "history": [
      {
       "date": "2026-11-17",
@@ -1527,6 +1551,18 @@
        "data": 0,
        "other": 21
       }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 26,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 6,
+       "product": 1,
+       "data": 0,
+       "other": 19
+      }
      }
     ]
    },
@@ -1556,11 +1592,11 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Lovable": {
    "roles": {
-    "total": 76,
+    "total": 71,
     "design": [
      {
       "title": "Staff / Principal Design Engineer, Web",
@@ -1650,12 +1686,6 @@
        "published": "2026-10-31"
       },
       {
-       "title": "Staff Software Engineer, Enterprise",
-       "url": "https://jobs.ashbyhq.com/lovable/a3984ab8-067f-45c4-a644-a2f60c9ed697",
-       "loc": "New York City",
-       "published": "2026-11-17"
-      },
-      {
        "title": "Staff / Principal Software Engineer, Infrastructure Security",
        "url": "https://jobs.ashbyhq.com/lovable/522e925e-ede2-4659-8b8b-1122d4ad7ab0",
        "loc": "Stockholm",
@@ -1678,12 +1708,6 @@
        "url": "https://jobs.ashbyhq.com/lovable/fdd4c0a3-8b9f-45c4-82b9-865b444d5d8c",
        "loc": "London",
        "published": "2026-11-17"
-      },
-      {
-       "title": "Staff Forward Deployed Engineer",
-       "url": "https://jobs.ashbyhq.com/lovable/f16a20b6-d3a2-4507-944c-86becd975766",
-       "loc": "New York City",
-       "published": "2026-10-21"
       },
       {
        "title": "Senior Mobile Engineer",
@@ -1825,13 +1849,13 @@
     },
     "counts": {
      "design": 2,
-     "engineering": 29,
+     "engineering": 27,
      "product": 4,
      "data": 7,
-     "other": 34
+     "other": 31
     },
     "source": "ashby",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "history": [
      {
       "date": "2026-11-17",
@@ -2252,10 +2276,30 @@
        "data": 7,
        "other": 34
       }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 71,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 27,
+       "product": 4,
+       "data": 7,
+       "other": 31
+      }
      }
     ]
    },
    "news": [
+    {
+     "title": "Lovable Bets on Rust Infrastructure to Win the AI Dev Platform Race",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRXJ6V3RTNE8xRVU1UG1aeDdQQkN1aFR2d1ZubzlEV0tIWVBITjBRQWMwVlB3TlFmLUIzQjUwV2Jmblh0SDRyNWhuVFZHTG14U1A0NFl1OXRjWDNuS21Jb0U3SUNRNEZCMGx4NlZyVWM4bHllZjVJdE55UmhyUGlzMGRoSkhvcmJpNm1Qd0pITUs1UUJsWVp4VVJxV0RaSnB3QkJZQw?oc=5",
+     "source": "futurumgroup.com",
+     "sourceUrl": "https://futurumgroup.com",
+     "date": "2026-12-23",
+     "tag": "other"
+    },
     {
      "title": "What Is Lovable AI? How It Works and What It Costs",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xRUZxOHpLUl80c2N4TjlXZWloX0VacDNyS1VuUDFSMGZDVHBuWmRGQzdscEt3eDNiVWxjVjM3QlhkRU41SE1VMFNOUXpCUVNMMVpSSF9Zcm14Z1ktTG5wck1UTQ?oc=5",
@@ -2271,17 +2315,9 @@
      "sourceUrl": "https://www.unite.ai",
      "date": "2026-12-17",
      "tag": "other"
-    },
-    {
-     "title": "Lovable now builds native iOS and Android apps and helps ship them",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbkxrYmRhc3N1OVJ1cnAwSzlJTGlwOVc5VEhJV3l4cDduX2dpdV9iZnhhT0RRaVhwZF9LZ2NKQndCWmlKUWNsSmdOcjFIRmstMFdJaDVDTkE2Tmg4Q0lsd2FPY29Hd1JWOGkzcklIS3lKTmxGRU1xU19za1YzUHFnMzVVZEtYVzR6bzJlNS16ellDdW02NmUzZ3Z1VnRKUQ?oc=5",
-     "source": "MLQ.ai",
-     "sourceUrl": "https://mlq.ai",
-     "date": "2026-12-17",
-     "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Moss": {
    "roles": {
@@ -2338,7 +2374,7 @@
      "other": 23
     },
     "source": "ashby",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "history": [
      {
       "date": "2026-11-17",
@@ -2759,11 +2795,23 @@
        "data": 0,
        "other": 23
       }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 29,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 0,
+       "other": 23
+      }
      }
     ]
    },
    "news": [],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Langdock": {
    "roles": {
@@ -2808,7 +2856,7 @@
      "other": 0
     },
     "source": "ashby",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "history": [
      {
       "date": "2026-11-17",
@@ -3229,6 +3277,18 @@
        "data": 0,
        "other": 0
       }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 4,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 0
+      }
      }
     ]
    },
@@ -3258,11 +3318,11 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Pennylane": {
    "roles": {
-    "total": 210,
+    "total": 196,
     "design": [
      {
       "title": "Product Design Manager",
@@ -3297,12 +3357,6 @@
     ],
     "families": {
      "engineering": [
-      {
-       "title": "Engineering Manager  🇪🇺",
-       "url": "https://jobs.ashbyhq.com/pennylane/2749a26e-b58e-4c0f-9768-64863d7b6ff3",
-       "loc": "Paris offices",
-       "published": "2026-12-21"
-      },
       {
        "title": "Senior Application Security Engineer",
        "url": "https://jobs.ashbyhq.com/pennylane/a4bbb941-224c-486d-9dc8-e915e31c4c7a",
@@ -3365,13 +3419,13 @@
     },
     "counts": {
      "design": 5,
-     "engineering": 7,
+     "engineering": 6,
      "product": 2,
      "data": 1,
-     "other": 195
+     "other": 182
     },
     "source": "ashby",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "history": [
      {
       "date": "2026-11-17",
@@ -3792,6 +3846,18 @@
        "data": 1,
        "other": 195
       }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 196,
+      "design": 5,
+      "counts": {
+       "design": 5,
+       "engineering": 6,
+       "product": 2,
+       "data": 1,
+       "other": 182
+      }
      }
     ]
    },
@@ -3821,7 +3887,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Skalar": {
    "roles": {
@@ -3880,7 +3946,7 @@
      "other": 9
     },
     "source": "ashby",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "history": [
      {
       "date": "2026-11-17",
@@ -4301,6 +4367,18 @@
        "data": 2,
        "other": 9
       }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 15,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 2,
+       "product": 1,
+       "data": 2,
+       "other": 9
+      }
      }
     ]
    },
@@ -4322,7 +4400,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Avelios Medical": {
    "roles": {
@@ -4441,7 +4519,7 @@
      "other": 34
     },
     "source": "ashby",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "history": [
      {
       "date": "2026-11-17",
@@ -4862,6 +4940,18 @@
        "data": 2,
        "other": 34
       }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 9,
+       "product": 4,
+       "data": 2,
+       "other": 34
+      }
      }
     ]
    },
@@ -4891,11 +4981,11 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "1KOMMA5°": {
    "roles": {
-    "total": 338,
+    "total": 344,
     "design": [],
     "families": {
      "engineering": [
@@ -5059,10 +5149,10 @@
      "engineering": 17,
      "product": 8,
      "data": 0,
-     "other": 313
+     "other": 319
     },
     "source": "personio",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "history": [
      {
       "date": "2026-11-17",
@@ -5483,6 +5573,18 @@
        "data": 0,
        "other": 313
       }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 344,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 17,
+       "product": 8,
+       "data": 0,
+       "other": 319
+      }
      }
     ]
    },
@@ -5512,11 +5614,11 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Sereact": {
    "roles": {
-    "total": 47,
+    "total": 49,
     "design": [
      {
       "title": "Product Designer (m/f/d)",
@@ -5573,10 +5675,10 @@
      "engineering": 5,
      "product": 0,
      "data": 1,
-     "other": 40
+     "other": 42
     },
     "source": "ashby",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "history": [
      {
       "date": "2026-11-17",
@@ -5997,24 +6099,36 @@
        "data": 1,
        "other": 40
       }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 49,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 1,
+       "other": 42
+      }
      }
     ]
    },
    "news": [
+    {
+     "title": "Sereact scales AI robots across three Arvato sites in Europe and the U.S.",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRXRhMnIwNlYxZEVIRllPYW9TamtWZTlTT0RoQ2ZnbFlQLVNPNU5nSEVvN2lpY295U2xrYmFpWFJpQmNhaHdJUFFqX0hmY0JEcEpBWWZUbm5LcnhFcUh4VldwcF9QXzhHa0llbTBIai0xWllaOVBkQVlPdFd0RUswN3hCODQ1R1daTU00ZkRVb1RzWEhJLXFDYg?oc=5",
+     "source": "The Robot Report",
+     "sourceUrl": "https://www.therobotreport.com",
+     "date": "2026-12-23",
+     "tag": "other"
+    },
     {
      "title": "Sereact opens Boston-area HQ to support AI-driven order picking systems",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWnJDZUlVVzJmU2VRSmQ1YzFhcHMyS2xGR09oMHlSRW15T3RjTFZibWdtNWg2UlZUM2NoZXRMWnVaZ3pULWVZRGhRdnhEakM3a0FVN1g2MUpKY25zVS1lR0U0OFl0cnZPcHpkVWlKbmFzVjJTWUJ3V1JWME5tUmlJSFYtSE9OZHRFTkdBLWcwTTh1VkE?oc=5",
      "source": "Design World",
      "sourceUrl": "https://www.designworldonline.com",
      "date": "2026-12-22",
-     "tag": "other"
-    },
-    {
-     "title": "Sereact scales AI robots across three Arvato sites in Europe and the U.S.",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRXRhMnIwNlYxZEVIRllPYW9TamtWZTlTT0RoQ2ZnbFlQLVNPNU5nSEVvN2lpY295U2xrYmFpWFJpQmNhaHdJUFFqX0hmY0JEcEpBWWZUbm5LcnhFcUh4VldwcF9QXzhHa0llbTBIai0xWllaOVBkQVlPdFd0RUswN3hCODQ1R1daTU00ZkRVb1RzWEhJLXFDYg?oc=5",
-     "source": "The Robot Report",
-     "sourceUrl": "https://www.therobotreport.com",
-     "date": "2026-12-21",
      "tag": "other"
     },
     {
@@ -6026,7 +6140,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Lio": {
    "news": [
@@ -6055,7 +6169,7 @@
      "tag": "hire"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Tendos": {
    "news": [
@@ -6084,7 +6198,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Atira": {
    "news": [
@@ -6105,7 +6219,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "ClearOps": {
    "news": [
@@ -6118,14 +6232,6 @@
      "tag": "other"
     },
     {
-     "title": "ClearOps Raises €8.6 Million for AI After Sales Platform",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuVWNUMXlQRVNBYzZIak1YejlZaVdZUnQwMkhEN2hEVGhmQVRieGR1MWc0d0VIcUh2THlrRXdVR0ZlWENRaW1pM3MyUlF5eTZyRUFwQW93U2xSeVRuRzUyT1JSblBsc0R3a2Y0UExzNlVqams?oc=5",
-     "source": "StartupValley",
-     "sourceUrl": "https://startupvalley.news",
-     "date": "2026-05-23",
-     "tag": "funding"
-    },
-    {
      "title": "Munich-based ClearOps raises €8.6 million Series A to build AI operating system for industrial after-sales",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWjhwbkM1d1h0QjcwY0lxNlJCdG5ua0lvNEI5VFBjTVFabFQ0Y29JTVRZV2FLSlUzeUYzLXEyRUdxRjQ1SGgyTVJGd0hzeW9HSV9JbTRZZHZJQkwza2l6RzAyV2JBX0FkQzVPLVlwYTJwSlNUZGxydWxJTlFaVjNDTXczamhpdGU1Yk1adEJLbnh6UHQ1bE1fWVlTUDFEQVM2RmVvRlV3S2UzVzZpYUZnWnhxcFpyU01GX3VpNzNZd2d4QzdfeEo5WEItcUZnNkJieFlaUnZXRjFWS1k?oc=5",
      "source": "EU-Startups",
@@ -6134,7 +6240,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Causa Prima": {
    "news": [
@@ -6163,7 +6269,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Lanes & Planes": {
    "news": [
@@ -6184,10 +6290,18 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Secfix": {
    "news": [
+    {
+     "title": "Secfix raises over 10 million euros for compliance AI",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYS15Z1NBX1FKUmpJY21hOTFrUE5sYU5DZ0xFWGpuYkRvZmF4R0k2Q3hvUWdyV01tYW92cWY4N3VxOG1vTGIyNGJuM1I1MlNmazRvQlB3NXJ0TWtRWHc1R2tYQkxHTVo3cWxSLWhjOWZReU9JTU5kOTlYcGNxOTNudmo2bEZTVS11R01SeTdaTDhVMVc1MXc?oc=5",
+     "source": "Munich Startup",
+     "sourceUrl": "https://www.munich-startup.de",
+     "date": "2026-03-03",
+     "tag": "funding"
+    },
     {
      "title": "Secfix lands $12m to automate European compliance",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY01ocldmSXRwZzFtTEF6ZldqdUUwWHhUbExSQmdBR0JIQUhYNkh6eFE0WXdPTGpEQzJPc3NIQTdNNFpQYWVSQVN4MTJJX0tUOFZEWlZiRy1QSk11cy1rZjBDWFJfOHkyMjJpWm1aMnVGUmFsRnF4WVpUNVJuMy1PRDlnNTduRVlKZlc0?oc=5",
@@ -6203,17 +6317,9 @@
      "sourceUrl": "https://tech.eu",
      "date": "2026-02-25",
      "tag": "funding"
-    },
-    {
-     "title": "Secfix raises $12M to cut compliance work 90% for European SMBs",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0tqTmYtWHJpV3JldEs3OG51czJNbk9hVy1INWI2cWNmVXZGMkxZS25NbEdsODItYW9hdDk5VU5jN2RGd29DTU5sWHJPdERPdm1mbjBScXFKSUZfMVoyTDM4bG1iS0I2Z09TTlQ3ZW0wSnc1X2U2S1p4TEFtQkdDNno2YUdXN0FCXzBMWTFENnJnTEhK?oc=5",
-     "source": "Tech Funding News",
-     "sourceUrl": "https://techfundingnews.com",
-     "date": "2026-02-25",
-     "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Voiceline": {
    "roles": {
@@ -6224,10 +6330,18 @@
     "history": []
    },
    "news": [],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Sinpex": {
    "news": [
+    {
+     "title": "Sinpex expands its management team",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NZEtZQjNxci10UTJJbWJZYlREV0o5Z1hOR1QweFNnSHFUcFBBQXlfLUd5NW9pd0RjZnpkejZhYjFGWEJhXzZlRjRKdS11YU5nVWFZMThQQ2hQajJITDFjQkpWVlVTeWxIeWtKbURIdi1RcklaTmhPTVBneWc?oc=5",
+     "source": "Munich Startup",
+     "sourceUrl": "https://www.munich-startup.de",
+     "date": "2026-07-23",
+     "tag": "other"
+    },
     {
      "title": "Sinpex Raises €10M to Scale AI KYB Across Europe",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CaXlhZXFmaThFczZ3Yzcwdms0XzhCZUlwbmp6WU1qcXNBYzZSV0prVGJOeDRyZ2ZzRktRdVU4VVNkd3R1MTQ5N1M0U0xpQzR1WkxVMTdQd05wN1pQaUZ3elFiODR2WkI5LXAzVVczVFJyNUJXZDk4ZkwxdHB3Zw?oc=5",
@@ -6243,21 +6357,13 @@
      "sourceUrl": "https://www.taylorwessing.com",
      "date": "2026-01-20",
      "tag": "funding"
-    },
-    {
-     "title": "Sinpex raises €10M Series A to redefine KYB automation for Europe’s AML era",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUnlZd2FlaGs4Nkw4a0xucFd4a3ZrRWs5WnFfa29VLW1IUWpoWnkzNFpZOEtkYlV1UGFobC1lZE82dlYzY2lWRHZaV3g5MmR5QVNHSkZQZEplcDFUZUFIYjRMUkw0SUNXemV1TGgyRC1qWGlUaXBOOWxUVVlXVElmeWFvbGdxeENfY09lS0RoeGF2cFJ0VVRocXZvb2ktaGRnNlBDa2VDcw?oc=5",
-     "source": "Tech.eu",
-     "sourceUrl": "https://tech.eu",
-     "date": "2026-01-19",
-     "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Rencore": {
    "news": [],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Elevatry": {
    "news": [
@@ -6286,7 +6392,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Interloom": {
    "news": [
@@ -6307,11 +6413,11 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Finn": {
    "news": [],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "NavVis": {
    "news": [
@@ -6340,7 +6446,7 @@
      "tag": "launch"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Limehome": {
    "news": [
@@ -6369,7 +6475,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Microagi": {
    "news": [
@@ -6382,7 +6488,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Entrix": {
    "news": [
@@ -6411,7 +6517,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-23"
+   "newsChecked": "2026-12-24"
   },
   "Twaice": {},
   "Allo": {},
