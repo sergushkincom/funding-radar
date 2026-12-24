@@ -23,6 +23,8 @@ export type Company = {
   amount_m: number | null
   date_iso: string | null
   date_approx: boolean
+  /** Public report of the round, for rounds added or checked since 24.12.2026. */
+  round_url?: string
   /** What research found about the design team; drives the score's team factor. */
   design_team?: "head_of_design" | "first_designer" | "no_designer" | null
 }
@@ -53,7 +55,7 @@ export const JOBS: Record<string, JobsEntry> = (() => {
 /** "Months ago" counts from the latest snapshot day, so it moves with the daily refresh (no clock read at render). */
 export const TODAY = new Date(`${FEED.generated}T00:00:00Z`)
 /** When the rounds themselves were researched. */
-export const DATA_DATE = "15.11.2026"
+export const DATA_DATE = "24.12.2026"
 
 export type Group = "apply" | "check" | "warm" | "watch"
 
