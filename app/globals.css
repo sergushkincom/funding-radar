@@ -290,6 +290,16 @@
   }
 }
 
+/* Chart ↔ table: the company under the pointer (or the open one) is marked
+   in both views. Same muted wash as a hovered row, plus a hairline so the
+   linked row still reads when the pointer is on the chart. */
+tr[data-linked="true"] {
+  background-color: color-mix(in oklab, var(--muted) 80%, transparent);
+}
+tr[data-linked="true"] td:first-child {
+  box-shadow: inset 2px 0 0 var(--foreground);
+}
+
 /* A role or news row added since the last visit: a short sky wash, then it
    settles. The New dot stays. prefers-reduced-motion skips this, so the row
    is already in its final state (dot only, no wash). */

@@ -68,6 +68,8 @@ export function CompaniesGrid({
   onQueryChange,
   onReset,
   selected,
+  hovered,
+  onHover,
   onSelect,
   onStatus,
   family = "designer",
@@ -77,6 +79,8 @@ export function CompaniesGrid({
   onQueryChange: (q: FilterQuery) => void
   onReset: () => void
   selected: string | null
+  hovered: string | null
+  onHover: (name: string | null) => void
   onSelect: (name: string) => void
   onStatus: (name: string, status: Status) => void
   family?: FamilyView
@@ -235,6 +239,26 @@ export function CompaniesGrid({
     onSortingChange: setSorting,
   })
 
+  const wrapRef = React.useRef<HTMLDivElement>(null)
+  const linked = hovered ?? selected
+
+  // Mark the matching row after each paint: the grid owns the <tr> nodes.
+  React.useLayoutEffect(() => {
+    const root = wrapRef.current
+    if (!root) return
+    for (const tr of root.querySelectorAll<HTMLTableRowElement>("tbody tr[data-row-id]")) {
+      const on = !!linked && tr.getAttribute("data-row-id") === linked
+      if (on) tr.setAttribute("data-linked", "true")
+      else tr.removeAttribute("data-linked")
+    }
+  })
+
+  const rowFromEvent = (target: EventTarget | null) => {
+    const tr = (target as HTMLElement | null)?.closest?.("tr[data-row-id]")
+    if (!tr || !wrapRef.current?.contains(tr)) return null
+    return tr.getAttribute("data-row-id")
+  }
+
   return (
     <DataGrid
       table={table}
@@ -252,7 +276,29 @@ export function CompaniesGrid({
       tableLayout={{ dense: true }}
       tableClassNames={{ bodyRow: "cursor-pointer hover:bg-muted/60" }}
     >
-      <Card className="w-full gap-0 overflow-visible py-0 shadow-xs">
+      <Card
+        ref={wrapRef}
+        className="w-full gap-0 overflow-visible py-0 shadow-xs"
+        onPointerOver={(e) => {
+          if (e.pointerType === "touch") return
+          const name = rowFromEvent(e.target)
+          if (name) onHover(name)
+        }}
+        onPointerOut={(e) => {
+          if (e.pointerType === "touch") return
+          const next = rowFromEvent(e.relatedTarget)
+          if (next) {
+            onHover(next)
+            return
+          }
+          if (!wrapRef.current?.contains(e.relatedTarget as Node | null)) onHover(null)
+        }}
+        onPointerDown={(e) => {
+          if (e.pointerType !== "touch") return
+          const name = rowFromEvent(e.target)
+          if (name) onHover(name)
+        }}
+      >
         {/* Sticky while the page scrolls past the grid; the page header is not fixed, so top-0. */}
         <div className="sticky top-0 z-20 flex flex-wrap items-center gap-2 rounded-t-xl border-b bg-card/95 p-3 backdrop-blur supports-[backdrop-filter]:bg-card/80">
           <Filters fields={FIELDS} query={query} onQueryChange={onQueryChange} showClear />
