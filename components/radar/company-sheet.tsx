@@ -329,11 +329,23 @@ function Body({
               <Tbc>{`${fmtDate(c)} · ${ago(c)}`}</Tbc>
             </dd>
             <dt className="text-muted-foreground">Type</dt>
-            <dd>{roundType(c.round)}</dd>
+            <dd>
+              <Tbc>{roundType(c.round)}</Tbc>
+            </dd>
             <dt className="text-muted-foreground">Investors</dt>
             <dd>
               <Tbc>{investors(c.round)}</Tbc>
             </dd>
+            {c.round_url && (
+              <>
+                <dt className="text-muted-foreground">Source</dt>
+                <dd>
+                  <a href={c.round_url} target="_blank" rel="noreferrer" className="underline underline-offset-4">
+                    {new URL(c.round_url).hostname.replace(/^www\./, "")}
+                  </a>
+                </dd>
+              </>
+            )}
             <dt className="text-muted-foreground">Team</dt>
             <dd>
               <Tbc>{c.team || "[TBC]"}</Tbc>
