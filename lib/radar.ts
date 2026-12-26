@@ -2,6 +2,9 @@
 import companiesJson from "@/data/companies.json"
 import jobsJson from "@/data/jobs.json"
 import { FEED, liveRoles } from "@/lib/feed"
+import { groupOf, type Group } from "@/lib/group"
+
+export type { Group }
 
 export type Company = {
   name: string
@@ -55,8 +58,6 @@ export const TODAY = new Date(`${FEED.generated}T00:00:00Z`)
 /** When the rounds themselves were researched. */
 export const DATA_DATE = "15.11.2026"
 
-export type Group = "apply" | "check" | "warm" | "watch"
-
 export const LABEL: Record<Group, string> = {
   apply: "Apply",
   check: "Role open, with a catch",
@@ -72,11 +73,9 @@ export const GROUP_COLOR: Record<Group, string> = {
   watch: "var(--group-watch)",
 }
 
+/** Follows the roles open now, like the score. The research's role only counts where there is no live feed. */
 export function group(c: Company): Group {
-  if (c.role && c.fit === "A") return "apply"
-  if (c.role) return "check"
-  if (c.fit === "B-warm") return "warm"
-  return "watch"
+  return groupOf({ fit: c.fit, openRoles: roles(c).length, researched: Boolean(c.role) })
 }
 
 export function monthsAgo(c: Company): number | null {
@@ -165,7 +164,7 @@ export function score(c: Company): Score {
         ? "Senior role open"
         : "role below Principal"
     : "no open role, warm intro only"
-  if (c.posted && !c.posted.includes("TBC") && (TODAY.getTime() - new Date(c.posted).getTime()) / 864e5 > 270) {
+  if (best && c.posted && !c.posted.includes("TBC") && (TODAY.getTime() - new Date(c.posted).getTime()) / 864e5 > 270) {
     role -= 10
     roleWhy += ", but open for almost a year"
   }

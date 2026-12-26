@@ -17,6 +17,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "test": "node --experimental-strip-types --test lib/*.test.mjs",
     "cost-guard": "node scripts/cost-guard.mjs"
   },
   "dependencies": {
