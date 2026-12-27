@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "companies": {
   "n8n": {
    "roles": {
@@ -105,7 +105,7 @@
      "other": 61
     },
     "source": "ashby",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "history": [
      {
       "date": "2026-11-17",
@@ -562,6 +562,18 @@
        "data": 0,
        "other": 61
       }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 75,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 7,
+       "product": 5,
+       "data": 0,
+       "other": 61
+      }
      }
     ]
    },
@@ -591,7 +603,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Synthesia": {
    "roles": {
@@ -629,7 +641,7 @@
      "other": 11
     },
     "source": "ashby",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "history": [
      {
       "date": "2026-11-17",
@@ -1086,6 +1098,18 @@
        "data": 0,
        "other": 11
       }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 14,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 11
+      }
      }
     ]
    },
@@ -1115,7 +1139,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Parloa": {
    "roles": {
@@ -1178,7 +1202,7 @@
      "other": 19
     },
     "source": "ashby",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "history": [
      {
       "date": "2026-11-17",
@@ -1635,6 +1659,18 @@
        "data": 0,
        "other": 19
       }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 26,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 6,
+       "product": 1,
+       "data": 0,
+       "other": 19
+      }
      }
     ]
    },
@@ -1642,10 +1678,18 @@
     {
      "title": "Parloa – Enterprise AI Agent Platform, Voice Automation & Conversation Testing",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNDk0bnM4WmRWWV9NQWxBcTZCSUlKTmlGVi1IbzdzSUwzTi1IdUM4UDR1a1FrX1Z5NTMwSTdtYVpGeC1ZWXZsclNvTnRqSXQ1Rjktc2VoVUhoc0U2aEhtN1F3ZmVtbzh1NVQ0Q19tLV9RRDZKM19sX05GVXlCQXpjRTNmdF9PMG8wNldfczJjY3Y3aWdJRko1ZzZBV3A?oc=5",
-     "source": "quasa.io",
+     "source": "Quasa.io",
      "sourceUrl": "https://quasa.io",
      "date": "2026-12-21",
      "tag": "other"
+    },
+    {
+     "title": "Parloa Valuation, Funding & Founders — Berlin AI Agent Unicorn (Atlas #14)",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU0dKbHBuSXk4ZUJyT0Q2Nk9OUXBybVJpY0ZaV0tLRlphRlBiQ1JCUlcyVnNPZzIxY1luUTBJYWZIRjZsSUVyeFI3SnBLMDhCVElIODZiWTFqX3VhUTA4SHd3WGhUSWt4UWdwZmRwWnNTRUxsZS1xdjFUY0EwOUJxcEVXSFNvX3d6UFNlWEFYZw?oc=5",
+     "source": "Startuprad.io",
+     "sourceUrl": "https://www.startuprad.io",
+     "date": "2026-12-07",
+     "tag": "funding"
     },
     {
      "title": "Parloa Joins OpenAI Alpha Model Testing Program",
@@ -1654,17 +1698,9 @@
      "sourceUrl": "https://www.cmswire.com",
      "date": "2026-11-11",
      "tag": "other"
-    },
-    {
-     "title": "Parloa Expands North American Agentic CX Footprint through Alliance with Deloitte Canada",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcWc1NDdJN1VNSlU5VzJEX0NaMGQyazZVbmFfT0h6djU5Y29sRmhYeWFVUjN2MjFqNHJYd0pHbnZQTVQxaEFGcW1VMHBiVVEzUk5fNklqT0hzaTJDWFkzQi14emtoZlhhQ2EzeHktWlVHcENUZFJNYUpMd1ZHc3prSDBkZHZITVVZMGhPeFZHcnkwUXFyTVFqUnZ0NTNTU1BYeHVkX3U4OG9peUhFeXVvdFBpOFFvaEwwNklpaV85RGI1bjJwM0FONkNLM1BLZmQxTHdtWUdQbjg0dloy?oc=5",
-     "source": "PR Newswire",
-     "sourceUrl": "https://www.prnewswire.com",
-     "date": "2026-11-04",
-     "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Lovable": {
    "roles": {
@@ -1927,7 +1963,7 @@
      "other": 32
     },
     "source": "ashby",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "history": [
      {
       "date": "2026-11-17",
@@ -2384,6 +2420,18 @@
        "data": 7,
        "other": 32
       }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 72,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 27,
+       "product": 4,
+       "data": 7,
+       "other": 32
+      }
      }
     ]
    },
@@ -2413,7 +2461,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Moss": {
    "roles": {
@@ -2470,7 +2518,7 @@
      "other": 23
     },
     "source": "ashby",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "history": [
      {
       "date": "2026-11-17",
@@ -2927,11 +2975,23 @@
        "data": 0,
        "other": 23
       }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 29,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 0,
+       "other": 23
+      }
      }
     ]
    },
    "news": [],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Langdock": {
    "roles": {
@@ -2976,7 +3036,7 @@
      "other": 0
     },
     "source": "ashby",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "history": [
      {
       "date": "2026-11-17",
@@ -3433,6 +3493,18 @@
        "data": 0,
        "other": 0
       }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 4,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 0
+      }
      }
     ]
    },
@@ -3462,7 +3534,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Pennylane": {
    "roles": {
@@ -3581,7 +3653,7 @@
      "other": 184
     },
     "source": "ashby",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "history": [
      {
       "date": "2026-11-17",
@@ -4038,6 +4110,18 @@
        "data": 1,
        "other": 184
       }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 200,
+      "design": 5,
+      "counts": {
+       "design": 5,
+       "engineering": 7,
+       "product": 3,
+       "data": 1,
+       "other": 184
+      }
      }
     ]
    },
@@ -4067,7 +4151,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Skalar": {
    "roles": {
@@ -4126,7 +4210,7 @@
      "other": 9
     },
     "source": "ashby",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "history": [
      {
       "date": "2026-11-17",
@@ -4583,6 +4667,18 @@
        "data": 2,
        "other": 9
       }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 15,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 2,
+       "product": 1,
+       "data": 2,
+       "other": 9
+      }
      }
     ]
    },
@@ -4604,7 +4700,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Avelios Medical": {
    "roles": {
@@ -4723,7 +4819,7 @@
      "other": 34
     },
     "source": "ashby",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "history": [
      {
       "date": "2026-11-17",
@@ -5180,6 +5276,18 @@
        "data": 2,
        "other": 34
       }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 9,
+       "product": 4,
+       "data": 2,
+       "other": 34
+      }
      }
     ]
    },
@@ -5209,7 +5317,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "1KOMMA5°": {
    "roles": {
@@ -5380,7 +5488,7 @@
      "other": 322
     },
     "source": "personio",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "history": [
      {
       "date": "2026-11-17",
@@ -5837,6 +5945,18 @@
        "data": 0,
        "other": 322
       }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 347,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 17,
+       "product": 8,
+       "data": 0,
+       "other": 322
+      }
      }
     ]
    },
@@ -5866,7 +5986,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Sereact": {
    "roles": {
@@ -5930,7 +6050,7 @@
      "other": 43
     },
     "source": "ashby",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "history": [
      {
       "date": "2026-11-17",
@@ -6387,6 +6507,18 @@
        "data": 1,
        "other": 43
       }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 1,
+       "other": 43
+      }
      }
     ]
    },
@@ -6416,7 +6548,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Lio": {
    "news": [
@@ -6445,7 +6577,7 @@
      "tag": "hire"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Tendos": {
    "news": [
@@ -6474,7 +6606,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Atira": {
    "news": [
@@ -6495,10 +6627,26 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "ClearOps": {
    "news": [
+    {
+     "title": "Follow-up: How is ClearOps actually doing?",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM3AwbHlrMGFGOHFvejdFd19xTnN1Q1E2N29FR1oxUTNLTFQzWW8xc3l2Rkg4clo1SXI5bWVkMGhWbHVkMVBOZ2ZQajBlY3ZqeFpGdVVtTkpSdmptVnNOVVZqRDJsVEpnbnpfRTh0VW92SFJoN2xlRE5Qc1ZZaExfeFNUVUI?oc=5",
+     "source": "Munich Startup",
+     "sourceUrl": "https://www.munich-startup.de",
+     "date": "2026-07-23",
+     "tag": "other"
+    },
+    {
+     "title": "ClearOps and Celonis partner",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnalJfM2lHajJHTnBYTjBDMnA3R084WW4wSE9SaDFZNVVrZ0hWVFJGXzdxVjhtZGFHUnFaZWRhQ3ZyVW96M3U5a3pIVWVDRWdtemJlU0V6NjM2MjN5cmFrbE5iMWtGQUlmQXE3TXJ3THRFWWFI?oc=5",
+     "source": "Munich Startup",
+     "sourceUrl": "https://www.munich-startup.de",
+     "date": "2026-07-18",
+     "tag": "other"
+    },
     {
      "title": "Munich-based ClearOps raises €8.6 million Series A to build AI operating system for industrial after-sales",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWjhwbkM1d1h0QjcwY0lxNlJCdG5ua0lvNEI5VFBjTVFabFQ0Y29JTVRZV2FLSlUzeUYzLXEyRUdxRjQ1SGgyTVJGd0hzeW9HSV9JbTRZZHZJQkwza2l6RzAyV2JBX0FkQzVPLVlwYTJwSlNUZGxydWxJTlFaVjNDTXczamhpdGU1Yk1adEJLbnh6UHQ1bE1fWVlTUDFEQVM2RmVvRlV3S2UzVzZpYUZnWnhxcFpyU01GX3VpNzNZd2d4QzdfeEo5WEItcUZnNkJieFlaUnZXRjFWS1k?oc=5",
@@ -6508,7 +6656,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Causa Prima": {
    "news": [
@@ -6537,7 +6685,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Lanes & Planes": {
    "news": [
@@ -6566,7 +6714,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Secfix": {
    "news": [
@@ -6595,7 +6743,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Voiceline": {
    "roles": {
@@ -6615,7 +6763,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Sinpex": {
    "news": [
@@ -6644,20 +6792,11 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Rencore": {
-   "news": [
-    {
-     "title": "Rencore secures 13 million euros",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mUTRzenlhMGdBeTh3WDg4Mnh3bEczRHM2YjZfemxWOW5PV1dBdm1jak14ZTExQllldVdTQTY4YXRuUlQxQmhmT0wteVJOUHVNOHBHdXl6aUw4c0VqcVREbjZ3cE5oUkZ5ZU1kRjR0czhGRktDbVhseGd3?oc=5",
-     "source": "Munich Startup",
-     "sourceUrl": "https://www.munich-startup.de",
-     "date": "2026-08-01",
-     "tag": "funding"
-    }
-   ],
-   "newsChecked": "2026-12-26"
+   "news": [],
+   "newsChecked": "2026-12-27"
   },
   "Elevatry": {
    "news": [
@@ -6686,7 +6825,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Interloom": {
    "news": [
@@ -6715,11 +6854,11 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Finn": {
    "news": [],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "NavVis": {
    "news": [
@@ -6748,7 +6887,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Limehome": {
    "news": [
@@ -6777,7 +6916,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Microagi": {
    "news": [
@@ -6790,7 +6929,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Entrix": {
    "news": [
@@ -6819,7 +6958,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-26"
+   "newsChecked": "2026-12-27"
   },
   "Twaice": {},
   "Allo": {},
