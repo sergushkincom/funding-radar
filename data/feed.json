@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "companies": {
   "n8n": {
    "roles": {
-    "total": 77,
+    "total": 80,
     "design": [
      {
       "title": "Head of Product Design",
@@ -102,10 +102,10 @@
      "engineering": 7,
      "product": 5,
      "data": 0,
-     "other": 63
+     "other": 66
     },
     "source": "ashby",
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -586,6 +586,18 @@
        "data": 0,
        "other": 63
       }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 80,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 7,
+       "product": 5,
+       "data": 0,
+       "other": 66
+      }
      }
     ]
    },
@@ -615,7 +627,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Synthesia": {
    "roles": {
@@ -653,7 +665,7 @@
      "other": 11
     },
     "source": "ashby",
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -1134,6 +1146,18 @@
        "data": 0,
        "other": 11
       }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 14,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 11
+      }
      }
     ]
    },
@@ -1163,11 +1187,11 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Parloa": {
    "roles": {
-    "total": 26,
+    "total": 25,
     "design": [],
     "families": {
      "engineering": [
@@ -1223,10 +1247,10 @@
      "engineering": 6,
      "product": 1,
      "data": 0,
-     "other": 19
+     "other": 18
     },
     "source": "ashby",
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -1707,6 +1731,18 @@
        "data": 0,
        "other": 19
       }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 25,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 6,
+       "product": 1,
+       "data": 0,
+       "other": 18
+      }
      }
     ]
    },
@@ -1736,7 +1772,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Lovable": {
    "roles": {
@@ -1999,7 +2035,7 @@
      "other": 32
     },
     "source": "ashby",
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -2480,6 +2516,18 @@
        "data": 7,
        "other": 32
       }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 72,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 27,
+       "product": 4,
+       "data": 7,
+       "other": 32
+      }
      }
     ]
    },
@@ -2509,7 +2557,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Moss": {
    "roles": {
@@ -2566,7 +2614,7 @@
      "other": 23
     },
     "source": "ashby",
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -3047,15 +3095,27 @@
        "data": 0,
        "other": 23
       }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 29,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 0,
+       "other": 23
+      }
      }
     ]
    },
    "news": [],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Langdock": {
    "roles": {
-    "total": 4,
+    "total": 6,
     "design": [
      {
       "title": "(Senior) Design Engineer - m/f/d",
@@ -3093,10 +3153,10 @@
      "engineering": 3,
      "product": 0,
      "data": 0,
-     "other": 0
+     "other": 2
     },
     "source": "ashby",
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -3577,6 +3637,18 @@
        "data": 0,
        "other": 0
       }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 6,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 2
+      }
      }
     ]
    },
@@ -3606,11 +3678,11 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Pennylane": {
    "roles": {
-    "total": 199,
+    "total": 197,
     "design": [
      {
       "title": "Product Design Manager",
@@ -3702,24 +3774,17 @@
        "published": "2026-12-22"
       }
      ],
-     "data": [
-      {
-       "title": "Senior Data Analyst - Acquisition",
-       "url": "https://jobs.ashbyhq.com/pennylane/a26bbade-e859-4fa9-8f6b-b6f19bb1747e",
-       "loc": "All France (remote)",
-       "published": "2026-09-29"
-      }
-     ]
+     "data": []
     },
     "counts": {
      "design": 5,
      "engineering": 6,
      "product": 3,
-     "data": 1,
-     "other": 184
+     "data": 0,
+     "other": 183
     },
     "source": "ashby",
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -4200,6 +4265,18 @@
        "data": 1,
        "other": 184
       }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 197,
+      "design": 5,
+      "counts": {
+       "design": 5,
+       "engineering": 6,
+       "product": 3,
+       "data": 0,
+       "other": 183
+      }
      }
     ]
    },
@@ -4229,7 +4306,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Skalar": {
    "roles": {
@@ -4288,7 +4365,7 @@
      "other": 9
     },
     "source": "ashby",
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -4769,6 +4846,18 @@
        "data": 2,
        "other": 9
       }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 15,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 2,
+       "product": 1,
+       "data": 2,
+       "other": 9
+      }
      }
     ]
    },
@@ -4798,7 +4887,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Avelios Medical": {
    "roles": {
@@ -4917,7 +5006,7 @@
      "other": 34
     },
     "source": "ashby",
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -5398,6 +5487,18 @@
        "data": 2,
        "other": 34
       }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 9,
+       "product": 4,
+       "data": 2,
+       "other": 34
+      }
      }
     ]
    },
@@ -5427,7 +5528,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "1KOMMA5°": {
    "roles": {
@@ -5598,7 +5699,7 @@
      "other": 321
     },
     "source": "personio",
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -6079,6 +6180,18 @@
        "data": 0,
        "other": 321
       }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 346,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 17,
+       "product": 8,
+       "data": 0,
+       "other": 321
+      }
      }
     ]
    },
@@ -6108,7 +6221,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Sereact": {
    "roles": {
@@ -6172,7 +6285,7 @@
      "other": 43
     },
     "source": "ashby",
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "history": [
      {
       "date": "2026-11-17",
@@ -6653,6 +6766,18 @@
        "data": 1,
        "other": 43
       }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 1,
+       "other": 43
+      }
      }
     ]
    },
@@ -6682,7 +6807,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Lio": {
    "news": [
@@ -6711,7 +6836,7 @@
      "tag": "hire"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Tendos": {
    "news": [
@@ -6740,7 +6865,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Atira": {
    "news": [
@@ -6761,7 +6886,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "ClearOps": {
    "news": [
@@ -6774,7 +6899,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Causa Prima": {
    "news": [
@@ -6803,7 +6928,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Lanes & Planes": {
    "news": [
@@ -6832,18 +6957,10 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Secfix": {
    "news": [
-    {
-     "title": "Secfix raises over 10 million euros for compliance AI",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYS15Z1NBX1FKUmpJY21hOTFrUE5sYU5DZ0xFWGpuYkRvZmF4R0k2Q3hvUWdyV01tYW92cWY4N3VxOG1vTGIyNGJuM1I1MlNmazRvQlB3NXJ0TWtRWHc1R2tYQkxHTVo3cWxSLWhjOWZReU9JTU5kOTlYcGNxOTNudmo2bEZTVS11R01SeTdaTDhVMVc1MXc?oc=5",
-     "source": "Munich Startup",
-     "sourceUrl": "https://www.munich-startup.de",
-     "date": "2026-03-03",
-     "tag": "funding"
-    },
     {
      "title": "Secfix lands $12m to automate European compliance",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY01ocldmSXRwZzFtTEF6ZldqdUUwWHhUbExSQmdBR0JIQUhYNkh6eFE0WXdPTGpEQzJPc3NIQTdNNFpQYWVSQVN4MTJJX0tUOFZEWlZiRy1QSk11cy1rZjBDWFJfOHkyMjJpWm1aMnVGUmFsRnF4WVpUNVJuMy1PRDlnNTduRVlKZlc0?oc=5",
@@ -6859,9 +6976,17 @@
      "sourceUrl": "https://tech.eu",
      "date": "2026-02-25",
      "tag": "funding"
+    },
+    {
+     "title": "Secfix raises $12M to cut compliance work 90% for European SMBs",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0tqTmYtWHJpV3JldEs3OG51czJNbk9hVy1INWI2cWNmVXZGMkxZS25NbEdsODItYW9hdDk5VU5jN2RGd29DTU5sWHJPdERPdm1mbjBScXFKSUZfMVoyTDM4bG1iS0I2Z09TTlQ3ZW0wSnc1X2U2S1p4TEFtQkdDNno2YUdXN0FCXzBMWTFENnJnTEhK?oc=5",
+     "source": "Tech Funding News",
+     "sourceUrl": "https://techfundingnews.com",
+     "date": "2026-02-25",
+     "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Voiceline": {
    "roles": {
@@ -6881,7 +7006,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Sinpex": {
    "news": [
@@ -6894,27 +7019,27 @@
      "tag": "other"
     },
     {
+     "title": "Fighting money laundering: Sinpex automates customer verification",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcWdIUFNLMTdxa0FMNEdaRVVZMjJBRXFYb2R2dEthZzROVmdzeHFPSlRGOXJqdlFXeHNMZV95QjhNWGR3OGxMZWt6emQzbzc2QWRVU3VGekQ4elYwSHhFc3Nqb1N2X2RlUVBpUmtwc1dSWWlFaHdzSVVYYkdPZFYtTW95Q0JDUEFQT0FKTG11Njg2X1UzWnQwN0NMUFlVQ2ducTE1bA?oc=5",
+     "source": "Munich Startup",
+     "sourceUrl": "https://www.munich-startup.de",
+     "date": "2026-07-22",
+     "tag": "other"
+    },
+    {
      "title": "Sinpex Raises €10M to Scale AI KYB Across Europe",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CaXlhZXFmaThFczZ3Yzcwdms0XzhCZUlwbmp6WU1qcXNBYzZSV0prVGJOeDRyZ2ZzRktRdVU4VVNkd3R1MTQ5N1M0U0xpQzR1WkxVMTdQd05wN1pQaUZ3elFiODR2WkI5LXAzVVczVFJyNUJXZDk4ZkwxdHB3Zw?oc=5",
      "source": "StartupValley",
      "sourceUrl": "https://startupvalley.news",
      "date": "2026-01-20",
      "tag": "funding"
-    },
-    {
-     "title": "Taylor Wessing advises BlackFin Capital Partners on €10 million Series A financing round for Sinpex",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVXNzaFlaOVp0R242a3lUSzUyX19laTQtWG15TEdpb28xaEJWSWlzTFlaQkZqVzJfWjI3STF4RDA2VG43Qlpvd1Q1d2VtSnprNFlVNHBWZk4yQ2p3N0FuWFVuR0ZFSnZKQXIzcjVqVmxJX2lTQ1pobllaMnFMUzdQVGtmTDNTeUI3SGg3QTM3UEhVb2RaejVmZ0pKTHJXYlhLYzB5N0FtTlNFZmJGbGZvSnVHTGowdDcteEZ2Q0R0dXY0YTFMZzRVN204dEpnVzVoU0JnUU5lX00?oc=5",
-     "source": "Taylor Wessing",
-     "sourceUrl": "https://www.taylorwessing.com",
-     "date": "2026-01-20",
-     "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Rencore": {
    "news": [],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Elevatry": {
    "news": [
@@ -6943,10 +7068,18 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Interloom": {
    "news": [
+    {
+     "title": "AI startup Interloom completes $16.5 million financing, led by DN Capital",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeFBxQWk1UnQwM0NzOWhZTmp6bUxjOV9ncEp3VDFuWEhNSjdPNVNaLW5hVjkwNGZ4dUdJZjF3cmx1NGJaTjZobDR5emtadUY3c2JMNjNJbS0yWU5DenhtdkthbGNKZmhkeUtBdEN5aUpXUlNTR0lVWEJYeVVJNWpVUXd1eUxIRjczZlE0Sl8zb2FlREpxRlBpUnBDdVFhUWpXblIzaWxFa29kdDA1V0k0?oc=5",
+     "source": "WEEX",
+     "sourceUrl": "https://www.weex.com",
+     "date": "2026-12-28",
+     "tag": "funding"
+    },
     {
      "title": "Osborne Clarke advises Air Street Capital on seed investment in Interloom’s enterprise AI memory platform",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbEthSzczdVd1VE1TN0lnZVFkQlhxeDlGZWd0aVl4QUowM24yaERiOHR5VlZTNXNZbV9tTC05bWdqTTZLcnpWamhvRUNEUFdxLWh4ZDhzSkJISXNxNDNMdjBTV0Z4S2F3TTdvOUlPaHpQeUo2WjFGY3dIXzU5d2JrR1JZS2hOZXBBd2pFS29GT0tybWRqQXFKS0Z5MURJWWsxNmJlQ1pEMG9lRFJsYUpwYkNWZ05PSjcxTEFnclBqZHIzdw?oc=5",
@@ -6962,21 +7095,13 @@
      "sourceUrl": "https://fortune.com",
      "date": "2026-03-23",
      "tag": "funding"
-    },
-    {
-     "title": "German startup Interloom lands €14.2 million Seed funding for AI agent knowledge infrastructure",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaDZoLW5WZEFsRXRRU3lkUW9XUWRXNndMRzRjTURkNmc4Z09ycXFRVHJrRHVxYmFacDFJdUpZNmotUXZBa3k3NG1vcWZTaFA2Q2dyQmhHMC1HN1otTkM4RFdMYTBCX1AwNXRad1c2V3NlVms1OWhJRXlwcXhUeFBWZHdWREk5X0ZVeENqQ0JwVENNRS1NSkxVcjNjYmRhdDgwLWdnWkNlRDZZZmk1cXVOaU10NFY0VExtcmxfNHJ3M1dxT2VxNEJsT21qQXM?oc=5",
-     "source": "EU-Startups",
-     "sourceUrl": "https://www.eu-startups.com",
-     "date": "2026-03-23",
-     "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Finn": {
    "news": [],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "NavVis": {
    "news": [
@@ -7005,14 +7130,14 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Limehome": {
    "news": [
     {
      "title": "Neue Standorte in sieben Ländern: Limehome setzt auf Sylt und Spanien",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOazhNdnAzX0czbC1RVm9CRzYyNmZiaGptUkFlUTdnV1gxR0d6TzlUcUJlX2VDYWZwZ1d0NGtOZHlab0stcm5xaXhlY1draTl3VnRjMFFTVzdnakxmM3NRYS14YThDZ3F4T2ZyWE0telNiZUpsYnhyUC1NWTlXRkZWS2JXR3lnXzVpRlJOc0Fib1VIQ05PeHA3WFlfTWxQcUo3alRkby1RU0tHeHZVemhfVWJUd2s4LWs?oc=5",
-     "source": "FVW",
+     "source": "fvw|TravelTalk",
      "sourceUrl": "https://www.fvw.de",
      "date": "2026-12-10",
      "tag": "other"
@@ -7034,7 +7159,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Microagi": {
    "news": [
@@ -7047,7 +7172,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Entrix": {
    "news": [
@@ -7060,23 +7185,23 @@
      "tag": "other"
     },
     {
-     "title": "Entrix to optimize 8.8 MW battery storage project in Poland",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeDV3a3EyX3VGbWFldS1xZ2o3RFBzY25ldWFkbmZOSzBqOFZEbW83eFdEemJ1VUxHZkhKREFXM05VeWdqOWo5bHBZbnRyd2FpdXphdlUwd0dfVHlndF9pTTVGYUdzMGYyMjJYYWdHVjlJX3VxUWJtaG1DY0xrZWZKaWp3NWxYRUhNYXJ3cnEteWxuTEt3ak94SQ?oc=5",
-     "source": "ESS News",
-     "sourceUrl": "https://www.ess-news.com",
-     "date": "2026-07-21",
-     "tag": "other"
-    },
-    {
      "title": "Energy tech startup Entrix closes funding round",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUGFNQ0J4aXpOSWZmS0tBWDhPRE52ZkItYW04Ym5OQ3c2cDRUNHc2YzVfdlFLZldUQ1FLQkhMOVZxQkFWdHA0Y2ZVNmJqSi1HODlqaUFCY0FnOFltSzNFTVdTVGpLMk8xemZCa3kydzRHWE9sM2VJZnZaV1JlQnZOcjFXN3dvNXMxSVVnSDJB?oc=5",
      "source": "Munich Startup",
      "sourceUrl": "https://www.munich-startup.de",
      "date": "2026-07-21",
      "tag": "funding"
+    },
+    {
+     "title": "Entrix to optimize 8.8 MW battery storage project in Poland",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeDV3a3EyX3VGbWFldS1xZ2o3RFBzY25ldWFkbmZOSzBqOFZEbW83eFdEemJ1VUxHZkhKREFXM05VeWdqOWo5bHBZbnRyd2FpdXphdlUwd0dfVHlndF9pTTVGYUdzMGYyMjJYYWdHVjlJX3VxUWJtaG1DY0xrZWZKaWp3NWxYRUhNYXJ3cnEteWxuTEt3ak94SQ?oc=5",
+     "source": "ESS News",
+     "sourceUrl": "https://www.ess-news.com",
+     "date": "2026-07-21",
+     "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-28"
+   "newsChecked": "2026-12-29"
   },
   "Twaice": {},
   "Allo": {},
