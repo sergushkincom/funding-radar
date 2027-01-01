@@ -21,10 +21,10 @@ const LINKS: { label: string; href: string; Icon: (props: MarkProps) => React.Re
 const link =
   "rounded-sm whitespace-nowrap underline-offset-2 outline-none hover:text-foreground hover:underline focus-visible:ring-2 focus-visible:ring-ring"
 
-/** Who made this and where the code is. Sits under the page, in the flow, so the notes above stay visible. */
+/** Who made this and where the code is. One thin row under the page, never over it. */
 export function SiteFooter() {
   return (
-    <footer className="mt-auto flex h-8 shrink-0 items-center justify-between gap-3 border-t bg-muted px-2 text-xs leading-4 text-muted-foreground min-[360px]:px-4 sm:px-8">
+    <footer className="flex h-8 shrink-0 items-center justify-between gap-3 border-t bg-muted px-2 text-xs leading-4 text-muted-foreground min-[360px]:px-4 sm:px-8">
       <p className="hidden min-w-0 truncate sm:block">MIT licensed · Design prototype</p>
       <nav aria-label="About this project" className="flex items-center gap-2 sm:gap-4 max-sm:w-full max-sm:justify-between">
         {LINKS.map((l) => (
