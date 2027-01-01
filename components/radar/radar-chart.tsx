@@ -191,12 +191,17 @@ function layout(rows: TrackedRow[]): Point[] {
 export function RadarChart({
   rows,
   selected,
+  hovered,
+  onHover,
   onSelect,
   family = "designer",
 }: {
   /** The radar companies that pass the current filters and search. */
   rows: TrackedRow[]
   selected: string | null
+  /** Company under the pointer in the chart or the table. */
+  hovered: string | null
+  onHover: (name: string | null) => void
   onSelect: (name: string) => void
   /** Which role family the number on each bubble counts. y stays the (design) chance in every view. */
   family?: FamilyView
@@ -210,9 +215,14 @@ export function RadarChart({
   const shown = useChartPoints(laid)
   const byName = new Map(rows.map((r) => [r.name, r]))
   const points = shown.map((p) => ({ ...p, row: byName.get(p.row.name) ?? p.row }))
-  const [hovered, setHovered] = React.useState<string | null>(null)
   const hoverPoint = points.find((p) => p.row.name === hovered && p.phase !== "exit")
-  if (hovered && !hoverPoint) setHovered(null)
+  // Preview card: hide it while the side panel is open for that company.
+  const previewPoint = hoverPoint && selected !== hoverPoint.row.name ? hoverPoint : null
+  const lastPointer = React.useRef<string>("mouse")
+  const touchAt = React.useRef(0)
+  const [touchPreview, setTouchPreview] = React.useState<string | null>(null)
+  const frame = React.useRef<HTMLDivElement>(null)
+  const inner = React.useRef<HTMLDivElement>(null)
   const ticks = React.useMemo(
     () =>
       Array.from({ length: 12 }, (_, i) => {
@@ -244,11 +254,23 @@ export function RadarChart({
     }
   }, [])
 
+  React.useEffect(() => {
+    if (!touchPreview) return
+    const onDoc = (e: PointerEvent) => {
+      const t = e.target as HTMLElement | null
+      if (t?.closest("[data-company]")) return
+      setTouchPreview(null)
+      onHover(null)
+    }
+    document.addEventListener("pointerdown", onDoc)
+    return () => document.removeEventListener("pointerdown", onDoc)
+  }, [touchPreview, onHover])
+
   return (
     <div className="flex flex-col gap-2">
-      <div className="relative">
+      <div ref={frame} className="relative">
         <div ref={scroller} className="-mx-2 overflow-x-auto px-2 pb-1">
-          <div className="relative min-w-[720px]">
+          <div ref={inner} className="relative min-w-[720px]">
             <svg
               viewBox={`0 0 ${W} ${H}`}
               className="block h-auto w-full overflow-visible text-muted-foreground"
@@ -310,6 +332,8 @@ export function RadarChart({
                 const c = p.row
                 const col = GROUP_COLOR[c.group]
                 const isSel = selected === c.name
+                const isHot = hovered === c.name || isSel
+                const dimmed = !!hovered && hovered !== c.name
                 const moved = Math.abs(p.ly - p.cy) > 1
                 return (
                   <g
@@ -319,19 +343,48 @@ export function RadarChart({
                     aria-hidden={p.phase === "exit" ? true : undefined}
                     aria-label={`${c.name}, chance ${c.chance}`}
                     aria-pressed={isSel}
-                    onClick={() => onSelect(c.name)}
+                    data-company={c.name}
+                    data-linked={isHot ? "true" : undefined}
+                    onClick={() => {
+                      const touch = lastPointer.current === "touch" || Date.now() - touchAt.current < 700
+                      if (touch) {
+                        if (touchPreview !== c.name) {
+                          setTouchPreview(c.name)
+                          onHover(c.name)
+                          return
+                        }
+                        setTouchPreview(null)
+                      }
+                      onSelect(c.name)
+                    }}
                     onKeyDown={(e) => {
                       if (e.key === "Enter" || e.key === " ") {
                         e.preventDefault()
                         onSelect(c.name)
                       }
                     }}
-                    onPointerEnter={() => setHovered(c.name)}
-                    onPointerLeave={() => setHovered((h) => (h === c.name ? null : h))}
-                    onFocus={() => setHovered(c.name)}
-                    onBlur={() => setHovered((h) => (h === c.name ? null : h))}
+                    onPointerEnter={(e) => {
+                      if (e.pointerType === "touch") return
+                      onHover(c.name)
+                    }}
+                    onPointerLeave={(e) => {
+                      if (e.pointerType === "touch") return
+                      if (hovered === c.name) onHover(null)
+                    }}
+                    onPointerDown={(e) => {
+                      lastPointer.current = e.pointerType
+                      if (e.pointerType === "touch") {
+                        touchAt.current = Date.now()
+                        onHover(c.name)
+                      }
+                    }}
+                    onFocus={() => onHover(c.name)}
+                    onBlur={() => {
+                      if (hovered === c.name) onHover(null)
+                    }}
                     className={cn(
-                      "bubble-motion group/bubble cursor-pointer outline-none",
+                      "bubble-motion group/bubble cursor-pointer outline-none transition-opacity duration-150",
+                      dimmed && "opacity-35",
                       p.phase === "enter" && "bubble-enter",
                       p.phase === "exit" && "bubble-exit",
                     )}
@@ -352,7 +405,7 @@ export function RadarChart({
                       strokeWidth={2}
                       className={cn(
                         "opacity-0 transition-opacity group-focus-visible/bubble:opacity-100",
-                        isSel && "opacity-100",
+                        isHot && "opacity-100",
                       )}
                     />
                     <circle
@@ -364,7 +417,10 @@ export function RadarChart({
                       stroke={col}
                       strokeWidth={2}
                       strokeDasharray={c.date_approx ? "3 3" : undefined}
-                      className="origin-center transition-[transform,filter] duration-200 [transform-box:fill-box] group-hover/bubble:-translate-y-0.5 group-hover/bubble:scale-[1.08] group-hover/bubble:drop-shadow-[0_4px_6px_rgb(0_0_0/0.25)]"
+                      className={cn(
+                        "origin-center transition-[transform,filter] duration-200 [transform-box:fill-box] group-hover/bubble:-translate-y-0.5 group-hover/bubble:scale-[1.08] group-hover/bubble:drop-shadow-[0_4px_6px_rgb(0_0_0/0.25)]",
+                        hovered === c.name && "-translate-y-0.5 scale-[1.08] drop-shadow-[0_4px_6px_rgb(0_0_0/0.25)]",
+                      )}
                     />
                     {c.group !== "warm" && (
                       <g>
@@ -430,7 +486,7 @@ export function RadarChart({
                     <text
                       x={p.lx}
                       y={p.ly + 4}
-                      className={cn("pointer-events-none fill-foreground text-xs", isSel && "font-semibold")}
+                      className={cn("pointer-events-none fill-foreground text-xs", isHot && "font-semibold")}
                     >
                       {p.text}
                     </text>
@@ -443,30 +499,18 @@ export function RadarChart({
                 No radar companies match the filters.
               </p>
             )}
-            {hoverPoint && (
-              <div
-                role="tooltip"
-                className="pointer-events-none absolute z-10 w-max max-w-56 -translate-x-1/2 -translate-y-full rounded-md border bg-popover px-3 py-2 text-xs text-popover-foreground shadow-md"
-                style={{
-                  left: `${(hoverPoint.cx / W) * 100}%`,
-                  top: `calc(${((hoverPoint.cy - hoverPoint.r) / H) * 100}% - 8px)`,
-                }}
-              >
-                <p className="font-medium">{hoverPoint.row.name}</p>
-                <p className="text-muted-foreground">
-                  {designView ? `Chance ${hoverPoint.row.chance} · ` : ""}
-                  {amountShort(hoverPoint.row)}
-                </p>
-                <p className="text-muted-foreground">
-                  {hoverPoint.row.familyCount === null
-                    ? `${famLabel[0].toUpperCase()}${famLabel.slice(1)} [TBC]`
-                    : `${hoverPoint.row.familyCount} ${famLabel}`}
-                  {hoverPoint.row.status !== "not_started" && ` · ${STATUS_BY_VALUE[hoverPoint.row.status].label}`}
-                </p>
-              </div>
-            )}
           </div>
         </div>
+        {previewPoint && (
+          <BubblePreview
+            point={previewPoint}
+            designView={designView}
+            famLabel={famLabel}
+            frame={frame}
+            inner={inner}
+            scroller={scroller}
+          />
+        )}
         {scrollable && (
           <>
             <div
@@ -491,6 +535,76 @@ export function RadarChart({
           {atEnd ? "← Scroll for older rounds" : "Scroll → for recent rounds"}
         </p>
       )}
+    </div>
+  )
+}
+
+function BubblePreview({
+  point,
+  designView,
+  famLabel,
+  frame,
+  inner,
+  scroller,
+}: {
+  point: Shown
+  designView: boolean
+  famLabel: string
+  frame: React.RefObject<HTMLDivElement | null>
+  inner: React.RefObject<HTMLDivElement | null>
+  scroller: React.RefObject<HTMLDivElement | null>
+}) {
+  const c = point.row
+  const card = React.useRef<HTMLDivElement>(null)
+  const roles =
+    c.familyCount === null
+      ? "[TBC]"
+      : `${c.familyCount} ${c.familyCount === 1 ? famLabel.replace(/roles$/, "role") : famLabel}`
+
+  React.useLayoutEffect(() => {
+    const place = () => {
+      const el = card.current
+      const inn = inner.current
+      const fr = frame.current
+      if (!el || !inn || !fr) return
+      const innRect = inn.getBoundingClientRect()
+      const frRect = fr.getBoundingClientRect()
+      const bubbleX = innRect.left + (point.cx / W) * innRect.width
+      const bubbleTop = innRect.top + ((point.cy - point.r) / H) * innRect.height
+      const bubbleBot = innRect.top + ((point.cy + point.r) / H) * innRect.height
+      const cardW = el.offsetWidth || 208
+      let left = bubbleX - frRect.left
+      left = Math.min(Math.max(left, cardW / 2 + 8), frRect.width - cardW / 2 - 8)
+      const below = bubbleTop - frRect.top < el.offsetHeight + 12
+      el.style.left = `${left}px`
+      el.style.top = `${below ? bubbleBot - frRect.top + 8 : bubbleTop - frRect.top - 8}px`
+      el.style.transform = below ? "translate(-50%, 0)" : "translate(-50%, -100%)"
+    }
+    place()
+    const sc = scroller.current
+    sc?.addEventListener("scroll", place, { passive: true })
+    window.addEventListener("resize", place)
+    return () => {
+      sc?.removeEventListener("scroll", place)
+      window.removeEventListener("resize", place)
+    }
+  }, [point, frame, inner, scroller])
+
+  return (
+    <div
+      ref={card}
+      role="tooltip"
+      className="pointer-events-none absolute z-30 w-52 rounded-lg border bg-popover px-3 py-2 text-xs text-popover-foreground shadow-md"
+    >
+      <p className="font-medium">{c.name}</p>
+      <dl className="mt-1.5 grid grid-cols-[4.25rem_minmax(0,1fr)] gap-x-2 gap-y-0.5">
+        <dt className="text-muted-foreground">Round</dt>
+        <dd>{amountShort(c) || "[TBC]"}</dd>
+        <dt className="text-muted-foreground">Chance</dt>
+        <dd className={cn("tabular-nums", !designView && "text-muted-foreground")}>{c.chance}</dd>
+        <dt className="text-muted-foreground">Open roles</dt>
+        <dd>{roles}</dd>
+      </dl>
     </div>
   )
 }

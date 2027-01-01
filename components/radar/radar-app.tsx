@@ -30,6 +30,8 @@ type KpiId = keyof typeof KPI_QUERIES
 
 export function RadarApp() {
   const [selected, setSelected] = React.useState<string | null>(null)
+  // Hover (or tap-preview on touch) shared by the chart and the table.
+  const [hovered, setHovered] = React.useState<string | null>(null)
   const [query, setQuery] = React.useState<FilterQuery>(defaultQuery)
   const [search, setSearch] = React.useState("")
   // Which preset or KPI set the current filters; cleared as soon as the filters are edited by hand.
@@ -67,6 +69,7 @@ export function RadarApp() {
     () => tracked.filter((r) => matches(r, query) && (!term || r.name.toLowerCase().includes(term))),
     [tracked, query, term],
   )
+  const hoverName = hovered && filtered.some((r) => r.name === hovered) ? hovered : null
   const onChart = filtered.filter((r) => r.group !== "watch")
   const dueCount = tracked.filter((r) => r.due).length
   // Each chip shows how many companies it would leave (ignoring the search box).
@@ -215,7 +218,14 @@ export function RadarApp() {
           </CardAction>
         </CardHeader>
         <CardContent className="flex flex-col gap-2">
-          <RadarChart rows={onChart} selected={selected} onSelect={setSelected} family={family} />
+          <RadarChart
+            rows={onChart}
+            selected={selected}
+            hovered={hoverName}
+            onHover={setHovered}
+            onSelect={setSelected}
+            family={family}
+          />
           <ChartLegend />
         </CardContent>
       </Card>
@@ -237,6 +247,8 @@ export function RadarApp() {
           }}
           onReset={reset}
           selected={selected}
+          hovered={hoverName}
+          onHover={setHovered}
           onSelect={setSelected}
           onStatus={onStatus}
           family={family}
