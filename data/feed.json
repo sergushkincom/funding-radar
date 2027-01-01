@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "companies": {
   "n8n": {
    "roles": {
@@ -105,7 +105,7 @@
      "other": 65
     },
     "source": "ashby",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -622,18 +622,22 @@
        "data": 0,
        "other": 65
       }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 79,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 7,
+       "product": 5,
+       "data": 0,
+       "other": 65
+      }
      }
     ]
    },
    "news": [
-    {
-     "title": "AI Automation, n8n Workflows, and RAG Agents: Hardening Accounting Pipelines for Enterprise Deployment + Video",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CQkQzaXhPT3lmZ01leTF2TXUzMjFFWFJVS3VnS3lEY1NJcVh2WjJ1N1pXdF92djh6T1I4?oc=5",
-     "source": "Howl.Link",
-     "sourceUrl": "https://t.co",
-     "date": "2026-12-31",
-     "tag": "other"
-    },
     {
      "title": "The company behind n8n built an AI assistant that doesn't need workflows",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVkpXQ1hCOTVaZjl0MjRpcF83cUN3TWdXRUNlc212c0tOYlMzc1RFdVZ4aFExclcwZ2pEeDRUNUlLTHF1cFdXMWZuQWtrN3M4VlczWWFMLUFMZkpmYkZOb3pkNHVnVDVBNjEyMjJvcWI2VGhHSlM4aXVBaVNuemVoejEtQU5sLTdQNTVVQlQ2bjJMekZjekk4STgwVVpQcVk?oc=5",
@@ -649,9 +653,17 @@
      "sourceUrl": "https://superpowerdaily.com",
      "date": "2026-12-26",
      "tag": "other"
+    },
+    {
+     "title": "n8n fixes CVE-2026-159204, a secret leak in AI nodes",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSWJQM3huMTBZNlpEQTk0ZTF6YWMyUEVHLThQTUttSkdWNjJOUVBMSEkzdFd4bzVpdWRuSXJ0SFphekJucGNzd1U5MEgtQVlqQk5JbEp3dXk2M2M0MWJtVGFUN3Z1MzltY1VPcWdqSG54cGY5NVNraE90T0E0R0lxYm55WUM1NXBvRjB1YXpZYmR6T25pVG1hZUl5WlVIaFJ4?oc=5",
+     "source": "Observatorio Blockchain",
+     "sourceUrl": "https://observatorioblockchain.com",
+     "date": "2026-12-25",
+     "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Synthesia": {
    "roles": {
@@ -689,7 +701,7 @@
      "other": 11
     },
     "source": "ashby",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -1206,6 +1218,18 @@
        "data": 0,
        "other": 11
       }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 14,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 11
+      }
      }
     ]
    },
@@ -1235,7 +1259,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Parloa": {
    "roles": {
@@ -1298,7 +1322,7 @@
      "other": 18
     },
     "source": "ashby",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -1815,6 +1839,18 @@
        "data": 0,
        "other": 18
       }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 25,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 6,
+       "product": 1,
+       "data": 0,
+       "other": 18
+      }
      }
     ]
    },
@@ -1844,7 +1880,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Lovable": {
    "roles": {
@@ -2107,7 +2143,7 @@
      "other": 32
     },
     "source": "ashby",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -2624,10 +2660,30 @@
        "data": 7,
        "other": 32
       }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 72,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 27,
+       "product": 4,
+       "data": 7,
+       "other": 32
+      }
      }
     ]
    },
    "news": [
+    {
+     "title": "Anton Osika: Lovable is \"way past vibes\" and turning into a co-worker for running a business",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMWNvdTBWV21BUGYxZFA5dXpUTW9BNkZiT0gxcHUtQUI5bmxlT2docmxZR09xUDBUTzl0c0EyY1MxVVh6LUFMR3dnVkY2VUxpcU8xTXQ0UllTX2VjM1JnOUFVYmtDUjRjLXdiZ2VjZGN4TEZjbGVxdi1reDF5RktmckZ6NW5pcE1wbGF5ME9jZVQ5eTQwYXVodzZUclczX21BYjB3TDNlQUdUY2d3eXRydTlCY1JGcC1wSjhCaEJsOUs?oc=5",
+     "source": "Dealroom",
+     "sourceUrl": "https://app.dealroom.co",
+     "date": "2026-12-31",
+     "tag": "other"
+    },
     {
      "title": "Nvidia and Google Back $6.6B AI Startup Lovable",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX0l6V0RxQ0l5aVdRU04yRG10c3NBYzhlbHh6Z0kyRUNoV3RXOWxVbENWektES3JFUnktMzVzUnM5blBsQUNGdElMTGZYZm92VzhmbmFhOGdkZDdYVDh2eWJtbmxUNUd3dmxUcG93ZkR4dlV4bGhadGV0M19QWkQxLVBzU2hrSzdQNnJF?oc=5",
@@ -2641,19 +2697,11 @@
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xRUZxOHpLUl80c2N4TjlXZWloX0VacDNyS1VuUDFSMGZDVHBuWmRGQzdscEt3eDNiVWxjVjM3QlhkRU41SE1VMFNOUXpCUVNMMVpSSF9Zcm14Z1ktTG5wck1UTQ?oc=5",
      "source": "Digital Boom",
      "sourceUrl": "https://adigitalboom.com",
-     "date": "2026-12-25",
-     "tag": "other"
-    },
-    {
-     "title": "Lovable now builds native iOS and Android apps and helps ship them",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbkxrYmRhc3N1OVJ1cnAwSzlJTGlwOVc5VEhJV3l4cDduX2dpdV9iZnhhT0RRaVhwZF9LZ2NKQndCWmlKUWNsSmdOcjFIRmstMFdJaDVDTkE2Tmg4Q0lsd2FPY29Hd1JWOGkzcklIS3lKTmxGRU1xU19za1YzUHFnMzVVZEtYVzR6bzJlNS16ellDdW02NmUzZ3Z1VnRKUQ?oc=5",
-     "source": "MLQ.ai",
-     "sourceUrl": "https://mlq.ai",
-     "date": "2026-12-17",
+     "date": "2026-12-24",
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Moss": {
    "roles": {
@@ -2710,7 +2758,7 @@
      "other": 23
     },
     "source": "ashby",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -3227,11 +3275,23 @@
        "data": 0,
        "other": 23
       }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 29,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 0,
+       "other": 23
+      }
      }
     ]
    },
    "news": [],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Langdock": {
    "roles": {
@@ -3276,7 +3336,7 @@
      "other": 2
     },
     "source": "ashby",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -3793,6 +3853,18 @@
        "data": 0,
        "other": 2
       }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 6,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 2
+      }
      }
     ]
    },
@@ -3822,7 +3894,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Pennylane": {
    "roles": {
@@ -3934,7 +4006,7 @@
      "other": 183
     },
     "source": "ashby",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -4451,6 +4523,18 @@
        "data": 0,
        "other": 183
       }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 198,
+      "design": 5,
+      "counts": {
+       "design": 5,
+       "engineering": 7,
+       "product": 3,
+       "data": 0,
+       "other": 183
+      }
      }
     ]
    },
@@ -4480,7 +4564,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Skalar": {
    "roles": {
@@ -4539,7 +4623,7 @@
      "other": 9
     },
     "source": "ashby",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -5056,18 +5140,22 @@
        "data": 2,
        "other": 9
       }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 15,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 2,
+       "product": 1,
+       "data": 2,
+       "other": 9
+      }
      }
     ]
    },
    "news": [
-    {
-     "title": "Skalar Raises €12 Million To Build AI-First Tax Advisory Firm",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRWRnWVdBeG1DMzV3MG5yYUlDeE5wNmdpQXdWTktVenhneXFOTkQxVlZuWXFtY3Bjb3lYODQzS3hEZWNWbzVSUWozeFI0aDhLdV9zLW5SYnpYZ045Rmw1aWFjRmNTSVJkTDhxT0tqdDNOaDg0b21lOVJ2YmU3Z250Qk9sR2Y5YTg00gGOAUFVX3lxTE16Y3lNSXIyeW9FZ0ZXYlRTM0FkQk5sRzNCUWg4RThzSFRzY3BXb1BSMFRHemE4b0ZlRmt2WUdpYmJtM2JybHZnRU9JOUV4Znh2dHpQZEUtSEF0MGJJWkxsRjhwbFZKM3BldjNFTnE5bEpFdVlNVkN3R3hqWWQ4akxSXzdUOGVXSFY2ZnJSbUE?oc=5",
-     "source": "Pulse 2.0",
-     "sourceUrl": "https://pulse2.com",
-     "date": "2026-07-15",
-     "tag": "funding"
-    },
     {
      "title": "Skalar snaps €12M from Headline to build a tax and accounting firm designed around AI",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNMnZDaWZSTGxZMlAwMWN2ZWJzZ3hLclh2bFotNGlwZ1FvUkl1UlBIQ1U3djdqOF9YTEtvcjJUbE9FZDFpQW1wRGxJV05CMDFaLVRtWXktLVFjeDktdkljemJibEQ0UkRYVGt6TEROQThKcFFPZ3UwN1pBV0g3MGM?oc=5",
@@ -5085,7 +5173,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Avelios Medical": {
    "roles": {
@@ -5204,7 +5292,7 @@
      "other": 35
     },
     "source": "ashby",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -5721,6 +5809,18 @@
        "data": 2,
        "other": 35
       }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 51,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 9,
+       "product": 4,
+       "data": 2,
+       "other": 35
+      }
      }
     ]
    },
@@ -5750,7 +5850,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "1KOMMA5°": {
    "roles": {
@@ -5921,7 +6021,7 @@
      "other": 323
     },
     "source": "personio",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -6438,6 +6538,18 @@
        "data": 0,
        "other": 323
       }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 348,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 17,
+       "product": 8,
+       "data": 0,
+       "other": 323
+      }
      }
     ]
    },
@@ -6467,7 +6579,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Sereact": {
    "roles": {
@@ -6531,7 +6643,7 @@
      "other": 43
     },
     "source": "ashby",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -7048,10 +7160,30 @@
        "data": 1,
        "other": 43
       }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 1,
+       "other": 43
+      }
      }
     ]
    },
    "news": [
+    {
+     "title": "Sereact – Embodied AI for Robotics, Autonomous Picking & Visual Inventory Checks",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORmh3dk5iWGZsZkdmYzJyM1lPcHJ5eTlUUmVvTkl1eGYteVZPM245V0xSZ3o3R0p1MEN6eXNJY1FSNTdrSUp3NGxTZVotRkxRWWVfWmVMb2F1d0FabENrM2I0bmFQWGl3dlg4SVdrOXB3VEFlU0RZNFFoM09yQVUzdEM3MVdoZzh5RlhQcFFTS1plZ1lScUZhWnZNbDZod0U?oc=5",
+     "source": "quasa.io",
+     "sourceUrl": "https://quasa.io",
+     "date": "2026-12-21",
+     "tag": "other"
+    },
     {
      "title": "Paxon expands fleet to ten with eight additional AI robots from Sereact",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRDRNcXY5NENRLUEySFg3bW0wZFhFWlNVWVQtd3JJZVdjMGZtM0hlR28tVjFON3ZCZVlxRTM1TVNVX3JOV25nSTV0OFlXU0dzWFZmc083RnItY0w3MjVxYWVmdmdtRXZlYnpnZnU3Y1JmMXJRRFl2SjVxYnlQSXZEbFhCOTh5QzFuY01xYmRmMlZiTjlFeFJpczlPWmE3ZVAxWVpqZWJfOFhpQVZabWZIOXpQZUs2UElZSnZRV3NLWnNIQQ?oc=5",
@@ -7067,17 +7199,9 @@
      "sourceUrl": "https://retailtechinnovationhub.com",
      "date": "2026-12-03",
      "tag": "other"
-    },
-    {
-     "title": "Sereact, MS Direct and BESTSECRET Start Live Operations of",
-     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQQ3VqbnNFQ1BCLXlSMVJPaG15Z0l3d0w4bkthcUoySF9saXVfbi02UE9rX3lkaVU3UUIyQjdTcDQtN01tZlNuWXh5WlNoSVh3YnNYODdBSndSTDB0bmV4QnBLMkRmNE1kd0FXSmNHOXIwYl9JY2dyLWxGZThtbEM1UWFLYXRNWWROa1VUMnk4MkhBZmU0YnJjZkdqQXJXNUg5Q1NnSFBBUy1mWTVOaXVzWk9mRS1VdmU1Sko5WkFQdUdmNTUybVYzT1c3R2FyNjFzWGU5a1pUNFlMNGkwcVU2M1p6YlZPNWwzSmlJRnZ3VE5NUGxDZERlbHd0Mnc1dVRRMEZuTlZRbDg5UE1adTlPUzZoTktRaTAyX1E?oc=5",
-     "source": "GlobeNewswire",
-     "sourceUrl": "https://www.globenewswire.com",
-     "date": "2026-11-30",
-     "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Lio": {
    "news": [
@@ -7106,7 +7230,7 @@
      "tag": "hire"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Tendos": {
    "news": [
@@ -7135,7 +7259,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Atira": {
    "news": [
@@ -7156,7 +7280,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "ClearOps": {
    "news": [
@@ -7169,7 +7293,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Causa Prima": {
    "news": [
@@ -7198,10 +7322,18 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Lanes & Planes": {
    "news": [
+    {
+     "title": "Veit Blumschein - Co-founder and CEO, Lanes & Planes",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FelNBeWZZUFZzTVYxb2JfbWdMalNRRi12b2pkRk5RTGdIMGxnSEhFOXZIU0MxM0FseC1TTmlzWktNSHJEc2xqUEtnQQ?oc=5",
+     "source": "yespress.io",
+     "sourceUrl": "https://yespress.io",
+     "date": "2026-12-31",
+     "tag": "other"
+    },
     {
      "title": "Lanes & Planes appoints first CFO",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeVA3Z2F0NU5QQkNzeUFQd296RmJzT0JhbVkydllkUFNvU3U0YXdhVk9xWW5hYXl5T1puZnZQZGViUGlwVVdfWEwwTnhFZTNYdTJLQVN4UFlIVTNsTC1rOTdQbmNhT2JEVjlnZVFyOUhEdE9BY3JNSkpwdU1qQUYwemhYWEpYN1V1TXN2RA?oc=5",
@@ -7211,26 +7343,18 @@
      "tag": "hire"
     },
     {
-     "title": "Lanes & Planes Secures Double-digit Million Euro Financing From BBVA to Fuel Growth",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWUVxS3BPSk40RUtGNGZSdFAtV1E5ajVGZHVGek1rRkE0TVZYdTdzN3c5OVdZWTNqN1c1LUhEUkFDRmNhSW9MdjNMdExYcUpnLVJFUk40ZmlNX0VoQ0pzemVUeURGcEtaMGdGV3A2YkRmVnZoWHZsNWc5aEs0MG5vTklMNjlhNGF0SDNla2RVWkhlSHZ2OU5kaGk2QTdfM09SMDlxU2dnTllqMUd4c3Nickh5YWNZM0d4?oc=5",
-     "source": "BBVA",
-     "sourceUrl": "https://www.bbva.com",
-     "date": "2026-01-29",
+     "title": "Lanes & Planes closes Series B",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51bGFrcERPU2U5em9DQ1NQRnRhUHNlUGtFaV9ZU1E3NVZsaGFqaHNrR1kzQlNNaXhJY2M0ZkVDaGtIMEc3N0lYaEFxT19WVUhvSFNkMmZ3NU9hZmRFMzJrbW1NTVpLalRPTXhTQ3RPYUxfNndw?oc=5",
+     "source": "Munich Startup",
+     "sourceUrl": "https://www.munich-startup.de",
+     "date": "2026-07-21",
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Secfix": {
    "news": [
-    {
-     "title": "Secfix lands $12m to automate European compliance",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY01ocldmSXRwZzFtTEF6ZldqdUUwWHhUbExSQmdBR0JIQUhYNkh6eFE0WXdPTGpEQzJPc3NIQTdNNFpQYWVSQVN4MTJJX0tUOFZEWlZiRy1QSk11cy1rZjBDWFJfOHkyMjJpWm1aMnVGUmFsRnF4WVpUNVJuMy1PRDlnNTduRVlKZlc0?oc=5",
-     "source": "FinTech Global",
-     "sourceUrl": "https://fintech.global",
-     "date": "2026-02-26",
-     "tag": "funding"
-    },
     {
      "title": "Secfix raises $12M Series A to build end-to-end security compliance platform",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcU13bHVkVlJFTk9RVXJfLXV2SDRLM0h2bENIQXFrUzgyQThkbXBEaExTbnVGeWhaZVZWUl9yR0FuNjVocU1xQTl6eXhfaEVzTUM3YzNOalNhUmpJWlR1V0pMVXpTX09Hei1HSDFPNTRHNVhuTlhIMU1DQUk1TkJOUHBQWDNJNUpKMHZQNkhmNEhJaUQzd1NZb0t5NTlieFUzdlN0UVF3?oc=5",
@@ -7248,7 +7372,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Voiceline": {
    "roles": {
@@ -7259,10 +7383,18 @@
     "history": []
    },
    "news": [],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Sinpex": {
    "news": [
+    {
+     "title": "Sinpex expands its management team",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NZEtZQjNxci10UTJJbWJZYlREV0o5Z1hOR1QweFNnSHFUcFBBQXlfLUd5NW9pd0RjZnpkejZhYjFGWEJhXzZlRjRKdS11YU5nVWFZMThQQ2hQajJITDFjQkpWVlVTeWxIeWtKbURIdi1RcklaTmhPTVBneWc?oc=5",
+     "source": "Munich Startup",
+     "sourceUrl": "https://www.munich-startup.de",
+     "date": "2026-07-23",
+     "tag": "other"
+    },
     {
      "title": "Sinpex Raises €10M to Scale AI KYB Across Europe",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CaXlhZXFmaThFczZ3Yzcwdms0XzhCZUlwbmp6WU1qcXNBYzZSV0prVGJOeDRyZ2ZzRktRdVU4VVNkd3R1MTQ5N1M0U0xpQzR1WkxVMTdQd05wN1pQaUZ3elFiODR2WkI5LXAzVVczVFJyNUJXZDk4ZkwxdHB3Zw?oc=5",
@@ -7280,22 +7412,14 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Rencore": {
    "news": [],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Elevatry": {
    "news": [
-    {
-     "title": "AI Startup Elevatry Secures €3 Million for Strategic Procurement",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcHBIcGx2aWlVY3dWOFVGa21odTUzWEtkSm10ZTFsMi00T2tTTGxGak5RclU3aFFGbmJGMnpTcGpST0RRN0lzNTdBNWlBendxcE1HbjJHUFNMUlNVWnBoazIydV9CSWdFZTdFejRfR2ZqNkVHSGJ5bnR4MUNLc19JaGdQeGJlSTJhVnVLcE9mOTZySHQzRDQ1SGZ4c3NLUGRCOERrVQ?oc=5",
-     "source": "Munich Startup",
-     "sourceUrl": "https://www.munich-startup.de",
-     "date": "2026-11-13",
-     "tag": "funding"
-    },
     {
      "title": "H&Z Management Consulting invests in German strategic procurement startup Elevatry",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeXd3YW8xQk9wek5qS095Mi1tVmtjRVZnQXY3RUUyYnltamdhamxUX3F0amgtVFdxNWpFTTZudmU1VDBWdV81UWNhbUduS0NlYlZ1dHFmQ0doTlhJd3FuMWVWSnh3RHlPR2xjY1ppZENsTkVwdDhzS1QxR1Y3UVhVM2tyQUJVajVQR1JRY1NwODBZX2xRQVRTN0NjWVZSUFp1YXlaN29sNnJDSnNmTURCcTRBOXZSRGRUdFI40gHAAUFVX3lxTE9NQ185UHVkS2Iya1hSN0RnRXI4Ni0xR09GdnNHT1RaYy01aW9JdF9wWlkwRXE4SXJPMTBSU2F3WGw4ZmFtZmdmbU4wXzA1R1kxMFI0MVB6LVhaX3FKZkZKQU1aQmJQbkEyU3VMTjJ6d2NDaXFTcUVqNzJUeXFUcTkweFliX1FYYTJzUjNBaHA5SkVaZ1JXY3RCSDMzYVR3VnFhd1dzYk1KbDlxeF9WX0lWQ18wQTY2bkdWdXQ4dFhuRw?oc=5",
@@ -7313,7 +7437,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Interloom": {
    "news": [
@@ -7342,11 +7466,11 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Finn": {
    "news": [],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "NavVis": {
    "news": [
@@ -7375,7 +7499,7 @@
      "tag": "launch"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Limehome": {
    "news": [
@@ -7404,7 +7528,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Microagi": {
    "news": [
@@ -7417,7 +7541,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Entrix": {
    "news": [
@@ -7446,7 +7570,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-31"
+   "newsChecked": "2027-01-01"
   },
   "Twaice": {},
   "Allo": {},
