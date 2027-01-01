@@ -58,29 +58,29 @@
 }
 
 :root {
-  /* Action groups (funding radar). Fixed palette steps so each group keeps one hue in both themes. */
-  --group-apply: var(--color-teal-600);
-  --group-check: var(--color-amber-500);
-  --group-warm: var(--color-pink-500);
-  --group-watch: var(--color-slate-400);
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
+  /* Action groups. Same hues as before, pulled down so they sit on white without shouting. */
+  --group-apply: oklch(0.52 0.07 185);
+  --group-check: oklch(0.62 0.08 75);
+  --group-warm: oklch(0.58 0.07 350);
+  --group-watch: oklch(0.62 0.01 260);
+  --background: #fff;
+  --foreground: #111;
+  --card: #fff;
+  --card-foreground: #111;
+  --popover: #fff;
+  --popover-foreground: #111;
+  --primary: #111;
+  --primary-foreground: #fff;
+  --secondary: #f5f5f5;
+  --secondary-foreground: #111;
+  --muted: #f5f5f5;
+  --muted-foreground: #666;
+  --accent: #f5f5f5;
+  --accent-foreground: #111;
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
+  --border: #eaeaea;
+  --input: #eaeaea;
+  --ring: #111;
   --chart-1: oklch(0.87 0 0);
   --chart-2: oklch(0.556 0 0);
   --chart-3: oklch(0.439 0 0);
@@ -107,28 +107,28 @@
 }
 
 .dark {
-  --group-apply: var(--color-teal-400);
-  --group-check: var(--color-amber-400);
-  --group-warm: var(--color-pink-400);
-  --group-watch: var(--color-slate-500);
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
+  --group-apply: oklch(0.72 0.07 185);
+  --group-check: oklch(0.76 0.08 75);
+  --group-warm: oklch(0.74 0.07 350);
+  --group-watch: oklch(0.62 0.01 260);
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  --card: #0a0a0a;
+  --card-foreground: #ededed;
+  --popover: #111;
+  --popover-foreground: #ededed;
+  --primary: #ededed;
+  --primary-foreground: #0a0a0a;
+  --secondary: #171717;
+  --secondary-foreground: #ededed;
+  --muted: #171717;
+  --muted-foreground: #a3a3a3;
+  --accent: #171717;
+  --accent-foreground: #ededed;
   --destructive: oklch(0.704 0.191 22.216);
   --border: oklch(1 0 0 / 10%);
   --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
+  --ring: #ededed;
   --chart-1: oklch(0.87 0 0);
   --chart-2: oklch(0.556 0 0);
   --chart-3: oklch(0.439 0 0);
@@ -162,6 +162,165 @@
   }
   html {
     @apply font-sans;
+  }
+}
+
+/* Quiet page chrome: sans type, hairline rules, no cards on the front. */
+.front-page {
+  --front-rule: var(--border);
+}
+
+.front-masthead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--front-rule);
+}
+
+.front-kicker {
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.front-headline {
+  max-width: 22ch;
+  font-size: clamp(1.85rem, 4vw, 2.75rem);
+  font-weight: 560;
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.front-deck {
+  max-width: 40rem;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: var(--muted-foreground);
+}
+
+.front-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 0;
+  border-top: 1px solid var(--front-rule);
+  border-bottom: 1px solid var(--front-rule);
+}
+
+.front-stats > li {
+  flex: 1 1 8.5rem;
+  min-width: 0;
+}
+
+.front-stats > li + li {
+  border-left: 1px solid var(--front-rule);
+}
+
+.front-stat {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem;
+  padding: 0.9rem 1rem;
+  text-align: left;
+  background: transparent;
+  outline: none;
+}
+
+.front-stat:hover,
+.front-stat[aria-pressed="true"] {
+  background: var(--muted);
+}
+
+.front-stat:focus-visible {
+  box-shadow: inset 0 0 0 2px var(--ring);
+}
+
+.front-stat-value {
+  font-size: 1.5rem;
+  font-weight: 560;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.front-stat-label {
+  font-size: 0.75rem;
+  line-height: 1.35;
+  color: var(--muted-foreground);
+}
+
+.front-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.25rem;
+  padding: 0.35rem 0 0.85rem;
+  border-bottom: 1px solid var(--front-rule);
+}
+
+.front-tab {
+  padding: 0.2rem 0;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  background: none;
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+  outline: none;
+}
+
+.front-tab[aria-pressed="true"],
+.front-tab[data-state="on"] {
+  color: var(--foreground);
+  border-bottom-color: var(--foreground);
+}
+
+.front-tab:focus-visible {
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.front-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.front-section-title {
+  font-size: 1.05rem;
+  font-weight: 560;
+  letter-spacing: -0.02em;
+}
+
+.front-table [data-slot="card"] {
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  --tw-ring-shadow: 0 0 #0000;
+  border-top: 1px solid var(--front-rule);
+  border-bottom: 1px solid var(--front-rule);
+}
+
+@media (max-width: 639px) {
+  .front-headline {
+    max-width: none;
+  }
+  .front-stats > li {
+    flex: 1 1 46%;
+  }
+  .front-stats > li + li {
+    border-left: 0;
+  }
+  .front-stats > li:nth-child(even) {
+    border-left: 1px solid var(--front-rule);
+  }
+  .front-stats > li:nth-child(n + 3) {
+    border-top: 1px solid var(--front-rule);
   }
 }
 

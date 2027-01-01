@@ -182,7 +182,7 @@ function FactorBars({
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="flex flex-col gap-2">
-      <h3 className="text-xs font-medium tracking-wide text-muted-foreground uppercase">{title}</h3>
+      <h3 className="text-sm font-medium text-muted-foreground">{title}</h3>
       {children}
     </section>
   )
@@ -295,7 +295,7 @@ function Body({
                     <Tbc>{"Minus: " + minus + "."}</Tbc>
                   </p>
                 )}
-                <p className="font-mono text-[11px] text-muted-foreground uppercase">
+                <p className="text-xs text-muted-foreground">
                   Chance · rule-based estimate, not a forecast
                 </p>
               </div>
