@@ -28,6 +28,7 @@ import { CopyLink } from "@/components/radar/copy-link"
 import { NewMark, useHighlightOnView } from "@/components/radar/new-mark"
 import { RolesSparkline } from "@/components/radar/roles-sparkline"
 import { StatusSelect } from "@/components/radar/status-select"
+import { Tbc } from "@/components/radar/tbc"
 import {
   FAMILY_VIEWS,
   FEED,
@@ -48,24 +49,6 @@ import { cn } from "@/lib/utils"
 /** Long lists (All at a big company) end with a link to the careers page. */
 const ROLE_LIST_MAX = 10
 import { isDueThisWeek, type Entry } from "@/lib/track"
-
-/** "[TBC]" gaps stay visible as gaps, never filled in. */
-export function Tbc({ children }: { children: string }) {
-  const parts = children.split(/(\[TBC[^\]]*\])/g)
-  return (
-    <>
-      {parts.map((part, i) =>
-        /^\[TBC/.test(part) ? (
-          <span key={i} className="font-mono text-xs text-amber-600 dark:text-amber-400">
-            {part}
-          </span>
-        ) : (
-          <React.Fragment key={i}>{part}</React.Fragment>
-        ),
-      )}
-    </>
-  )
-}
 
 /** The score's reasons are lowercase fragments; capitalise the first and close the sentence. */
 const sentence = (t: string) => (t ? t[0].toUpperCase() + t.slice(1) + "." : "")

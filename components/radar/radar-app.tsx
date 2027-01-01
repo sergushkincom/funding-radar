@@ -7,7 +7,6 @@ import type { FilterQuery } from "@/components/reui/filters/filters-types"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { CompaniesGrid } from "@/components/radar/companies-grid"
-import { CompanySheet } from "@/components/radar/company-sheet"
 import { CopyLink } from "@/components/radar/copy-link"
 import { useRadarLink } from "@/components/radar/view-url"
 import { KPI_QUERIES, PRESETS, defaultQuery, matches, type PresetId, type TrackedRow } from "@/components/radar/filters"
@@ -25,6 +24,9 @@ import { frontPageCopy } from "@/lib/front-page"
 import { newSince, usePreviousVisit } from "@/lib/seen"
 import { STATUSES, isDueThisWeek, useTrack, type Status } from "@/lib/track"
 
+/** The company panel is closed on arrival, so its code comes after the page is ready. */
+const loadSheet = () => import("@/components/radar/company-sheet")
+const CompanySheet = React.lazy(() => loadSheet().then((m) => ({ default: m.CompanySheet })))
 
 type KpiId = keyof typeof KPI_QUERIES
 
@@ -34,6 +36,12 @@ export function RadarApp() {
   const [search, setSearch] = React.useState("")
   // Which preset or KPI set the current filters; cleared as soon as the filters are edited by hand.
   const [active, setActive] = React.useState<PresetId | KpiId | null>(null)
+  // True once the page has settled: the panel is then loaded and mounted closed, ready for the first click.
+  const [sheetWanted, setSheetWanted] = React.useState(false)
+  React.useEffect(() => {
+    const timer = window.setTimeout(() => setSheetWanted(true), 1500)
+    return () => window.clearTimeout(timer)
+  }, [])
   const { track, update, replace } = useTrack()
   const since = usePreviousVisit()
   // Which roles the counts, bubbles and lists are about. The chance score is for the design profile only.
@@ -265,13 +273,17 @@ export function RadarApp() {
         </p>
       </footer>
 
-      <CompanySheet
-        name={selected}
-        onClose={() => setSelected(null)}
-        entry={selected ? track[selected] : undefined}
-        onUpdate={update}
-        family={family}
-      />
+      {sheetWanted || selected ? (
+        <React.Suspense>
+          <CompanySheet
+            name={selected}
+            onClose={() => setSelected(null)}
+            entry={selected ? track[selected] : undefined}
+            onUpdate={update}
+            family={family}
+          />
+        </React.Suspense>
+      ) : null}
     </div>
   )
 }
