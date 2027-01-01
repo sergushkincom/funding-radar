@@ -23,6 +23,10 @@ jobs:
           cache: pnpm
       - name: Install
         run: pnpm install --frozen-lockfile
+      - name: Types
+        run: pnpm typecheck
+      - name: Lint
+        run: pnpm lint
       - name: Build
         run: pnpm build
       - name: Cost guard
