@@ -22,3 +22,7 @@ A visit should cost nothing. The page is static files.
 ## Hosting
 
 Cloudflare Pages at https://funding-radar.sergushkin.dev. Static only. Build command `pnpm build`, output directory `out`. No server code: no API routes, middleware, proxy, server actions, Pages Functions (`functions/`), or `_worker.js`. Cache Components and Partial Prefetching stay off, because static export needs `dynamic = "force-static"` on the Open Graph image and Cache Components rejects that.
+
+## Checks
+
+`pnpm typecheck`, `pnpm lint`, `pnpm build`, then `pnpm test:e2e` on the build. `e2e/rules.spec.ts` covers the rules behind the numbers, `e2e/radar.spec.ts` what a visitor does, `e2e/accessibility.spec.ts` runs axe. Expected numbers come from `data/`, which changes every day, so no test holds a fixed count.
