@@ -10,15 +10,32 @@ import { STATUSES } from "@/lib/track"
 
 const GROUPS: Group[] = ["apply", "check", "warm"]
 
+function GroupMark({ group }: { group: Group }) {
+  const color = GROUP_COLOR[group]
+  if (group === "check") {
+    return <span className="size-2 rounded-[1px]" style={{ backgroundColor: color }} />
+  }
+  if (group === "warm") {
+    return (
+      <span
+        className="size-2 rotate-45"
+        style={{ backgroundColor: color }}
+      />
+    )
+  }
+  return <span className="size-2 rounded-full" style={{ backgroundColor: color }} />
+}
+
 function Items() {
   return (
     <>
       {GROUPS.map((g) => (
         <span key={g} className="inline-flex items-center gap-1">
-          <span className="size-2 rounded-full" style={{ backgroundColor: GROUP_COLOR[g] }} />
+          <GroupMark group={g} />
           {LABEL[g].toLowerCase()}
         </span>
       ))}
+      <span>name beside the point</span>
       <span>○ hollow = undisclosed</span>
       <span>┄ dashed = approx. date</span>
       <span className="inline-flex items-center gap-1">

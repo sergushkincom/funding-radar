@@ -13,11 +13,11 @@ import { cn } from "@/lib/utils"
 // Ported from the prototype's SVG: x = round date over 12 months, y = chance, r = round amount.
 // Hand-drawn rather than Recharts so the label placement (no overlaps, leader lines) carries over 1:1.
 const W = 1000
-const H = 600
+const H = 700
 const X0 = 60
 const X1 = 930
-const Y0 = 24
-const Y1 = 548
+const Y0 = 28
+const Y1 = 628
 const START = new Date("2025-11-15")
 const SPAN = TODAY.getTime() - START.getTime()
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
@@ -39,7 +39,13 @@ type Point = {
 }
 
 type Box = { x: number; y: number; w: number; h: number }
-const hit = (a: Box, b: Box) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h
+const overlapArea = (a: Box, b: Box) => {
+  const w = Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x)
+  const h = Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y)
+  return w > 0 && h > 0 ? w * h : 0
+}
+// Generous on purpose: SVG text is ~12px, and a short estimate lets a long name sit on a neighbour.
+const labelWidth = (text: string) => text.length * 8.4 + 12
 
 type Phase = "enter" | "in" | "exit"
 type Shown = Point & { phase: Phase }
@@ -154,38 +160,129 @@ function layout(rows: TrackedRow[]): Point[] {
           a.cy -= (dy / dist) * p * 1.2 || 0
         }
       }
-  // Labels: first free slot beside the bubble, right side first, then left; a leader line when moved.
-  // Short offsets on both sides come before long ones, so a leader stays under ~40px where it can.
-  const boxes: Box[] = pts.map((p) => ({ x: p.cx - p.r, y: p.cy - p.r, w: p.r * 2, h: p.r * 2 }))
-  const near = [0, -16, 16, -30, 30]
-  const far = [-44, 44, -58, 58, -72, 72]
-  for (const p of pts.slice().sort((a, b) => a.cx - b.cx)) {
+  // Labels: try slots around each bubble, hardest points first. A free slot wins;
+  // otherwise the cheapest overlap. Leaders show when the label left the bubble.
+  const occupied: Box[] = pts.map((p) => ({
+    x: p.cx - p.r - 4,
+    y: p.cy - p.r - 12,
+    w: p.r * 2 + 16,
+    h: p.r * 2 + 20,
+  }))
+  const crowd = (p: Point) =>
+    pts.reduce((n, q) => n + (q !== p && Math.hypot(q.cx - p.cx, q.cy - p.cy) < p.r + q.r + 56 ? 1 : 0), 0)
+  const order = pts.slice().sort((a, b) => crowd(b) - crowd(a) || a.cx - b.cx)
+  for (const p of order) {
     const c = p.row
     const text = c.name + (p.old ? " ← " + fmtDate(c) : "")
-    const w = text.length * 6.9 + 4
-    const rightX = p.cx + p.r + (c.group !== "warm" ? 14 : 6)
-    const leftX = p.cx - p.r - 6 - w
-    const slots = [
-      ...near.flatMap((dy) => [
-        { x: rightX, dy, left: false },
-        { x: leftX, dy, left: true },
-      ]),
-      ...far.flatMap((dy) => [
-        { x: rightX, dy, left: false },
-        { x: leftX, dy, left: true },
-      ]),
-    ].filter((sl) => sl.x >= 4 && sl.x + w <= W - 4)
-    const free = slots.find((sl) => {
-      const bx = { x: sl.x, y: p.cy + sl.dy - 9, w, h: 16 }
-      return !boxes.some((b) => hit(b, bx))
-    }) ?? { x: rightX, dy: 0, left: false }
-    boxes.push({ x: free.x, y: p.cy + free.dy - 9, w, h: 16 })
-    p.lx = free.x
-    p.ly = p.cy + free.dy
-    p.left = free.left
+    const w = labelWidth(text)
+    const badge = c.group !== "warm" ? 12 : 0
+    const slots: { x: number; y: number; left: boolean; dist: number }[] = []
+    for (const gap of [8, 18, 30, 44, 60, 78]) {
+      for (const dy of [0, -14, 14, -28, 28, -42, 42, -56, 56, -72, 72, -88, 88]) {
+        const y = p.cy + dy
+        slots.push({ x: p.cx + p.r + gap + badge, y, left: false, dist: gap + Math.abs(dy) })
+        slots.push({ x: p.cx - p.r - gap - w, y, left: true, dist: gap + Math.abs(dy) })
+      }
+    }
+    const usable = slots
+      .filter((sl) => sl.x >= 4 && sl.x + w <= W - 4 && sl.y >= Y0 + 10 && sl.y <= Y1 - 6)
+      .sort((a, b) => a.dist - b.dist)
+    let best = usable[0] ?? { x: Math.max(4, Math.min(p.cx + p.r + 8, W - 4 - w)), y: p.cy, left: false, dist: 8 }
+    let bestCost = Infinity
+    for (const sl of usable) {
+      const bx = { x: sl.x, y: sl.y - 9, w, h: 16 }
+      const overlap = occupied.reduce((sum, b) => sum + overlapArea(b, bx), 0)
+      // Any free slot beats every overlapping one, even if the free slot is farther out.
+      const cost = overlap > 0 ? 100000 + overlap * 20 + sl.dist : sl.dist
+      if (cost < bestCost) {
+        bestCost = cost
+        best = sl
+        if (overlap === 0 && sl.dist <= 18) break
+      }
+    }
+    const box = { x: best.x - 2, y: best.y - 10, w: w + 4, h: 18 }
+    occupied.push(box)
+    p.lx = best.x
+    p.ly = best.y
+    p.left = best.left
     p.text = text
   }
+  // Repair: a label that still hits a bubble or another name gets another slot.
+  const bubbles = occupied.slice(0, pts.length)
+  for (const p of order) {
+    const w = labelWidth(p.text)
+    const mine = { x: p.lx - 2, y: p.ly - 10, w: w + 4, h: 18 }
+    const others = [
+      ...bubbles.filter((_, i) => pts[i] !== p),
+      ...pts.filter((q) => q !== p).map((q) => ({ x: q.lx - 2, y: q.ly - 10, w: labelWidth(q.text) + 4, h: 18 })),
+    ]
+    if (!others.some((b) => overlapArea(b, mine) > 0)) continue
+    const badge = p.row.group !== "warm" ? 12 : 0
+    let best = { x: p.lx, y: p.ly, left: p.left, dist: 0 }
+    let bestCost = Infinity
+    for (const gap of [8, 18, 30, 44, 60, 78, 96]) {
+      for (const dy of [0, -14, 14, -28, 28, -42, 42, -56, 56, -72, 72, -88, 88, -104, 104]) {
+        for (const left of [false, true]) {
+          const x = left ? p.cx - p.r - gap - w : p.cx + p.r + gap + badge
+          const y = p.cy + dy
+          if (x < 4 || x + w > W - 4 || y < Y0 + 10 || y > Y1 - 6) continue
+          const bx = { x: x - 2, y: y - 10, w: w + 4, h: 18 }
+          const overlap = others.reduce((sum, b) => sum + overlapArea(b, bx), 0)
+          const dist = gap + Math.abs(dy)
+          const cost = overlap > 0 ? 100000 + overlap * 20 + dist : dist
+          if (cost < bestCost) {
+            bestCost = cost
+            best = { x, y, left, dist }
+          }
+        }
+      }
+    }
+    p.lx = best.x
+    p.ly = best.y
+    p.left = best.left
+  }
   return pts
+}
+
+function BubbleMark({
+  group,
+  cx,
+  cy,
+  r,
+  fill,
+  fillOpacity,
+  stroke,
+  strokeDasharray,
+  className,
+}: {
+  group: TrackedRow["group"]
+  cx: number
+  cy: number
+  r: number
+  fill: string
+  fillOpacity: number
+  stroke: string
+  strokeDasharray?: string
+  className?: string
+}) {
+  const shared = {
+    fill,
+    fillOpacity,
+    stroke,
+    strokeWidth: 2,
+    strokeDasharray,
+    className,
+  }
+  if (group === "check") {
+    const s = r * 0.86
+    return <rect x={cx - s} y={cy - s} width={s * 2} height={s * 2} rx={2} {...shared} />
+  }
+  if (group === "warm") {
+    const s = r * 0.95
+    const d = `${cx},${cy - s} ${cx + s},${cy} ${cx},${cy + s} ${cx - s},${cy}`
+    return <polygon points={d} {...shared} />
+  }
+  return <circle cx={cx} cy={cy} r={r} {...shared} />
 }
 
 export function RadarChart({
@@ -269,7 +366,7 @@ export function RadarChart({
                     x={X0 - 10}
                     y={y(v) + 4}
                     textAnchor="end"
-                    className="fill-muted-foreground font-mono text-[11px]"
+                    className="fill-muted-foreground text-[11px]"
                   >
                     {v}
                   </text>
@@ -279,27 +376,27 @@ export function RadarChart({
                 x={X1 + 48}
                 y={y(70) - 6}
                 textAnchor="end"
-                className={cn("font-mono text-[11px]", designView ? "fill-foreground" : "fill-muted-foreground/60")}
+                className={cn("text-[11px]", designView ? "fill-foreground" : "fill-muted-foreground/60")}
               >
                 chance 70+
               </text>
               {ticks.map((t) => (
                 <g key={t.label}>
-                  <text x={t.x} y={Y1 + 28} textAnchor="middle" className="fill-muted-foreground font-mono text-[11px]">
+                  <text x={t.x} y={Y1 + 28} textAnchor="middle" className="fill-muted-foreground text-[11px]">
                     {t.label}
                   </text>
                   <line x1={t.x} x2={t.x} y1={Y1} y2={Y1 + 8} className="stroke-border" />
                 </g>
               ))}
               <line x1={X0} x2={X1 + 50} y1={Y1} y2={Y1} className="stroke-border" />
-              <text x={X1 + 50} y={Y1 + 46} textAnchor="end" className="fill-muted-foreground font-mono text-[11px]">
+              <text x={X1 + 50} y={Y1 + 46} textAnchor="end" className="fill-muted-foreground text-[11px]">
                 round date →
               </text>
               <text
                 x={X0 - 44}
                 y={Y0 - 8}
                 className={cn(
-                  "font-mono text-[11px]",
+                  "text-[11px]",
                   designView ? "fill-muted-foreground" : "fill-muted-foreground/60",
                 )}
               >
@@ -310,7 +407,9 @@ export function RadarChart({
                 const c = p.row
                 const col = GROUP_COLOR[c.group]
                 const isSel = selected === c.name
-                const moved = Math.abs(p.ly - p.cy) > 1
+                const moved =
+                  Math.abs(p.ly - p.cy) > 1 ||
+                  (p.left ? p.lx + labelWidth(p.text) < p.cx - p.r - 12 : p.lx > p.cx + p.r + 20)
                 return (
                   <g
                     key={c.name}
@@ -355,16 +454,16 @@ export function RadarChart({
                         isSel && "opacity-100",
                       )}
                     />
-                    <circle
+                    <BubbleMark
+                      group={c.group}
                       cx={p.cx}
                       cy={p.cy}
                       r={p.r}
                       fill={c.amount_m ? col : "var(--background)"}
                       fillOpacity={c.amount_m ? 0.85 : 1}
                       stroke={col}
-                      strokeWidth={2}
                       strokeDasharray={c.date_approx ? "3 3" : undefined}
-                      className="origin-center transition-[transform,filter] duration-200 [transform-box:fill-box] group-hover/bubble:-translate-y-0.5 group-hover/bubble:scale-[1.08] group-hover/bubble:drop-shadow-[0_4px_6px_rgb(0_0_0/0.25)]"
+                      className="origin-center transition-transform duration-200 [transform-box:fill-box] group-hover/bubble:-translate-y-0.5 group-hover/bubble:scale-[1.04]"
                     />
                     {c.group !== "warm" && (
                       <g>
@@ -421,7 +520,7 @@ export function RadarChart({
                       <line
                         x1={p.left ? p.cx - p.r * 0.7 : p.cx + p.r * 0.7}
                         y1={p.cy}
-                        x2={p.left ? p.lx + p.text.length * 6.9 + 6 : p.lx - 3}
+                        x2={p.left ? p.lx + labelWidth(p.text) - 4 : p.lx - 3}
                         y2={p.ly}
                         stroke={col}
                         strokeOpacity={0.45}
@@ -446,7 +545,7 @@ export function RadarChart({
             {hoverPoint && (
               <div
                 role="tooltip"
-                className="pointer-events-none absolute z-10 w-max max-w-56 -translate-x-1/2 -translate-y-full rounded-md border bg-popover px-3 py-2 text-xs text-popover-foreground shadow-md"
+                className="pointer-events-none absolute z-10 w-max max-w-56 -translate-x-1/2 -translate-y-full rounded-md border bg-popover px-3 py-2 text-xs text-popover-foreground"
                 style={{
                   left: `${(hoverPoint.cx / W) * 100}%`,
                   top: `calc(${((hoverPoint.cy - hoverPoint.r) / H) * 100}% - 8px)`,
@@ -472,14 +571,14 @@ export function RadarChart({
             <div
               aria-hidden
               className={cn(
-                "pointer-events-none absolute inset-y-0 left-0 w-10 bg-linear-to-r from-card to-transparent transition-opacity",
+                "pointer-events-none absolute inset-y-0 left-0 w-10 bg-linear-to-r from-background to-transparent transition-opacity",
                 atEnd ? "opacity-100" : "opacity-0",
               )}
             />
             <div
               aria-hidden
               className={cn(
-                "pointer-events-none absolute inset-y-0 right-0 w-10 bg-linear-to-l from-card to-transparent transition-opacity",
+                "pointer-events-none absolute inset-y-0 right-0 w-10 bg-linear-to-l from-background to-transparent transition-opacity",
                 atEnd ? "opacity-0" : "opacity-100",
               )}
             />

@@ -22,7 +22,7 @@ const GROUP_FILL: Record<Group, string> = {
 const ink = "#0a0a0a"
 const muted = "#737373"
 const line = "#e4e4e4"
-const page = "#f7f7f7"
+const page = "#ffffff"
 
 const [inter, interSemi, mono] = await Promise.all([
   readFile(join(process.cwd(), "assets/fonts/Inter-Regular.ttf")),

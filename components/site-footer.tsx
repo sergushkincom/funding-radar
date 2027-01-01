@@ -24,7 +24,7 @@ const link =
 /** Who made this and where the code is. One thin row under the page, never over it. */
 export function SiteFooter() {
   return (
-    <footer className="flex h-8 shrink-0 items-center justify-between gap-3 border-t bg-muted px-2 text-xs leading-4 text-foreground/70 min-[360px]:px-4 sm:px-8">
+    <footer className="flex h-8 shrink-0 items-center justify-between gap-3 border-t bg-background px-2 text-xs leading-4 text-muted-foreground min-[360px]:px-4 sm:px-8">
       <p className="hidden min-w-0 truncate sm:block">MIT licensed · Design prototype</p>
       <nav aria-label="About this project" className="flex items-center gap-2 sm:gap-4 max-sm:w-full max-sm:justify-between">
         {LINKS.map((l) => (
