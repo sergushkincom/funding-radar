@@ -78,7 +78,7 @@ export function useTrack() {
     else next[name] = entry
     write(next)
   }, [])
-  return { track, update }
+  return { track, update, replace: write }
 }
 
 /** Local calendar date as YYYY-MM-DD (the date input's format). */

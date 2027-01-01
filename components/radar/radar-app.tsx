@@ -19,6 +19,7 @@ import { RadarCount } from "@/components/radar/rolling-number"
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { BACKGROUND, DATA_DATE, JOBS, RADAR, ROWS } from "@/lib/radar"
+import { TrackFileActions } from "@/components/radar/track-file-actions"
 import { UpdatedBadge } from "@/components/radar/updated-badge"
 import { FAMILY_VIEWS, FEED, familyRoles, fmtDay, type FamilyView } from "@/lib/feed"
 import { newSince, usePreviousVisit } from "@/lib/seen"
@@ -34,7 +35,7 @@ export function RadarApp() {
   const [search, setSearch] = React.useState("")
   // Which preset or KPI set the current filters; cleared as soon as the filters are edited by hand.
   const [active, setActive] = React.useState<PresetId | KpiId | null>(null)
-  const { track, update } = useTrack()
+  const { track, update, replace } = useTrack()
   const since = usePreviousVisit()
   // Which roles the counts, bubbles and lists are about. The chance score is for the design profile only.
   const [family, setFamily] = React.useState<FamilyView>("designer")
@@ -226,8 +227,10 @@ export function RadarApp() {
           <p className="text-sm text-muted-foreground">
             {RADAR.length} on the radar and {BACKGROUND.length} in the background (no round date, hidden by the default
             filter). Click a row for details. Status, follow-ups and notes are saved in this browser only.
+            Export them to a file to keep a copy or move them to another browser.
           </p>
         </div>
+        <TrackFileActions track={track} onReplace={replace} />
         <CompaniesGrid
           rows={filtered}
           query={query}
