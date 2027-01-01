@@ -105,12 +105,12 @@ export function RadarApp() {
   const copy = frontPageCopy({ roleCount: kpis[1].value, roleLabel: view.kpi })
 
   return (
-    <div className="front-page mx-auto flex w-full max-w-7xl flex-col gap-5 px-4 py-5 md:gap-6 md:px-8 md:py-8">
-      <header className="flex flex-col gap-4">
+    <div className="front-page mx-auto flex w-full max-w-6xl flex-col gap-8 px-4 py-8 md:gap-10 md:px-8 md:py-12">
+      <header className="flex flex-col gap-8">
         <div className="front-masthead">
-          <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
             <p className="front-kicker">Funding radar</p>
-            <p className="font-mono text-[11px] tracking-wide text-muted-foreground uppercase">
+            <p className="text-sm text-muted-foreground">
               rounds {DATA_DATE} · roles {fmtDay(FEED.generated)}
             </p>
             <UpdatedBadge />
@@ -120,10 +120,10 @@ export function RadarApp() {
             <ThemeToggle />
           </div>
         </div>
-        <div className="flex flex-col gap-2.5">
+        <div className="flex flex-col gap-4">
           <h1 className="front-headline">{copy.headline}</h1>
           <p className="front-deck">{copy.deck}</p>
-          <p className="max-w-3xl text-sm leading-relaxed text-muted-foreground">
+          <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground">
             Further right: more recent round. Higher: better chance, 0–100 for the design profile. Size: round amount.
             Number: open {view.kpi.replace("open ", "")}. Colour and shape mark the group; the name sits beside the point.
           </p>
@@ -171,7 +171,7 @@ export function RadarApp() {
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Search companies"
             aria-label="Search companies by name"
-            className="h-8 rounded-none border-0 border-b border-border bg-transparent px-0 pl-6 shadow-none focus-visible:ring-0"
+            className="h-8 rounded-none border-0 border-b border-border bg-transparent px-0 pl-6 shadow-none focus-visible:border-foreground focus-visible:ring-0"
           />
         </div>
         <div role="group" aria-label="Quick filters" className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
@@ -213,7 +213,7 @@ export function RadarApp() {
       </section>
 
       <section className="flex flex-col gap-3">
-        <div className="flex flex-col gap-1 border-t border-[var(--front-rule)] pt-4">
+        <div className="flex flex-col gap-2 border-t border-[var(--front-rule)] pt-8">
           <h2 className="front-section-title">All companies</h2>
           <p className="text-sm text-muted-foreground">
             {RADAR.length} on the radar and {BACKGROUND.length} in the background (no round date, hidden by the default
@@ -222,6 +222,7 @@ export function RadarApp() {
           </p>
         </div>
         <TrackFileActions track={track} onReplace={replace} />
+        <div className="front-table">
         <CompaniesGrid
           rows={filtered}
           query={query}
@@ -235,6 +236,7 @@ export function RadarApp() {
           onStatus={onStatus}
           family={family}
         />
+        </div>
       </section>
 
       <footer className="flex flex-col gap-1 text-xs leading-relaxed text-muted-foreground">

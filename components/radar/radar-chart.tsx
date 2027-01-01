@@ -366,7 +366,7 @@ export function RadarChart({
                     x={X0 - 10}
                     y={y(v) + 4}
                     textAnchor="end"
-                    className="fill-muted-foreground font-mono text-[11px]"
+                    className="fill-muted-foreground text-[11px]"
                   >
                     {v}
                   </text>
@@ -376,27 +376,27 @@ export function RadarChart({
                 x={X1 + 48}
                 y={y(70) - 6}
                 textAnchor="end"
-                className={cn("font-mono text-[11px]", designView ? "fill-foreground" : "fill-muted-foreground/60")}
+                className={cn("text-[11px]", designView ? "fill-foreground" : "fill-muted-foreground/60")}
               >
                 chance 70+
               </text>
               {ticks.map((t) => (
                 <g key={t.label}>
-                  <text x={t.x} y={Y1 + 28} textAnchor="middle" className="fill-muted-foreground font-mono text-[11px]">
+                  <text x={t.x} y={Y1 + 28} textAnchor="middle" className="fill-muted-foreground text-[11px]">
                     {t.label}
                   </text>
                   <line x1={t.x} x2={t.x} y1={Y1} y2={Y1 + 8} className="stroke-border" />
                 </g>
               ))}
               <line x1={X0} x2={X1 + 50} y1={Y1} y2={Y1} className="stroke-border" />
-              <text x={X1 + 50} y={Y1 + 46} textAnchor="end" className="fill-muted-foreground font-mono text-[11px]">
+              <text x={X1 + 50} y={Y1 + 46} textAnchor="end" className="fill-muted-foreground text-[11px]">
                 round date →
               </text>
               <text
                 x={X0 - 44}
                 y={Y0 - 8}
                 className={cn(
-                  "font-mono text-[11px]",
+                  "text-[11px]",
                   designView ? "fill-muted-foreground" : "fill-muted-foreground/60",
                 )}
               >
@@ -463,7 +463,7 @@ export function RadarChart({
                       fillOpacity={c.amount_m ? 0.85 : 1}
                       stroke={col}
                       strokeDasharray={c.date_approx ? "3 3" : undefined}
-                      className="origin-center transition-[transform,filter] duration-200 [transform-box:fill-box] group-hover/bubble:-translate-y-0.5 group-hover/bubble:scale-[1.08] group-hover/bubble:drop-shadow-[0_4px_6px_rgb(0_0_0/0.25)]"
+                      className="origin-center transition-transform duration-200 [transform-box:fill-box] group-hover/bubble:-translate-y-0.5 group-hover/bubble:scale-[1.04]"
                     />
                     {c.group !== "warm" && (
                       <g>
@@ -545,7 +545,7 @@ export function RadarChart({
             {hoverPoint && (
               <div
                 role="tooltip"
-                className="pointer-events-none absolute z-10 w-max max-w-56 -translate-x-1/2 -translate-y-full rounded-md border bg-popover px-3 py-2 text-xs text-popover-foreground shadow-md"
+                className="pointer-events-none absolute z-10 w-max max-w-56 -translate-x-1/2 -translate-y-full rounded-md border bg-popover px-3 py-2 text-xs text-popover-foreground"
                 style={{
                   left: `${(hoverPoint.cx / W) * 100}%`,
                   top: `calc(${((hoverPoint.cy - hoverPoint.r) / H) * 100}% - 8px)`,
