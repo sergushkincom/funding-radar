@@ -28,7 +28,7 @@ One screen for one question a job search keeps coming back to: **who has fresh m
   - the round, the open roles with links, and the hiring signal (roles posted in the last 30 days, and a sparkline of open roles per day);
   - the latest news with source links;
   - links to the site and the careers page.
-- **Track.** Status per company (Saved, Applied, Intro sent, Interviewing, Rejected, Offer), a follow-up date and a one-line note. They are stored in your browser only (localStorage).
+- **Track.** Status per company (Saved, Applied, Intro sent, Interviewing, Rejected, Offer), a follow-up date and a one-line note. They are stored in your browser only (localStorage). Export saves them to a file, and Import reads that file in another browser: companies in the file win, the others stay, and the import can be undone.
 - **Updated.** The header says Updated today when the roles and news snapshot is from today, and Updated plus the date when it is older.
 - **New since last visit.** A dot on companies with a new round, a new design role, or hiring news since you last opened the page. Inside a company, roles and news dated after that visit get a New dot and a short highlight. Nothing is marked on the first visit. The date stays in this browser.
 

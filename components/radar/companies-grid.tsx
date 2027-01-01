@@ -253,7 +253,7 @@ export function CompaniesGrid({
       tableClassNames={{ bodyRow: "cursor-pointer hover:bg-muted/60" }}
     >
       <Card className="w-full gap-0 overflow-visible py-0 shadow-xs">
-        {/* Sticky while the page scrolls past the grid; the page header is not fixed, so top-0. */}
+        {/* Sticky while the content pane scrolls past the grid; the page header is not fixed, so top-0. */}
         <div className="sticky top-0 z-20 flex flex-wrap items-center gap-2 rounded-t-xl border-b bg-card/95 p-3 backdrop-blur supports-[backdrop-filter]:bg-card/80">
           <Filters fields={FIELDS} query={query} onQueryChange={onQueryChange} showClear />
           <span className="ml-auto text-xs text-muted-foreground tabular-nums" aria-live="polite">
