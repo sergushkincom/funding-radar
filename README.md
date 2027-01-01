@@ -81,7 +81,7 @@ pnpm build
 
 ## Stack
 
-Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, [shadcn/ui](https://ui.shadcn.com) (Radix, Vega), [ReUI](https://reui.io) Data Grid and Filters (TanStack Table), next-themes. The chart is hand-drawn SVG, so the bubble labels never overlap.
+Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, [shadcn/ui](https://ui.shadcn.com) (Radix, Vega), [ReUI](https://reui.io) Data Grid and Filters (TanStack Table), next-themes. The chart is hand-drawn SVG. Labels sit beside each point; colour and shape mark the group.
 
 Set up with:
 

@@ -11,6 +11,7 @@ Owner: Denys Sergushkin.
 ## Done
 
 - Round date × chance chart, search, quick filters, company panel and in-browser tracking, with export to a file and import from it.
+- Front page reads like a financial paper: the headline and deck are computed from the latest radar rows and role counts, the stats sit on one ruled line, and the chart runs full width without a card.
 - Chance ring and factor bars draw in when a company opens. Reduced motion shows the finished score.
 - README demo and an Open Graph preview of the chart.
 - Filtering or searching the chart shrinks leaving bubbles away and pops returning ones in. The "N on the radar" count under the title rolls. Reduced motion updates both instantly.
