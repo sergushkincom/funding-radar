@@ -10,9 +10,9 @@ Which Munich-area startups just raised money, which of them are hiring, and wher
 
 One screen for one question a job search keeps coming back to: **who has fresh money, an open role, and a reason to talk to me now?**
 
-![Demo: Fresh money, then a company panel](docs/demo.gif)
+![Demo: Best bets, then a company panel](docs/demo.gif)
 
-![Funding radar: KPIs, quick filters and the round date × chance chart](docs/funding-radar.png)
+![Funding radar: the round date × chance chart with all companies](docs/funding-radar.png)
 
 ## What it does
 
