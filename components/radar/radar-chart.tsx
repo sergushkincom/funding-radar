@@ -349,7 +349,7 @@ export function RadarChart({
             <svg
               viewBox={`0 0 ${W} ${H}`}
               className="block h-auto w-full overflow-visible text-muted-foreground"
-              role="img"
+              role="group"
               aria-label="Companies by round date (x) and chance (y). Select a bubble to see details."
             >
               {[40, 50, 60, 70, 80, 90].map((v) => (
