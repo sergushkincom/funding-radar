@@ -25,10 +25,9 @@ export function UpdatedBadge() {
       variant="outline"
       className={cn(
         "h-5 gap-1.5 px-2 font-normal tracking-normal normal-case",
-        today && "border-emerald-500/40 text-emerald-800 dark:text-emerald-200",
       )}
     >
-      <span aria-hidden className={cn("size-1.5 rounded-full", today ? "bg-emerald-500" : "bg-muted-foreground/70")} />
+      <span aria-hidden className={cn("size-1.5 rounded-full", today ? "bg-foreground" : "bg-muted-foreground/70")} />
       {label}
     </Badge>
   )

@@ -13,22 +13,24 @@ import {
 import { DataGridColumnHeader } from "@/components/reui/data-grid/data-grid-column-header"
 import { DataGridScrollArea } from "@/components/reui/data-grid/data-grid-scroll-area"
 import { DataGridTable } from "@/components/reui/data-grid/data-grid-table"
-import { Filters } from "@/components/reui/filters/filters"
 import type { FilterQuery } from "@/components/reui/filters/filters-types"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { Card } from "@/components/ui/card"
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip"
 import { ChanceExplainer } from "@/components/radar/chance-explainer"
-import { Tbc } from "@/components/radar/company-sheet"
 import { Cut } from "@/components/radar/cut"
 import { FIELDS, type TrackedRow } from "@/components/radar/filters"
 import { StatusSelect } from "@/components/radar/status-select"
+import { Tbc } from "@/components/radar/tbc"
 import { FAMILY_VIEWS, type FamilyView } from "@/lib/feed"
 import { GROUP_COLOR, LABEL, ROWS, ago, fmtDate, type Group } from "@/lib/radar"
 import { NEW_LABEL, type NewReason } from "@/lib/seen"
 import { STATUSES, type Status } from "@/lib/track"
 import { cn } from "@/lib/utils"
+
+/** The filter builder is the heaviest part of the page. Its buttons are in the HTML; the code follows the rest. */
+const Filters = React.lazy(() => import("@/components/reui/filters/filters").then((m) => ({ default: m.Filters })))
 
 const GROUPS: Group[] = ["apply", "check", "warm", "watch"]
 
@@ -253,9 +255,11 @@ export function CompaniesGrid({
       tableClassNames={{ bodyRow: "cursor-pointer hover:bg-muted/60" }}
     >
       <Card className="w-full gap-0 overflow-visible py-0 shadow-xs">
-        {/* Sticky while the page scrolls past the grid; the page header is not fixed, so top-0. */}
+        {/* Sticky while the content pane scrolls past the grid; the page header is not fixed, so top-0. */}
         <div className="sticky top-0 z-20 flex flex-wrap items-center gap-2 rounded-t-xl border-b bg-card/95 p-3 backdrop-blur supports-[backdrop-filter]:bg-card/80">
-          <Filters fields={FIELDS} query={query} onQueryChange={onQueryChange} showClear />
+          <React.Suspense>
+            <Filters fields={FIELDS} query={query} onQueryChange={onQueryChange} showClear />
+          </React.Suspense>
           <span className="ml-auto text-xs text-muted-foreground tabular-nums" aria-live="polite">
             {rows.length} of {ROWS.length} companies
           </span>

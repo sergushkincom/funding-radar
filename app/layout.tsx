@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono"
 const title = "Funding radar"
 const description = "Who just raised, and my chances: Munich-area companies with recent rounds and open design roles."
 
-const siteUrl = "https://funding-radar-4zo.pages.dev"
+const siteUrl = "https://funding-radar.sergushkin.dev"
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -39,10 +39,15 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning className={cn("h-full antialiased font-sans", inter.variable, geistMono.variable)}>
-      <body className="flex min-h-full flex-col bg-background text-foreground">
+      <body className="h-dvh overflow-hidden bg-background text-foreground">
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
-          <TooltipProvider>{children}</TooltipProvider>
-          <SiteFooter />
+          {/* Viewport shell: page content scrolls, the project footer stays on screen. */}
+          <div className="flex h-dvh flex-col">
+            <main className="min-h-0 flex-1 overflow-y-auto">
+              <TooltipProvider>{children}</TooltipProvider>
+            </main>
+            <SiteFooter />
+          </div>
         </ThemeProvider>
       </body>
     </html>

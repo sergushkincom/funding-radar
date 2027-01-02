@@ -1,14 +1,14 @@
 # funding-radar
 
+**Live:** [funding-radar.sergushkin.dev](https://funding-radar.sergushkin.dev)
+
 [![Refresh roles and news](https://github.com/sergushkincom/funding-radar/actions/workflows/refresh.yml/badge.svg)](https://github.com/sergushkincom/funding-radar/actions/workflows/refresh.yml)
 [![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Live](https://img.shields.io/badge/Live-funding--radar--4zo.pages.dev-000000)](https://funding-radar-4zo.pages.dev)
+[![Live](https://img.shields.io/badge/Live-funding--radar.sergushkin.dev-000000)](https://funding-radar.sergushkin.dev)
 
 Which Munich-area startups just raised money, which of them are hiring, and where a product designer's chances are best.
 
 One screen for one question a job search keeps coming back to: **who has fresh money, an open role, and a reason to talk to me now?**
-
-**Live:** [funding-radar-4zo.pages.dev](https://funding-radar-4zo.pages.dev)
 
 ![Demo: Fresh money, then a company panel](docs/demo.gif)
 
@@ -28,7 +28,7 @@ One screen for one question a job search keeps coming back to: **who has fresh m
   - the round, the open roles with links, and the hiring signal (roles posted in the last 30 days, and a sparkline of open roles per day);
   - the latest news with source links;
   - links to the site and the careers page.
-- **Track.** Status per company (Saved, Applied, Intro sent, Interviewing, Rejected, Offer), a follow-up date and a one-line note. They are stored in your browser only (localStorage).
+- **Track.** Status per company (Saved, Applied, Intro sent, Interviewing, Rejected, Offer), a follow-up date and a one-line note. They are stored in your browser only (localStorage). Export saves them to a file, and Import reads that file in another browser: companies in the file win, the others stay, and the import can be undone.
 - **Updated.** The header says Updated today when the roles and news snapshot is from today, and Updated plus the date when it is older.
 - **New since last visit.** A dot on companies with a new round, a new design role, or hiring news since you last opened the page. Inside a company, roles and news dated after that visit get a New dot and a short highlight. Nothing is marked on the first visit. The date stays in this browser.
 
@@ -81,7 +81,7 @@ pnpm build
 
 ## Stack
 
-Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, [shadcn/ui](https://ui.shadcn.com) (Radix, Vega), [ReUI](https://reui.io) Data Grid and Filters (TanStack Table), next-themes. The chart is hand-drawn SVG, so the bubble labels never overlap.
+Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, [shadcn/ui](https://ui.shadcn.com) (Radix, Vega), [ReUI](https://reui.io) Data Grid and Filters (TanStack Table), next-themes. The chart is hand-drawn SVG. Labels sit beside each point; colour and shape mark the group.
 
 Set up with:
 

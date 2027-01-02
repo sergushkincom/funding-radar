@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-21",
+ "generated": "2027-01-01",
  "companies": {
   "n8n": {
    "roles": {
-    "total": 77,
+    "total": 79,
     "design": [
      {
       "title": "Head of Product Design",
@@ -20,12 +20,6 @@
     ],
     "families": {
      "engineering": [
-      {
-       "title": "Engineering Manager | Remote | Europe",
-       "url": "https://jobs.ashbyhq.com/n8n/2ac306a9-1d24-4b19-8261-32902b7dd423",
-       "loc": "Germany",
-       "published": "2026-10-20"
-      },
       {
        "title": "Forward Deployed Engineer - US East Coast",
        "url": "https://jobs.ashbyhq.com/n8n/98dc8c86-b135-4803-8044-1d6f6a631aa8",
@@ -105,13 +99,13 @@
     },
     "counts": {
      "design": 2,
-     "engineering": 8,
+     "engineering": 7,
      "product": 5,
      "data": 0,
-     "other": 62
+     "other": 65
     },
     "source": "ashby",
-    "checked": "2026-12-21",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -508,40 +502,172 @@
        "data": 0,
        "other": 62
       }
+     },
+     {
+      "date": "2026-12-22",
+      "total": 75,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 7,
+       "product": 5,
+       "data": 0,
+       "other": 61
+      }
+     },
+     {
+      "date": "2026-12-23",
+      "total": 76,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 7,
+       "product": 5,
+       "data": 0,
+       "other": 62
+      }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 76,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 7,
+       "product": 5,
+       "data": 0,
+       "other": 62
+      }
+     },
+     {
+      "date": "2026-12-25",
+      "total": 75,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 7,
+       "product": 5,
+       "data": 0,
+       "other": 61
+      }
+     },
+     {
+      "date": "2026-12-26",
+      "total": 75,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 7,
+       "product": 5,
+       "data": 0,
+       "other": 61
+      }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 75,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 7,
+       "product": 5,
+       "data": 0,
+       "other": 61
+      }
+     },
+     {
+      "date": "2026-12-28",
+      "total": 77,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 7,
+       "product": 5,
+       "data": 0,
+       "other": 63
+      }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 80,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 7,
+       "product": 5,
+       "data": 0,
+       "other": 66
+      }
+     },
+     {
+      "date": "2026-12-30",
+      "total": 80,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 7,
+       "product": 5,
+       "data": 0,
+       "other": 66
+      }
+     },
+     {
+      "date": "2026-12-31",
+      "total": 79,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 7,
+       "product": 5,
+       "data": 0,
+       "other": 65
+      }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 79,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 7,
+       "product": 5,
+       "data": 0,
+       "other": 65
+      }
      }
     ]
    },
    "news": [
     {
-     "title": "Automation on Tap · n8n + Lovable Hackathon Austin",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ0ZhSm9fSXg5NHFiRlBWbU5qQ2FxcnJNMVIwWjJRU0sxWm5SYUtOeTQ4UGNBc1VlQ3owSXFHcGU3UzJhMkNqYVlnME5tT3ZHaEJTNWhVZkpXU3FvM0hKcnVqbG1xVmo2dUFaNlBaaDAwbWpPQ09DeWp0MmU1ckg2M3padUpiWF93WDZ4NkdBY3M2VHRNZ3Zlcm14dDNraHRyQWM2Z2lUTTVMd2dIOXhnS3I0NWo1MlFYa3c?oc=5",
+     "title": "The company behind n8n built an AI assistant that doesn't need workflows",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVkpXQ1hCOTVaZjl0MjRpcF83cUN3TWdXRUNlc212c0tOYlMzc1RFdVZ4aFExclcwZ2pEeDRUNUlLTHF1cFdXMWZuQWtrN3M4VlczWWFMLUFMZkpmYkZOb3pkNHVnVDVBNjEyMjJvcWI2VGhHSlM4aXVBaVNuemVoejEtQU5sLTdQNTVVQlQ2bjJMekZjekk4STgwVVpQcVk?oc=5",
+     "source": "MakeUseOf",
+     "sourceUrl": "https://www.makeuseof.com",
+     "date": "2026-12-28",
+     "tag": "other"
+    },
+    {
+     "title": "n8n Community Workshop: Meta Ads & AI Newsletters with n8n",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYTB5WFYyLV9sS041endQNk04TV8tb0dxY2lsRk5NZU5ZODdKZlE2YTJSTV9hTE5ZemNzU1JEY19PaHltX3M4YU8xRDZYdTJhU0JQNVA0QVJvZ0tCeTU5Tk1VLUlfTVFKR3NUbF9HWEd3VHFVRlRHblF6Y1JENkFvRFk2N3lqWVlNSDNwc1ZLNmZuMzBZTWR6dXI1SE5tT3JOcURqclZPNmdGSnc5VGVtdjJqUFUtYWljTXdrZUU0TnhlaUg4ekE?oc=5",
      "source": "Superpower Daily",
      "sourceUrl": "https://superpowerdaily.com",
-     "date": "2026-12-20",
+     "date": "2026-12-26",
      "tag": "other"
     },
     {
-     "title": "n8n Agents Adds Guardrails in Preview",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94LU9EdmxEZWRPcWt6NDdfUjZtcDdoSDMtWldpTUpkM3k0b0VhQnBuWW01X2dUSnJqOGlSVzA2Vnp5TDdfZmZzSjI0STVYblFGLXdqNm5ZMjRxek9ZWmw0SXcyQXI0QUdOSjlaUXJ0cHBHOEgyWkE?oc=5",
-     "source": "remio",
-     "sourceUrl": "https://www.remio.ai",
-     "date": "2026-12-19",
-     "tag": "other"
-    },
-    {
-     "title": "Hostinger Managed apps: How to set up and manage n8n",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVTZscFFNUnNTWEhzS2VyLXBfbXdYV1NPUU1UdnY0VmczUmpDMUJfbnVKYmZ5Q0hYNG5tbXJUZFlFN0sxbTgxOTZpRks1cXRvWV9YWFJWOWllZnlYWExPbFRwZUgtM3N2X3dfNEJycDE2N2FwOVF3eDA1WndNcWlYdlJxclRkV2RaQVBqS1RVbw?oc=5",
-     "source": "Hostinger",
-     "sourceUrl": "https://www.hostinger.com",
-     "date": "2026-12-18",
+     "title": "n8n fixes CVE-2026-159204, a secret leak in AI nodes",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSWJQM3huMTBZNlpEQTk0ZTF6YWMyUEVHLThQTUttSkdWNjJOUVBMSEkzdFd4bzVpdWRuSXJ0SFphekJucGNzd1U5MEgtQVlqQk5JbEp3dXk2M2M0MWJtVGFUN3Z1MzltY1VPcWdqSG54cGY5NVNraE90T0E0R0lxYm55WUM1NXBvRjB1YXpZYmR6T25pVG1hZUl5WlVIaFJ4?oc=5",
+     "source": "Observatorio Blockchain",
+     "sourceUrl": "https://observatorioblockchain.com",
+     "date": "2026-12-25",
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Synthesia": {
    "roles": {
-    "total": 11,
+    "total": 14,
     "design": [],
     "families": {
      "engineering": [
@@ -559,9 +685,9 @@
       },
       {
        "title": "Director of Cloud Infrastructure",
-       "url": "https://jobs.ashbyhq.com/synthesia/750a84e6-aeeb-417c-8757-8e5b8905d853",
+       "url": "https://jobs.ashbyhq.com/synthesia/3693fce1-aff5-4f2d-b564-b94651c0c00e",
        "loc": "Europe",
-       "published": "2026-12-08"
+       "published": "2026-12-22"
       }
      ],
      "product": [],
@@ -572,10 +698,10 @@
      "engineering": 3,
      "product": 0,
      "data": 0,
-     "other": 8
+     "other": 11
     },
     "source": "ashby",
-    "checked": "2026-12-21",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -972,18 +1098,142 @@
        "data": 0,
        "other": 8
       }
+     },
+     {
+      "date": "2026-12-22",
+      "total": 14,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 11
+      }
+     },
+     {
+      "date": "2026-12-23",
+      "total": 14,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 11
+      }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 14,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 11
+      }
+     },
+     {
+      "date": "2026-12-25",
+      "total": 14,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 11
+      }
+     },
+     {
+      "date": "2026-12-26",
+      "total": 14,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 11
+      }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 14,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 11
+      }
+     },
+     {
+      "date": "2026-12-28",
+      "total": 14,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 11
+      }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 14,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 11
+      }
+     },
+     {
+      "date": "2026-12-30",
+      "total": 14,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 11
+      }
+     },
+     {
+      "date": "2026-12-31",
+      "total": 14,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 11
+      }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 14,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 11
+      }
      }
     ]
    },
    "news": [
-    {
-     "title": "Best Synthesia alternatives in 2026",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHRQblVQTHRLVkZMSjFmaXFaVW5mTTlWS3RiendEZ1R0VkN6WlVndHhYSWRJbm9FN253dTlIN1Nva3lxZDA5OUdkYWRqXzUweDd2eDVNU2R4NzFvSUprRXhyTHlZTFVEbkpsV2dZVEU4TVJZU1JwNWpFa2x2Y1ljSFY1VzVIVHBoSHZN?oc=5",
-     "source": "iTWire",
-     "sourceUrl": "https://itwire.com",
-     "date": "2026-12-19",
-     "tag": "other"
-    },
     {
      "title": "Synthesia Launches Free Detector for Its AI-Generated Videos",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTERfY3NneVFUYkFoYmE2Y29qSm9WUGZhR1c2STZaODV5bjVEWXVmV28tNWxudjJVZVpfdUNBNXUtMEc5bGNfb1VrQkRMZUlfV240ak9wV1BWcEdYeHpXdDZIQ1JlM2xqT0piUzE3SURsUENEMWF2SExQSEc3akRoYWtpZUtISm9lRGc?oc=5",
@@ -999,13 +1249,21 @@
      "sourceUrl": "https://aimagazine.com",
      "date": "2026-11-20",
      "tag": "other"
+    },
+    {
+     "title": "Synthesia Adds AI Video Creation and Editing to Claude Chats",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQnJob05jbUVfZlM3TE5WR1FSTm9UZVN1aTR2cEw1bDdyNjZFNkhTU0JrSWJiVGQ0UlZXQ0Itb3QteS1TT211N1M0cXJsR1NveDJHcWNOd3B6RGo0LTE3VFVhZnVOdENlZnZyak45cEloV3Y4VVZvVjEzeTlEcmpiQ3JSZEpmZGxRQ1E?oc=5",
+     "source": "Unite.AI",
+     "sourceUrl": "https://www.unite.ai",
+     "date": "2026-11-18",
+     "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Parloa": {
    "roles": {
-    "total": 30,
+    "total": 25,
     "design": [],
     "families": {
      "engineering": [
@@ -1061,10 +1319,10 @@
      "engineering": 6,
      "product": 1,
      "data": 0,
-     "other": 23
+     "other": 18
     },
     "source": "ashby",
-    "checked": "2026-12-21",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -1461,10 +1719,150 @@
        "data": 0,
        "other": 23
       }
+     },
+     {
+      "date": "2026-12-22",
+      "total": 28,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 6,
+       "product": 1,
+       "data": 0,
+       "other": 21
+      }
+     },
+     {
+      "date": "2026-12-23",
+      "total": 28,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 6,
+       "product": 1,
+       "data": 0,
+       "other": 21
+      }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 26,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 6,
+       "product": 1,
+       "data": 0,
+       "other": 19
+      }
+     },
+     {
+      "date": "2026-12-25",
+      "total": 26,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 6,
+       "product": 1,
+       "data": 0,
+       "other": 19
+      }
+     },
+     {
+      "date": "2026-12-26",
+      "total": 26,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 6,
+       "product": 1,
+       "data": 0,
+       "other": 19
+      }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 26,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 6,
+       "product": 1,
+       "data": 0,
+       "other": 19
+      }
+     },
+     {
+      "date": "2026-12-28",
+      "total": 26,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 6,
+       "product": 1,
+       "data": 0,
+       "other": 19
+      }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 25,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 6,
+       "product": 1,
+       "data": 0,
+       "other": 18
+      }
+     },
+     {
+      "date": "2026-12-30",
+      "total": 25,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 6,
+       "product": 1,
+       "data": 0,
+       "other": 18
+      }
+     },
+     {
+      "date": "2026-12-31",
+      "total": 25,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 6,
+       "product": 1,
+       "data": 0,
+       "other": 18
+      }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 25,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 6,
+       "product": 1,
+       "data": 0,
+       "other": 18
+      }
      }
     ]
    },
    "news": [
+    {
+     "title": "Parloa – Enterprise AI Agent Platform, Voice Automation & Conversation Testing",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNDk0bnM4WmRWWV9NQWxBcTZCSUlKTmlGVi1IbzdzSUwzTi1IdUM4UDR1a1FrX1Z5NTMwSTdtYVpGeC1ZWXZsclNvTnRqSXQ1Rjktc2VoVUhoc0U2aEhtN1F3ZmVtbzh1NVQ0Q19tLV9RRDZKM19sX05GVXlCQXpjRTNmdF9PMG8wNldfczJjY3Y3aWdJRko1ZzZBV3A?oc=5",
+     "source": "quasa.io",
+     "sourceUrl": "https://quasa.io",
+     "date": "2026-12-21",
+     "tag": "other"
+    },
     {
      "title": "Parloa Valuation, Funding & Founders — Berlin AI Agent Unicorn (Atlas #14)",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU0dKbHBuSXk4ZUJyT0Q2Nk9OUXBybVJpY0ZaV0tLRlphRlBiQ1JCUlcyVnNPZzIxY1luUTBJYWZIRjZsSUVyeFI3SnBLMDhCVElIODZiWTFqX3VhUTA4SHd3WGhUSWt4UWdwZmRwWnNTRUxsZS1xdjFUY0EwOUJxcEVXSFNvX3d6UFNlWEFYZw?oc=5",
@@ -1480,21 +1878,13 @@
      "sourceUrl": "https://www.cmswire.com",
      "date": "2026-11-11",
      "tag": "other"
-    },
-    {
-     "title": "Parloa Expands North American Agentic CX Footprint through Alliance with Deloitte Canada",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcWc1NDdJN1VNSlU5VzJEX0NaMGQyazZVbmFfT0h6djU5Y29sRmhYeWFVUjN2MjFqNHJYd0pHbnZQTVQxaEFGcW1VMHBiVVEzUk5fNklqT0hzaTJDWFkzQi14emtoZlhhQ2EzeHktWlVHcENUZFJNYUpMd1ZHc3prSDBkZHZITVVZMGhPeFZHcnkwUXFyTVFqUnZ0NTNTU1BYeHVkX3U4OG9peUhFeXVvdFBpOFFvaEwwNklpaV85RGI1bjJwM0FONkNLM1BLZmQxTHdtWUdQbjg0dloy?oc=5",
-     "source": "PR Newswire",
-     "sourceUrl": "https://www.prnewswire.com",
-     "date": "2026-11-04",
-     "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Lovable": {
    "roles": {
-    "total": 78,
+    "total": 72,
     "design": [
      {
       "title": "Staff / Principal Design Engineer, Web",
@@ -1511,6 +1901,12 @@
     ],
     "families": {
      "engineering": [
+      {
+       "title": "Solutions Architect",
+       "url": "https://jobs.ashbyhq.com/lovable/ac61dda2-bff0-4f22-adca-a48b0b2f560c",
+       "loc": "San Francisco ",
+       "published": "2026-12-22"
+      },
       {
        "title": "Application Security Engineer",
        "url": "https://jobs.ashbyhq.com/lovable/d15f1a6a-dbba-41d6-b8b4-90fc00de183c",
@@ -1578,12 +1974,6 @@
        "published": "2026-10-31"
       },
       {
-       "title": "Staff Software Engineer, Enterprise",
-       "url": "https://jobs.ashbyhq.com/lovable/a3984ab8-067f-45c4-a644-a2f60c9ed697",
-       "loc": "New York City",
-       "published": "2026-11-17"
-      },
-      {
        "title": "Staff / Principal Software Engineer, Infrastructure Security",
        "url": "https://jobs.ashbyhq.com/lovable/522e925e-ede2-4659-8b8b-1122d4ad7ab0",
        "loc": "Stockholm",
@@ -1606,12 +1996,6 @@
        "url": "https://jobs.ashbyhq.com/lovable/fdd4c0a3-8b9f-45c4-82b9-865b444d5d8c",
        "loc": "London",
        "published": "2026-11-17"
-      },
-      {
-       "title": "Staff Forward Deployed Engineer",
-       "url": "https://jobs.ashbyhq.com/lovable/f16a20b6-d3a2-4507-944c-86becd975766",
-       "loc": "New York City",
-       "published": "2026-10-21"
       },
       {
        "title": "Senior Mobile Engineer",
@@ -1638,12 +2022,6 @@
        "published": "2026-12-08"
       },
       {
-       "title": "Marketing Growth Engineer",
-       "url": "https://jobs.ashbyhq.com/lovable/513393c6-1887-41b5-96fb-38982130bd36",
-       "loc": "London",
-       "published": "2026-10-02"
-      },
-      {
        "title": "Staff Software Engineer, Data Infrastructure",
        "url": "https://jobs.ashbyhq.com/lovable/7ebba78c-4404-4e07-b783-c434a60e749a",
        "loc": "Stockholm",
@@ -1656,22 +2034,10 @@
        "published": "2026-10-07"
       },
       {
-       "title": "Partner Systems Engineer",
-       "url": "https://jobs.ashbyhq.com/lovable/3b4a9b39-b1b9-4ec3-8f43-57f26c16ee66",
-       "loc": "Stockholm",
-       "published": "2026-12-17"
-      },
-      {
        "title": "Staff Forward Deployed Engineer",
        "url": "https://jobs.ashbyhq.com/lovable/7fe39289-1f7f-47d4-8002-d3aeeaaaabc6",
        "loc": "London",
        "published": "2026-10-06"
-      },
-      {
-       "title": "Organic Discovery, Growth Engineer",
-       "url": "https://jobs.ashbyhq.com/lovable/85d689a5-3e1d-410e-8aaf-eb6480198a83",
-       "loc": "London",
-       "published": "2026-11-13"
       },
       {
        "title": "Senior Security Engineer, Cloud",
@@ -1684,6 +2050,18 @@
        "url": "https://jobs.ashbyhq.com/lovable/8d462bf0-81a4-41b8-adcb-e83181178604",
        "loc": "Stockholm",
        "published": "2026-12-07"
+      },
+      {
+       "title": "Marketing Growth Engineer",
+       "url": "https://jobs.ashbyhq.com/lovable/f4dc556c-820c-42e4-9f8f-d68dc8178ecb",
+       "loc": "London",
+       "published": "2026-12-21"
+      },
+      {
+       "title": "Organic Discovery, Growth Engineer",
+       "url": "https://jobs.ashbyhq.com/lovable/c6d8c117-44e7-4938-80e7-3ed5ade05199",
+       "loc": "London",
+       "published": "2026-12-21"
       }
      ],
      "product": [
@@ -1759,13 +2137,13 @@
     },
     "counts": {
      "design": 2,
-     "engineering": 29,
+     "engineering": 27,
      "product": 4,
      "data": 7,
-     "other": 36
+     "other": 32
     },
     "source": "ashby",
-    "checked": "2026-12-21",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -2162,40 +2540,172 @@
        "data": 7,
        "other": 36
       }
+     },
+     {
+      "date": "2026-12-22",
+      "total": 77,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 28,
+       "product": 4,
+       "data": 7,
+       "other": 36
+      }
+     },
+     {
+      "date": "2026-12-23",
+      "total": 76,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 29,
+       "product": 4,
+       "data": 7,
+       "other": 34
+      }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 71,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 27,
+       "product": 4,
+       "data": 7,
+       "other": 31
+      }
+     },
+     {
+      "date": "2026-12-25",
+      "total": 72,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 27,
+       "product": 4,
+       "data": 7,
+       "other": 32
+      }
+     },
+     {
+      "date": "2026-12-26",
+      "total": 72,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 27,
+       "product": 4,
+       "data": 7,
+       "other": 32
+      }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 72,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 27,
+       "product": 4,
+       "data": 7,
+       "other": 32
+      }
+     },
+     {
+      "date": "2026-12-28",
+      "total": 72,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 27,
+       "product": 4,
+       "data": 7,
+       "other": 32
+      }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 72,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 27,
+       "product": 4,
+       "data": 7,
+       "other": 32
+      }
+     },
+     {
+      "date": "2026-12-30",
+      "total": 72,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 27,
+       "product": 4,
+       "data": 7,
+       "other": 32
+      }
+     },
+     {
+      "date": "2026-12-31",
+      "total": 72,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 27,
+       "product": 4,
+       "data": 7,
+       "other": 32
+      }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 72,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 27,
+       "product": 4,
+       "data": 7,
+       "other": 32
+      }
      }
     ]
    },
    "news": [
     {
+     "title": "Anton Osika: Lovable is \"way past vibes\" and turning into a co-worker for running a business",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMWNvdTBWV21BUGYxZFA5dXpUTW9BNkZiT0gxcHUtQUI5bmxlT2docmxZR09xUDBUTzl0c0EyY1MxVVh6LUFMR3dnVkY2VUxpcU8xTXQ0UllTX2VjM1JnOUFVYmtDUjRjLXdiZ2VjZGN4TEZjbGVxdi1reDF5RktmckZ6NW5pcE1wbGF5ME9jZVQ5eTQwYXVodzZUclczX21BYjB3TDNlQUdUY2d3eXRydTlCY1JGcC1wSjhCaEJsOUs?oc=5",
+     "source": "Dealroom",
+     "sourceUrl": "https://app.dealroom.co",
+     "date": "2026-12-31",
+     "tag": "other"
+    },
+    {
+     "title": "Nvidia and Google Back $6.6B AI Startup Lovable",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX0l6V0RxQ0l5aVdRU04yRG10c3NBYzhlbHh6Z0kyRUNoV3RXOWxVbENWektES3JFUnktMzVzUnM5blBsQUNGdElMTGZYZm92VzhmbmFhOGdkZDdYVDh2eWJtbmxUNUd3dmxUcG93ZkR4dlV4bGhadGV0M19QWkQxLVBzU2hrSzdQNnJF?oc=5",
+     "source": "TechRepublic",
+     "sourceUrl": "https://www.techrepublic.com:2083",
+     "date": "2026-12-30",
+     "tag": "other"
+    },
+    {
      "title": "What Is Lovable AI? How It Works and What It Costs",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xRUZxOHpLUl80c2N4TjlXZWloX0VacDNyS1VuUDFSMGZDVHBuWmRGQzdscEt3eDNiVWxjVjM3QlhkRU41SE1VMFNOUXpCUVNMMVpSSF9Zcm14Z1ktTG5wck1UTQ?oc=5",
      "source": "Digital Boom",
      "sourceUrl": "https://adigitalboom.com",
-     "date": "2026-12-19",
-     "tag": "other"
-    },
-    {
-     "title": "Lovable expands AI builder to native iOS and Android apps",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaUVTb2k0alZOYWctcXhEcVNJUUxPWGhabFljVnB3Z0JjM3UyRWVoNTRoWjRIN2NlOWx1bHhyZi1CNXc2VVJkQkVNUnF6V0lUSW0yc3RRTng1eVJtSUtGN0FPYmxycmRmVEQta09tQnFGeVIxM0dsTzhXeFF0RzhtZ2VRZkFYeExfTDFfZUtiQ0lzZ2xYNTNIb3prVdIBoAFBVV95cUxPdEQ0V1Z5NUVENmJCdUtsYTdCTUM0bXZhaUFWQjdIOGUwTzJmQjVwM0Z2UTd4aEhKSWdjYXhkNEM0eDdwQ2hmeEtwSWVUOTZzYU1QUnpLWG9sSzhWbFRoUGNqcEc0SXFmOC0wekdTTEJ4TXpvMnZhVTFJaTdyemFmY3phcUluUzNzMy1fVXdHODZDdmlyVnFOQUtVN245T2dj?oc=5",
-     "source": "TechGig",
-     "sourceUrl": "https://techgig.com",
-     "date": "2026-12-18",
-     "tag": "other"
-    },
-    {
-     "title": "Lovable Opens Beta for Building Native iOS and Android Apps",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa1JUTU5oQWZlX2l1Ui1CamJYUE5DQ3h1RzBhNk9hSHRiX1BqTHNORHZzbU9yZVVmdDl5Yk1YNVNGd0N1RzhwMTIza2xfQk1LLURMTXFUcEpBZGt3OU1ucWs0Q054Q3RSV0dMbXJWSTB1dmt2YWE2dXY5TnlKRG5Vc0VaSGUzNlZj?oc=5",
-     "source": "Unite.AI",
-     "sourceUrl": "https://www.unite.ai",
-     "date": "2026-12-17",
+     "date": "2026-12-24",
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Moss": {
    "roles": {
-    "total": 30,
+    "total": 29,
     "design": [
      {
       "title": "Senior Product Designer",
@@ -2213,12 +2723,6 @@
        "published": "2026-07-13"
       },
       {
-       "title": "Senior Backend Engineer (f/m/d)",
-       "url": "https://jobs.ashbyhq.com/moss/776c9af0-12a5-4756-af41-02ff7a1aed72",
-       "loc": "Tallinn",
-       "published": "2026-09-04"
-      },
-      {
        "title": "Applied AI Engineer",
        "url": "https://jobs.ashbyhq.com/moss/a4cd2807-aabc-4dfb-9256-0b3736582efe",
        "loc": "Warsaw",
@@ -2229,6 +2733,12 @@
        "url": "https://jobs.ashbyhq.com/moss/285befa2-ad9e-4106-801a-593b73ef0cce",
        "loc": "Berlin",
        "published": "2026-10-27"
+      },
+      {
+       "title": "Senior Backend Engineer (f/m/d)",
+       "url": "https://jobs.ashbyhq.com/moss/8c8d4b9b-2fb2-420d-89fa-cd0786a6682d",
+       "loc": "Tallinn",
+       "published": "2026-12-21"
       },
       {
        "title": "Senior Security Engineer, Detection & Response (f/m/d)",
@@ -2245,10 +2755,10 @@
      "engineering": 5,
      "product": 0,
      "data": 0,
-     "other": 24
+     "other": 23
     },
     "source": "ashby",
-    "checked": "2026-12-21",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -2645,15 +3155,147 @@
        "data": 0,
        "other": 24
       }
+     },
+     {
+      "date": "2026-12-22",
+      "total": 31,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 0,
+       "other": 25
+      }
+     },
+     {
+      "date": "2026-12-23",
+      "total": 29,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 0,
+       "other": 23
+      }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 29,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 0,
+       "other": 23
+      }
+     },
+     {
+      "date": "2026-12-25",
+      "total": 29,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 0,
+       "other": 23
+      }
+     },
+     {
+      "date": "2026-12-26",
+      "total": 29,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 0,
+       "other": 23
+      }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 29,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 0,
+       "other": 23
+      }
+     },
+     {
+      "date": "2026-12-28",
+      "total": 29,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 0,
+       "other": 23
+      }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 29,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 0,
+       "other": 23
+      }
+     },
+     {
+      "date": "2026-12-30",
+      "total": 29,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 0,
+       "other": 23
+      }
+     },
+     {
+      "date": "2026-12-31",
+      "total": 29,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 0,
+       "other": 23
+      }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 29,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 0,
+       "other": 23
+      }
      }
     ]
    },
    "news": [],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Langdock": {
    "roles": {
-    "total": 4,
+    "total": 6,
     "design": [
      {
       "title": "(Senior) Design Engineer - m/f/d",
@@ -2691,10 +3333,10 @@
      "engineering": 3,
      "product": 0,
      "data": 0,
-     "other": 0
+     "other": 2
     },
     "source": "ashby",
-    "checked": "2026-12-21",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -3091,6 +3733,138 @@
        "data": 0,
        "other": 0
       }
+     },
+     {
+      "date": "2026-12-22",
+      "total": 4,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 0
+      }
+     },
+     {
+      "date": "2026-12-23",
+      "total": 4,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 0
+      }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 4,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 0
+      }
+     },
+     {
+      "date": "2026-12-25",
+      "total": 4,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 0
+      }
+     },
+     {
+      "date": "2026-12-26",
+      "total": 4,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 0
+      }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 4,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 0
+      }
+     },
+     {
+      "date": "2026-12-28",
+      "total": 4,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 0
+      }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 6,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 2
+      }
+     },
+     {
+      "date": "2026-12-30",
+      "total": 6,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 2
+      }
+     },
+     {
+      "date": "2026-12-31",
+      "total": 6,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 2
+      }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 6,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 2
+      }
      }
     ]
    },
@@ -3120,11 +3894,11 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Pennylane": {
    "roles": {
-    "total": 210,
+    "total": 198,
     "design": [
      {
       "title": "Product Design Manager",
@@ -3160,10 +3934,10 @@
     "families": {
      "engineering": [
       {
-       "title": "Software Engineer – Fullstack & Acquisition",
-       "url": "https://jobs.ashbyhq.com/pennylane/18f252a7-7b19-44b6-b175-6dfcaea8b2e8",
-       "loc": "France",
-       "published": "2026-12-17"
+       "title": "Salesforce Engineering Manager",
+       "url": "https://jobs.ashbyhq.com/pennylane/cb3355e9-590a-41b7-b989-a764b0727e5c",
+       "loc": "All France (remote)",
+       "published": "2026-12-29"
       },
       {
        "title": "Senior Application Security Engineer",
@@ -3214,26 +3988,25 @@
        "url": "https://jobs.ashbyhq.com/pennylane/70c27e0e-8521-4f5e-807a-53fd367fab3b",
        "loc": "Paris",
        "published": "2026-11-23"
+      },
+      {
+       "title": "Group Product Manager 🇫🇷",
+       "url": "https://jobs.ashbyhq.com/pennylane/5887bbb6-42fe-4405-8775-67dfa4f21407",
+       "loc": "All France (remote)",
+       "published": "2026-12-22"
       }
      ],
-     "data": [
-      {
-       "title": "Senior Data Analyst - Acquisition",
-       "url": "https://jobs.ashbyhq.com/pennylane/a26bbade-e859-4fa9-8f6b-b6f19bb1747e",
-       "loc": "All France (remote)",
-       "published": "2026-09-29"
-      }
-     ]
+     "data": []
     },
     "counts": {
      "design": 5,
      "engineering": 7,
-     "product": 2,
-     "data": 1,
-     "other": 195
+     "product": 3,
+     "data": 0,
+     "other": 183
     },
     "source": "ashby",
-    "checked": "2026-12-21",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -3630,6 +4403,138 @@
        "data": 1,
        "other": 195
       }
+     },
+     {
+      "date": "2026-12-22",
+      "total": 208,
+      "design": 5,
+      "counts": {
+       "design": 5,
+       "engineering": 7,
+       "product": 2,
+       "data": 1,
+       "other": 193
+      }
+     },
+     {
+      "date": "2026-12-23",
+      "total": 210,
+      "design": 5,
+      "counts": {
+       "design": 5,
+       "engineering": 7,
+       "product": 2,
+       "data": 1,
+       "other": 195
+      }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 196,
+      "design": 5,
+      "counts": {
+       "design": 5,
+       "engineering": 6,
+       "product": 2,
+       "data": 1,
+       "other": 182
+      }
+     },
+     {
+      "date": "2026-12-25",
+      "total": 200,
+      "design": 5,
+      "counts": {
+       "design": 5,
+       "engineering": 7,
+       "product": 3,
+       "data": 1,
+       "other": 184
+      }
+     },
+     {
+      "date": "2026-12-26",
+      "total": 200,
+      "design": 5,
+      "counts": {
+       "design": 5,
+       "engineering": 7,
+       "product": 3,
+       "data": 1,
+       "other": 184
+      }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 200,
+      "design": 5,
+      "counts": {
+       "design": 5,
+       "engineering": 7,
+       "product": 3,
+       "data": 1,
+       "other": 184
+      }
+     },
+     {
+      "date": "2026-12-28",
+      "total": 199,
+      "design": 5,
+      "counts": {
+       "design": 5,
+       "engineering": 6,
+       "product": 3,
+       "data": 1,
+       "other": 184
+      }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 197,
+      "design": 5,
+      "counts": {
+       "design": 5,
+       "engineering": 6,
+       "product": 3,
+       "data": 0,
+       "other": 183
+      }
+     },
+     {
+      "date": "2026-12-30",
+      "total": 199,
+      "design": 5,
+      "counts": {
+       "design": 5,
+       "engineering": 7,
+       "product": 3,
+       "data": 0,
+       "other": 184
+      }
+     },
+     {
+      "date": "2026-12-31",
+      "total": 198,
+      "design": 5,
+      "counts": {
+       "design": 5,
+       "engineering": 7,
+       "product": 3,
+       "data": 0,
+       "other": 183
+      }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 198,
+      "design": 5,
+      "counts": {
+       "design": 5,
+       "engineering": 7,
+       "product": 3,
+       "data": 0,
+       "other": 183
+      }
      }
     ]
    },
@@ -3643,23 +4548,23 @@
      "tag": "other"
     },
     {
-     "title": "Arthur Waller (Pennylane) and Stanislas Polu (Dust) back startup targeting financial audit professionals",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVWo5OFljeTBJdkxwMTJkOXk3UGhOdEgwOWNJWEtwT1Q2bzVkeVhVaDVzcEtyZDZZQU43aTF1LUpCa3lDRDBtNlNyUkd1NVh5d2tXdmpjTkhFMWM1N3VWbF9YMWVqR0NSSFJhczEyZnlTSEI1cUhKZHpacFFCbWM2RkpDMDByZ1ZXa3RiTHE4TG52dEc0ZjdpRU5PeDhXeGNvNGNsTXRsWkJEWWNDS2ZDTUctSlZzc005R1VCaV9aTENfV0ExMG8tbl9BbjZ4VXB4aTF5V0JDT2k?oc=5",
-     "source": "Maddyness",
-     "sourceUrl": "https://www.maddyness.com",
-     "date": "2026-09-16",
-     "tag": "funding"
-    },
-    {
      "title": "Qonto and Pennylane: French fintech friends and foes",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS2c3amlndUFwRzJYNDBkampoazNQM2lzNGd6QzJFSWhINU1uNmp3WGRUREROQVJfcW93Y2pBdWN2VEpLWE5BdVlETkVYeUt4MDBVUmhPRlgtcDZIdWJBSWlpVEY3TVRGdmZsWEFkWjliNDFENXoxN2lNV0ZWWUN0SHo4VHpZUQ?oc=5",
      "source": "Tech.eu",
      "sourceUrl": "https://tech.eu",
      "date": "2026-07-01",
      "tag": "other"
+    },
+    {
+     "title": "Pennylane raises €175 million to accelerate AI development and European expansion",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb2NUdjNJZlhydTFYUTdMaTdfSjJaMjJLaFNuTWVzUzQ2LXZjT3ozQXZFSTdjdnVrU2VfaWNZbjEtR1NMdmNMTm9oalVydjcyNllGRl8waFBsa241MGdyYnFhaGliS2pBc3pramxyWExWUnR0VFlZajRyd3lqR1FXWGNLNm41ZnRoa0NmQnUtem85NjhpTERheHZya0o1bzdqNWd3Zm5ubHc1dXpaUUxsY243N0M?oc=5",
+     "source": "Dealroom",
+     "sourceUrl": "https://app.dealroom.co",
+     "date": "2026-04-15",
+     "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Skalar": {
    "roles": {
@@ -3718,7 +4623,7 @@
      "other": 9
     },
     "source": "ashby",
-    "checked": "2026-12-21",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -4115,6 +5020,138 @@
        "data": 2,
        "other": 9
       }
+     },
+     {
+      "date": "2026-12-22",
+      "total": 15,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 2,
+       "product": 1,
+       "data": 2,
+       "other": 9
+      }
+     },
+     {
+      "date": "2026-12-23",
+      "total": 15,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 2,
+       "product": 1,
+       "data": 2,
+       "other": 9
+      }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 15,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 2,
+       "product": 1,
+       "data": 2,
+       "other": 9
+      }
+     },
+     {
+      "date": "2026-12-25",
+      "total": 15,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 2,
+       "product": 1,
+       "data": 2,
+       "other": 9
+      }
+     },
+     {
+      "date": "2026-12-26",
+      "total": 15,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 2,
+       "product": 1,
+       "data": 2,
+       "other": 9
+      }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 15,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 2,
+       "product": 1,
+       "data": 2,
+       "other": 9
+      }
+     },
+     {
+      "date": "2026-12-28",
+      "total": 15,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 2,
+       "product": 1,
+       "data": 2,
+       "other": 9
+      }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 15,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 2,
+       "product": 1,
+       "data": 2,
+       "other": 9
+      }
+     },
+     {
+      "date": "2026-12-30",
+      "total": 15,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 2,
+       "product": 1,
+       "data": 2,
+       "other": 9
+      }
+     },
+     {
+      "date": "2026-12-31",
+      "total": 15,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 2,
+       "product": 1,
+       "data": 2,
+       "other": 9
+      }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 15,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 2,
+       "product": 1,
+       "data": 2,
+       "other": 9
+      }
      }
     ]
    },
@@ -4136,11 +5173,11 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Avelios Medical": {
    "roles": {
-    "total": 50,
+    "total": 51,
     "design": [
      {
       "title": "(Senior) Product Designer (all genders)",
@@ -4252,10 +5289,10 @@
      "engineering": 9,
      "product": 4,
      "data": 2,
-     "other": 34
+     "other": 35
     },
     "source": "ashby",
-    "checked": "2026-12-21",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -4652,12 +5689,144 @@
        "data": 2,
        "other": 34
       }
+     },
+     {
+      "date": "2026-12-22",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 9,
+       "product": 4,
+       "data": 2,
+       "other": 34
+      }
+     },
+     {
+      "date": "2026-12-23",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 9,
+       "product": 4,
+       "data": 2,
+       "other": 34
+      }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 9,
+       "product": 4,
+       "data": 2,
+       "other": 34
+      }
+     },
+     {
+      "date": "2026-12-25",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 9,
+       "product": 4,
+       "data": 2,
+       "other": 34
+      }
+     },
+     {
+      "date": "2026-12-26",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 9,
+       "product": 4,
+       "data": 2,
+       "other": 34
+      }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 9,
+       "product": 4,
+       "data": 2,
+       "other": 34
+      }
+     },
+     {
+      "date": "2026-12-28",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 9,
+       "product": 4,
+       "data": 2,
+       "other": 34
+      }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 9,
+       "product": 4,
+       "data": 2,
+       "other": 34
+      }
+     },
+     {
+      "date": "2026-12-30",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 9,
+       "product": 4,
+       "data": 2,
+       "other": 34
+      }
+     },
+     {
+      "date": "2026-12-31",
+      "total": 51,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 9,
+       "product": 4,
+       "data": 2,
+       "other": 35
+      }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 51,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 9,
+       "product": 4,
+       "data": 2,
+       "other": 35
+      }
      }
     ]
    },
    "news": [
     {
-     "title": "NVIDIA in Germany: Agile Robots, Avelios, Mirelo, Reflex",
+     "title": "Where NVIDIA Is Investing in Germany: Agile Robots, Avelios, Mirelo and Reflex Aerospace",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONFZKanNjTThvOEVfTXFleG1CLUZleW1meThFMWEwd19XTlFRQTZBUUtyNDVNLUM3Ml9jYnJXUzhtZHl0U001cVFZX25lNWZKT3oyX0hsc3BPbHlOUnBGaVFzd0VjbkNJTm0wNmRvY3pCTjVsSm9lbE1sZjhUNG9iRjE1X19jc1hyZnJEb1NsQzRlUVNUaGVtdHdvWE1lTFhjeXY5Rkk5N0dfMy1Jd0Z5bWVqWmhNUHc?oc=5",
      "source": "Startuprad.io",
      "sourceUrl": "https://www.startuprad.io",
@@ -4681,11 +5850,11 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "1KOMMA5°": {
    "roles": {
-    "total": 333,
+    "total": 348,
     "design": [],
     "families": {
      "engineering": [
@@ -4724,6 +5893,12 @@
        "url": "https://1komma5grad.jobs.personio.de/job/2634012",
        "loc": "Hamburg",
        "published": "2026-05-13"
+      },
+      {
+       "title": "(Senior) Software Engineer - Device Connectivity (Go) (m/f/d)",
+       "url": "https://1komma5grad.jobs.personio.de/job/2946029",
+       "loc": "Berlin",
+       "published": "2026-12-21"
       },
       {
        "title": "Cost & Value Engineer – Technical Procurement Expert (m/w/d)",
@@ -4812,6 +5987,12 @@
        "published": "2026-06-05"
       },
       {
+       "title": "Product Manager – International Energy Retail (m/f/d)",
+       "url": "https://1komma5grad.jobs.personio.de/job/2948905",
+       "loc": "Hamburg",
+       "published": "2026-12-23"
+      },
+      {
        "title": "Product Manager Energy Markets & Flexibility (m/w/d)",
        "url": "https://1komma5grad.jobs.personio.de/job/2869617",
        "loc": "Remote",
@@ -4834,13 +6015,13 @@
     },
     "counts": {
      "design": 0,
-     "engineering": 16,
-     "product": 7,
+     "engineering": 17,
+     "product": 8,
      "data": 0,
-     "other": 310
+     "other": 323
     },
     "source": "personio",
-    "checked": "2026-12-21",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -5237,6 +6418,138 @@
        "data": 0,
        "other": 310
       }
+     },
+     {
+      "date": "2026-12-22",
+      "total": 336,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 17,
+       "product": 7,
+       "data": 0,
+       "other": 312
+      }
+     },
+     {
+      "date": "2026-12-23",
+      "total": 338,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 17,
+       "product": 8,
+       "data": 0,
+       "other": 313
+      }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 344,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 17,
+       "product": 8,
+       "data": 0,
+       "other": 319
+      }
+     },
+     {
+      "date": "2026-12-25",
+      "total": 347,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 17,
+       "product": 8,
+       "data": 0,
+       "other": 322
+      }
+     },
+     {
+      "date": "2026-12-26",
+      "total": 347,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 17,
+       "product": 8,
+       "data": 0,
+       "other": 322
+      }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 347,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 17,
+       "product": 8,
+       "data": 0,
+       "other": 322
+      }
+     },
+     {
+      "date": "2026-12-28",
+      "total": 346,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 17,
+       "product": 8,
+       "data": 0,
+       "other": 321
+      }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 346,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 17,
+       "product": 8,
+       "data": 0,
+       "other": 321
+      }
+     },
+     {
+      "date": "2026-12-30",
+      "total": 348,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 17,
+       "product": 8,
+       "data": 0,
+       "other": 323
+      }
+     },
+     {
+      "date": "2026-12-31",
+      "total": 348,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 17,
+       "product": 8,
+       "data": 0,
+       "other": 323
+      }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 348,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 17,
+       "product": 8,
+       "data": 0,
+       "other": 323
+      }
      }
     ]
    },
@@ -5250,27 +6563,27 @@
      "tag": "other"
     },
     {
-     "title": "1KOMMA5° Sues Brussels Over 35.2 Billion Euro German Power Aid",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdUN1RFd6M2xQdGJPQmw0MEJycGt1NXVmR1hib3RmaDZkYkpUX2pvWktHZUZlVlduZ1BkZ3ljOC1KVkUzejBuSzNmdG5rU1ZLdDQ2Y29KaXJrdm1Tb2k0dENlejZ1cjZtNmVyWTJScEMtMGNXREUzajlzSkVXUU9PaTZodUFYQ3FtWGVQYVVHR0dEckVKQkpRMnNSOVI?oc=5",
-     "source": "n24.com.tr",
-     "sourceUrl": "https://n24.com.tr",
-     "date": "2026-12-17",
-     "tag": "other"
-    },
-    {
      "title": "German unicorn 1KOMMA5° takes legal action against Brussels over alleged discrimination to decentralised solutions",
      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYnR0TnZCSzNfNFdCdE5GVjhZT0JFOUQzNWRRYTR1bW5SaWNQZ3NIc1dZejNXeFJrTFdveWp0ZWVyRVdrTW8weWJmOURoMlI2VURUeXNuMGJOdEFzaFdRZXkxUEhPRzJ2Rmpmc3BGVWpSMHRwYzZobGdJQWdrMnF6YVVZNzh0V0JOalRRNzZkUXZweDU1VDg0eHhLekxPZnFfZFFTUzViZXktOS1DN3dsTkNNMDhIU3RSU0s1REU3ck45emtUQTZoR1dDN2xqWkVXYzd6dTR6T2tRcDlKeGRpX3VfbDV4NFlEVjE4?oc=5",
      "source": "EU-Startups",
      "sourceUrl": "https://www.eu-startups.com",
      "date": "2026-12-15",
      "tag": "funding"
+    },
+    {
+     "title": "1KOMMA5° takes EU to court over Germany’s €35.2B power plant subsidies",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ2NLbVVhaHJqSVZrUE1WczBxUVhJazJDRUFaNzU3ckFSckFPa3FMQUozMXZVZGhqRUwyakl2VlJJT2g0ODVLSlFEZWd5WWlKUUkzWUMwY0pVcjZHbVZ5ZDZFNmdqWndvMXNycF8wVXZUSjZWeWZEYnF4WnVuRUdUUlRINmJmdDJ4NWI2M1JXZnJBMUVFRm9VeU14U1ZmZw?oc=5",
+     "source": "Tech.eu",
+     "sourceUrl": "https://tech.eu",
+     "date": "2026-12-15",
+     "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Sereact": {
    "roles": {
-    "total": 47,
+    "total": 50,
     "design": [
      {
       "title": "Product Designer (m/f/d)",
@@ -5327,10 +6640,10 @@
      "engineering": 5,
      "product": 0,
      "data": 1,
-     "other": 40
+     "other": 43
     },
     "source": "ashby",
-    "checked": "2026-12-21",
+    "checked": "2027-01-01",
     "history": [
      {
       "date": "2026-11-17",
@@ -5727,22 +7040,154 @@
        "data": 1,
        "other": 40
       }
+     },
+     {
+      "date": "2026-12-22",
+      "total": 47,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 1,
+       "other": 40
+      }
+     },
+     {
+      "date": "2026-12-23",
+      "total": 47,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 1,
+       "other": 40
+      }
+     },
+     {
+      "date": "2026-12-24",
+      "total": 49,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 1,
+       "other": 42
+      }
+     },
+     {
+      "date": "2026-12-25",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 1,
+       "other": 43
+      }
+     },
+     {
+      "date": "2026-12-26",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 1,
+       "other": 43
+      }
+     },
+     {
+      "date": "2026-12-27",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 1,
+       "other": 43
+      }
+     },
+     {
+      "date": "2026-12-28",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 1,
+       "other": 43
+      }
+     },
+     {
+      "date": "2026-12-29",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 1,
+       "other": 43
+      }
+     },
+     {
+      "date": "2026-12-30",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 1,
+       "other": 43
+      }
+     },
+     {
+      "date": "2026-12-31",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 1,
+       "other": 43
+      }
+     },
+     {
+      "date": "2027-01-01",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 1,
+       "other": 43
+      }
      }
     ]
    },
    "news": [
     {
-     "title": "Sereact scales AI robots across three Arvato sites in Europe and the U.S.",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRXRhMnIwNlYxZEVIRllPYW9TamtWZTlTT0RoQ2ZnbFlQLVNPNU5nSEVvN2lpY295U2xrYmFpWFJpQmNhaHdJUFFqX0hmY0JEcEpBWWZUbm5LcnhFcUh4VldwcF9QXzhHa0llbTBIai0xWllaOVBkQVlPdFd0RUswN3hCODQ1R1daTU00ZkRVb1RzWEhJLXFDYg?oc=5",
-     "source": "The Robot Report",
-     "sourceUrl": "https://www.therobotreport.com",
-     "date": "2026-12-17",
+     "title": "Sereact – Embodied AI for Robotics, Autonomous Picking & Visual Inventory Checks",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORmh3dk5iWGZsZkdmYzJyM1lPcHJ5eTlUUmVvTkl1eGYteVZPM245V0xSZ3o3R0p1MEN6eXNJY1FSNTdrSUp3NGxTZVotRkxRWWVfWmVMb2F1d0FabENrM2I0bmFQWGl3dlg4SVdrOXB3VEFlU0RZNFFoM09yQVUzdEM3MVdoZzh5RlhQcFFTS1plZ1lScUZhWnZNbDZod0U?oc=5",
+     "source": "quasa.io",
+     "sourceUrl": "https://quasa.io",
+     "date": "2026-12-21",
      "tag": "other"
     },
     {
      "title": "Paxon expands fleet to ten with eight additional AI robots from Sereact",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRDRNcXY5NENRLUEySFg3bW0wZFhFWlNVWVQtd3JJZVdjMGZtM0hlR28tVjFON3ZCZVlxRTM1TVNVX3JOV25nSTV0OFlXU0dzWFZmc083RnItY0w3MjVxYWVmdmdtRXZlYnpnZnU3Y1JmMXJRRFl2SjVxYnlQSXZEbFhCOTh5QzFuY01xYmRmMlZiTjlFeFJpczlPWmE3ZVAxWVpqZWJfOFhpQVZabWZIOXpQZUs2UElZSnZRV3NLWnNIQQ?oc=5",
-     "source": "www.marketscreener.com",
+     "source": "marketscreener.com",
      "sourceUrl": "https://www.marketscreener.com",
      "date": "2026-12-16",
      "tag": "other"
@@ -5756,7 +7201,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Lio": {
    "news": [
@@ -5785,7 +7230,7 @@
      "tag": "hire"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Tendos": {
    "news": [
@@ -5814,7 +7259,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Atira": {
    "news": [
@@ -5835,26 +7280,10 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "ClearOps": {
    "news": [
-    {
-     "title": "Follow-up: How is ClearOps actually doing?",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM3AwbHlrMGFGOHFvejdFd19xTnN1Q1E2N29FR1oxUTNLTFQzWW8xc3l2Rkg4clo1SXI5bWVkMGhWbHVkMVBOZ2ZQajBlY3ZqeFpGdVVtTkpSdmptVnNOVVZqRDJsVEpnbnpfRTh0VW92SFJoN2xlRE5Qc1ZZaExfeFNUVUI?oc=5",
-     "source": "Munich Startup",
-     "sourceUrl": "https://www.munich-startup.de",
-     "date": "2026-07-23",
-     "tag": "other"
-    },
-    {
-     "title": "ClearOps Raises €8.6 Million for AI After Sales Platform",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuVWNUMXlQRVNBYzZIak1YejlZaVdZUnQwMkhEN2hEVGhmQVRieGR1MWc0d0VIcUh2THlrRXdVR0ZlWENRaW1pM3MyUlF5eTZyRUFwQW93U2xSeVRuRzUyT1JSblBsc0R3a2Y0UExzNlVqams?oc=5",
-     "source": "StartupValley",
-     "sourceUrl": "https://startupvalley.news",
-     "date": "2026-05-23",
-     "tag": "funding"
-    },
     {
      "title": "Munich-based ClearOps raises €8.6 million Series A to build AI operating system for industrial after-sales",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWjhwbkM1d1h0QjcwY0lxNlJCdG5ua0lvNEI5VFBjTVFabFQ0Y29JTVRZV2FLSlUzeUYzLXEyRUdxRjQ1SGgyTVJGd0hzeW9HSV9JbTRZZHZJQkwza2l6RzAyV2JBX0FkQzVPLVlwYTJwSlNUZGxydWxJTlFaVjNDTXczamhpdGU1Yk1adEJLbnh6UHQ1bE1fWVlTUDFEQVM2RmVvRlV3S2UzVzZpYUZnWnhxcFpyU01GX3VpNzNZd2d4QzdfeEo5WEItcUZnNkJieFlaUnZXRjFWS1k?oc=5",
@@ -5864,7 +7293,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Causa Prima": {
    "news": [
@@ -5893,10 +7322,18 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Lanes & Planes": {
    "news": [
+    {
+     "title": "Veit Blumschein - Co-founder and CEO, Lanes & Planes",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FelNBeWZZUFZzTVYxb2JfbWdMalNRRi12b2pkRk5RTGdIMGxnSEhFOXZIU0MxM0FseC1TTmlzWktNSHJEc2xqUEtnQQ?oc=5",
+     "source": "yespress.io",
+     "sourceUrl": "https://yespress.io",
+     "date": "2026-12-31",
+     "tag": "other"
+    },
     {
      "title": "Lanes & Planes appoints first CFO",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeVA3Z2F0NU5QQkNzeUFQd296RmJzT0JhbVkydllkUFNvU3U0YXdhVk9xWW5hYXl5T1puZnZQZGViUGlwVVdfWEwwTnhFZTNYdTJLQVN4UFlIVTNsTC1rOTdQbmNhT2JEVjlnZVFyOUhEdE9BY3JNSkpwdU1qQUYwemhYWEpYN1V1TXN2RA?oc=5",
@@ -5906,26 +7343,18 @@
      "tag": "hire"
     },
     {
-     "title": "Lanes & Planes Secures Double-digit Million Euro Financing From BBVA to Fuel Growth",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWUVxS3BPSk40RUtGNGZSdFAtV1E5ajVGZHVGek1rRkE0TVZYdTdzN3c5OVdZWTNqN1c1LUhEUkFDRmNhSW9MdjNMdExYcUpnLVJFUk40ZmlNX0VoQ0pzemVUeURGcEtaMGdGV3A2YkRmVnZoWHZsNWc5aEs0MG5vTklMNjlhNGF0SDNla2RVWkhlSHZ2OU5kaGk2QTdfM09SMDlxU2dnTllqMUd4c3Nickh5YWNZM0d4?oc=5",
-     "source": "BBVA",
-     "sourceUrl": "https://www.bbva.com",
-     "date": "2026-01-29",
+     "title": "Lanes & Planes closes Series B",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51bGFrcERPU2U5em9DQ1NQRnRhUHNlUGtFaV9ZU1E3NVZsaGFqaHNrR1kzQlNNaXhJY2M0ZkVDaGtIMEc3N0lYaEFxT19WVUhvSFNkMmZ3NU9hZmRFMzJrbW1NTVpLalRPTXhTQ3RPYUxfNndw?oc=5",
+     "source": "Munich Startup",
+     "sourceUrl": "https://www.munich-startup.de",
+     "date": "2026-07-21",
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Secfix": {
    "news": [
-    {
-     "title": "Secfix lands $12m to automate European compliance",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY01ocldmSXRwZzFtTEF6ZldqdUUwWHhUbExSQmdBR0JIQUhYNkh6eFE0WXdPTGpEQzJPc3NIQTdNNFpQYWVSQVN4MTJJX0tUOFZEWlZiRy1QSk11cy1rZjBDWFJfOHkyMjJpWm1aMnVGUmFsRnF4WVpUNVJuMy1PRDlnNTduRVlKZlc0?oc=5",
-     "source": "FinTech Global",
-     "sourceUrl": "https://fintech.global",
-     "date": "2026-02-26",
-     "tag": "funding"
-    },
     {
      "title": "Secfix raises $12M Series A to build end-to-end security compliance platform",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcU13bHVkVlJFTk9RVXJfLXV2SDRLM0h2bENIQXFrUzgyQThkbXBEaExTbnVGeWhaZVZWUl9yR0FuNjVocU1xQTl6eXhfaEVzTUM3YzNOalNhUmpJWlR1V0pMVXpTX09Hei1HSDFPNTRHNVhuTlhIMU1DQUk1TkJOUHBQWDNJNUpKMHZQNkhmNEhJaUQzd1NZb0t5NTlieFUzdlN0UVF3?oc=5",
@@ -5943,7 +7372,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Voiceline": {
    "roles": {
@@ -5954,10 +7383,18 @@
     "history": []
    },
    "news": [],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Sinpex": {
    "news": [
+    {
+     "title": "Sinpex expands its management team",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NZEtZQjNxci10UTJJbWJZYlREV0o5Z1hOR1QweFNnSHFUcFBBQXlfLUd5NW9pd0RjZnpkejZhYjFGWEJhXzZlRjRKdS11YU5nVWFZMThQQ2hQajJITDFjQkpWVlVTeWxIeWtKbURIdi1RcklaTmhPTVBneWc?oc=5",
+     "source": "Munich Startup",
+     "sourceUrl": "https://www.munich-startup.de",
+     "date": "2026-07-23",
+     "tag": "other"
+    },
     {
      "title": "Sinpex Raises €10M to Scale AI KYB Across Europe",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CaXlhZXFmaThFczZ3Yzcwdms0XzhCZUlwbmp6WU1qcXNBYzZSV0prVGJOeDRyZ2ZzRktRdVU4VVNkd3R1MTQ5N1M0U0xpQzR1WkxVMTdQd05wN1pQaUZ3elFiODR2WkI5LXAzVVczVFJyNUJXZDk4ZkwxdHB3Zw?oc=5",
@@ -5975,22 +7412,14 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Rencore": {
    "news": [],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Elevatry": {
    "news": [
-    {
-     "title": "AI Startup Elevatry Secures €3 Million for Strategic Procurement",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcHBIcGx2aWlVY3dWOFVGa21odTUzWEtkSm10ZTFsMi00T2tTTGxGak5RclU3aFFGbmJGMnpTcGpST0RRN0lzNTdBNWlBendxcE1HbjJHUFNMUlNVWnBoazIydV9CSWdFZTdFejRfR2ZqNkVHSGJ5bnR4MUNLc19JaGdQeGJlSTJhVnVLcE9mOTZySHQzRDQ1SGZ4c3NLUGRCOERrVQ?oc=5",
-     "source": "Munich Startup",
-     "sourceUrl": "https://www.munich-startup.de",
-     "date": "2026-11-13",
-     "tag": "funding"
-    },
     {
      "title": "H&Z Management Consulting invests in German strategic procurement startup Elevatry",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeXd3YW8xQk9wek5qS095Mi1tVmtjRVZnQXY3RUUyYnltamdhamxUX3F0amgtVFdxNWpFTTZudmU1VDBWdV81UWNhbUduS0NlYlZ1dHFmQ0doTlhJd3FuMWVWSnh3RHlPR2xjY1ppZENsTkVwdDhzS1QxR1Y3UVhVM2tyQUJVajVQR1JRY1NwODBZX2xRQVRTN0NjWVZSUFp1YXlaN29sNnJDSnNmTURCcTRBOXZSRGRUdFI40gHAAUFVX3lxTE9NQ185UHVkS2Iya1hSN0RnRXI4Ni0xR09GdnNHT1RaYy01aW9JdF9wWlkwRXE4SXJPMTBSU2F3WGw4ZmFtZmdmbU4wXzA1R1kxMFI0MVB6LVhaX3FKZkZKQU1aQmJQbkEyU3VMTjJ6d2NDaXFTcUVqNzJUeXFUcTkweFliX1FYYTJzUjNBaHA5SkVaZ1JXY3RCSDMzYVR3VnFhd1dzYk1KbDlxeF9WX0lWQ18wQTY2bkdWdXQ4dFhuRw?oc=5",
@@ -6008,10 +7437,26 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Interloom": {
    "news": [
+    {
+     "title": "AI startup Interloom completes $16.5 million financing, led by DN Capital",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeFBxQWk1UnQwM0NzOWhZTmp6bUxjOV9ncEp3VDFuWEhNSjdPNVNaLW5hVjkwNGZ4dUdJZjF3cmx1NGJaTjZobDR5emtadUY3c2JMNjNJbS0yWU5DenhtdkthbGNKZmhkeUtBdEN5aUpXUlNTR0lVWEJYeVVJNWpVUXd1eUxIRjczZlE0Sl8zb2FlREpxRlBpUnBDdVFhUWpXblIzaWxFa29kdDA1V0k0?oc=5",
+     "source": "WEEX",
+     "sourceUrl": "https://www.weex.com",
+     "date": "2026-12-28",
+     "tag": "funding"
+    },
+    {
+     "title": "Osborne Clarke advises Air Street Capital on seed investment in Interloom’s enterprise AI memory platform",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbEthSzczdVd1VE1TN0lnZVFkQlhxeDlGZWd0aVl4QUowM24yaERiOHR5VlZTNXNZbV9tTC05bWdqTTZLcnpWamhvRUNEUFdxLWh4ZDhzSkJISXNxNDNMdjBTV0Z4S2F3TTdvOUlPaHpQeUo2WjFGY3dIXzU5d2JrR1JZS2hOZXBBd2pFS29GT0tybWRqQXFKS0Z5MURJWWsxNmJlQ1pEMG9lRFJsYUpwYkNWZ05PSjcxTEFnclBqZHIzdw?oc=5",
+     "source": "Osborne Clarke",
+     "sourceUrl": "https://www.osborneclarke.com",
+     "date": "2026-04-28",
+     "tag": "funding"
+    },
     {
      "title": "Exclusive: Interloom, which wants to solve AI agents' 'tacit knowledge' problem, raises $16.5 million in VC funding",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWjRsSmNmQ3M4clY5alRPV1VSZVNrazQ5U3BwTWlGQzBtVHpHOXV6QnQxNDAyOGo4N2M2YXBQT1k5cjItbVBxUnkxWTRlTWh4S1pXbm9CbEZoN1FwMXM4blAzeE5HY2ZySGlGVFRwWUdTTW1icFdnRVo3aEFJdm5IYkdmWC14WkVQUndFTWpB?oc=5",
@@ -6019,21 +7464,13 @@
      "sourceUrl": "https://fortune.com",
      "date": "2026-03-23",
      "tag": "funding"
-    },
-    {
-     "title": "German startup Interloom lands €14.2 million Seed funding for AI agent knowledge infrastructure",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaDZoLW5WZEFsRXRRU3lkUW9XUWRXNndMRzRjTURkNmc4Z09ycXFRVHJrRHVxYmFacDFJdUpZNmotUXZBa3k3NG1vcWZTaFA2Q2dyQmhHMC1HN1otTkM4RFdMYTBCX1AwNXRad1c2V3NlVms1OWhJRXlwcXhUeFBWZHdWREk5X0ZVeENqQ0JwVENNRS1NSkxVcjNjYmRhdDgwLWdnWkNlRDZZZmk1cXVOaU10NFY0VExtcmxfNHJ3M1dxT2VxNEJsT21qQXM?oc=5",
-     "source": "EU-Startups",
-     "sourceUrl": "https://www.eu-startups.com",
-     "date": "2026-03-23",
-     "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Finn": {
    "news": [],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "NavVis": {
    "news": [
@@ -6050,30 +7487,22 @@
      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAwUjBYanFWdkwyZzNjaEE1Q1ktbjNKeHRuczA1OHVnYTBqQW15ZVdvaTAtWlZjcUF5OVFiVjJZUEZqN2RzTWpjNllIRFQ?oc=5",
      "source": "yespress.io",
      "sourceUrl": "https://yespress.io",
-     "date": "2026-10-28",
+     "date": "2026-11-15",
      "tag": "other"
     },
     {
-     "title": "NavVis Announces Miami and Tampa, Florida IN TOWN Events Featuring NavVis CLX and VLX4",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeUg4cXpMN283X29ETUdnUmtxNUhtb09OcG01OWhkTnZwaTF2SmNEek1Hai00YXN2N0F2RnZ3U25TZ21BQnRjaERmNDFhUGVlS1piZjNkWG9vT1ZQTzgtaXBhVzdjNUFWanNpeXV4cklndGtzSVRjSDlzMWxjMUl2MlVOMDlkaENxS1I1M0RMaUpLajd0N0U2dWpDZ1haSzJ2dmhNTG1NX0xKOFF2OW9NVVdnVHVkRjVBQW4yc2swVVhVNHJJc1E?oc=5",
-     "source": "EIN News",
-     "sourceUrl": "https://www.einnews.com",
-     "date": "2026-09-29",
-     "tag": "other"
+     "title": "NavVis introduces agile handheld capture device for reliable as-built data at scale",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGpCOXM1WHVQaDdzdUxCZ0tZZ0hEbHF5QnFwU0t1ckdFa2RPcVdKeEM4Rm5EMjFKZGd4S1d6eGY0RDd2ZUxFaV9iNzZVNzJ2bHd5c1VJdmNKdnhnaVRhMU5vWU54NWxlNW45UV9nZGgwOW1HVjdoUFFmZDh4aG12eFRiRHhoUy1hcFJ0d2lIWkhSYkFEWTZGOTJVTVFkM1JKeGNwQ0cyNFVBdExudzExaXZvQlA5SnZ6Wk9aSHAzTQ?oc=5",
+     "source": "GIM International",
+     "sourceUrl": "https://www.gim-international.com",
+     "date": "2026-09-10",
+     "tag": "launch"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Limehome": {
    "news": [
-    {
-     "title": "Neue Standorte in sieben Ländern: Limehome setzt auf Sylt und Spanien",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOazhNdnAzX0czbC1RVm9CRzYyNmZiaGptUkFlUTdnV1gxR0d6TzlUcUJlX2VDYWZwZ1d0NGtOZHlab0stcm5xaXhlY1draTl3VnRjMFFTVzdnakxmM3NRYS14YThDZ3F4T2ZyWE0telNiZUpsYnhyUC1NWTlXRkZWS2JXR3lnXzVpRlJOc0Fib1VIQ05PeHA3WFlfTWxQcUo3alRkby1RU0tHeHZVemhfVWJUd2s4LWs?oc=5",
-     "source": "FVW",
-     "sourceUrl": "https://www.fvw.de",
-     "date": "2026-12-10",
-     "tag": "other"
-    },
     {
      "title": "Conversion: Limehome bringt Serviced Apartments in Frankfurter Bürohaus",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQks4VTZZWW0zU2plTVFkY2dGU3dNMG56dTVIQmJJSTFlbk5wdFlENmF4Ukp2eXpEamxkOVBTZlFHd3lFR1JWSUdsNFU2TGNhWU9tVGE0TXNCTk14N0RFZ3c3Q3pHNkszeEgzQzBNZjdrb05XMVFqWnhEN08tMmlJNm1ORFE4LXNmVFY1YkRldzJpUE9FaWxTN1U3MG9KUVJGVnhXeDNNemFGekRsZDNVUkhPeG0?oc=5",
@@ -6089,9 +7518,17 @@
      "sourceUrl": "https://assetphysics.com",
      "date": "2026-10-22",
      "tag": "other"
+    },
+    {
+     "title": "Limehome signs first lease with Aroundtown in Frankfurt",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa3pDTlJIanNnOTdMa2RibEh5SEtQQ0Vsa3hhVk05OFNlbE1Ndm16Z0w4QXhoWkJqWnhqRWZLejdvZWdFTzRtQUpIZTZuZHctcERqZkVCMGlxVHJTZkw1T2xPMS11N29ZaE9HM1NtNjFMYVRuUnlYUG5raVM3bzFKaG5JNXg?oc=5",
+     "source": "Serviced Apartment News",
+     "sourceUrl": "https://servicedapartmentnews.com",
+     "date": "2026-08-28",
+     "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Microagi": {
    "news": [
@@ -6104,7 +7541,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Entrix": {
    "news": [
@@ -6117,23 +7554,23 @@
      "tag": "other"
     },
     {
-     "title": "Energy tech startup Entrix closes funding round",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUGFNQ0J4aXpOSWZmS0tBWDhPRE52ZkItYW04Ym5OQ3c2cDRUNHc2YzVfdlFLZldUQ1FLQkhMOVZxQkFWdHA0Y2ZVNmJqSi1HODlqaUFCY0FnOFltSzNFTVdTVGpLMk8xemZCa3kydzRHWE9sM2VJZnZaV1JlQnZOcjFXN3dvNXMxSVVnSDJB?oc=5",
-     "source": "Munich Startup",
-     "sourceUrl": "https://www.munich-startup.de",
-     "date": "2026-07-21",
-     "tag": "funding"
-    },
-    {
      "title": "Entrix to optimize 8.8 MW battery storage project in Poland",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeDV3a3EyX3VGbWFldS1xZ2o3RFBzY25ldWFkbmZOSzBqOFZEbW83eFdEemJ1VUxHZkhKREFXM05VeWdqOWo5bHBZbnRyd2FpdXphdlUwd0dfVHlndF9pTTVGYUdzMGYyMjJYYWdHVjlJX3VxUWJtaG1DY0xrZWZKaWp3NWxYRUhNYXJ3cnEteWxuTEt3ak94SQ?oc=5",
      "source": "ESS News",
      "sourceUrl": "https://www.ess-news.com",
      "date": "2026-07-21",
      "tag": "other"
+    },
+    {
+     "title": "EU Roundup: Flower-ENGIE and Entrix-DRI battery deals",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZGUzR3B5VjY0YzZ2UFJmRzF6WjBZM1MwTVRfV0ZtdUcyNHlPX1VvVzNJbkd5bUJ1cUNDdWl0RU9lZERtVUg4OGYyQXVFQUFXTU53MDhhUHUtZmNaaFpkT1Q5LWF1QW1lVjAzSzlUR2p1LXQwcjQ0S0s5X2t6d3hBbklGSXdxQl9QS0NUZFluWEFQVHowVThXZm1abDhya04zNnlOVHlFTFgzRkE0eDFhUDZ0UmJrdURQdy1yZC1UcnZaRkdCN3Rldmh0OF9wbXpKYU9MUkZYaWFaRGRnXzk0VQ?oc=5",
+     "source": "Energy-Storage.News",
+     "sourceUrl": "https://www.energy-storage.news",
+     "date": "2026-06-23",
+     "tag": "other"
     }
    ],
-   "newsChecked": "2026-12-21"
+   "newsChecked": "2027-01-01"
   },
   "Twaice": {},
   "Allo": {},
