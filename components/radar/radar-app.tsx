@@ -216,8 +216,8 @@ export function RadarApp() {
         <div className="flex flex-col gap-2 border-t border-[var(--front-rule)] pt-8">
           <h2 className="front-section-title">All companies</h2>
           <p className="text-sm text-muted-foreground">
-            {RADAR.length} on the radar and {BACKGROUND.length} in the background (no round date, hidden by the default
-            filter). Click a row for details. Status, follow-ups and notes are saved in this browser only.
+            {RADAR.length} on the radar and {BACKGROUND.length} in the background (a topic far from the profile
+            or no round date, hidden by the default filter). Click a row for details. Status, follow-ups and notes are saved in this browser only.
             Export them to a file to keep a copy or move them to another browser.
           </p>
         </div>

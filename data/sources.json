@@ -424,6 +424,77 @@
    "careers": null,
    "linkedin": null,
    "news": null
+  },
+  "Playbook": {
+   "site": null,
+   "careers": null,
+   "linkedin": null,
+   "news": {
+    "name": "Playbook",
+    "require": [
+     "pharma",
+     "Operating Memory",
+     "Heal Capital"
+    ]
+   }
+  },
+  "BEO": {
+   "site": null,
+   "careers": null,
+   "linkedin": null,
+   "news": {
+    "name": "BEO",
+    "require": [
+     "battery",
+     "Co-Power",
+     "QED"
+    ]
+   }
+  },
+  "enmacc": {
+   "site": null,
+   "careers": null,
+   "linkedin": null,
+   "news": {
+    "name": "enmacc",
+    "require": []
+   }
+  },
+  "simpleclub": {
+   "site": null,
+   "careers": null,
+   "linkedin": null,
+   "news": {
+    "name": "simpleclub",
+    "require": []
+   }
+  },
+  "Syn2core": {
+   "site": null,
+   "careers": null,
+   "linkedin": null,
+   "news": {
+    "name": "Syn2core",
+    "require": []
+   }
+  },
+  "Fintavo": {
+   "site": null,
+   "careers": null,
+   "linkedin": null,
+   "news": {
+    "name": "Fintavo",
+    "require": []
+   }
+  },
+  "Vetaion": {
+   "site": null,
+   "careers": null,
+   "linkedin": null,
+   "news": {
+    "name": "Vetaion",
+    "require": []
+   }
   }
  }
 }

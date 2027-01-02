@@ -54,7 +54,7 @@ The rules live in `lib/radar.ts`. Gaps in the data stay `[TBC]`; nothing is esti
 
 ## Data
 
-- `data/companies.json`: 39 companies (23 on the radar, 16 in the background without a round date). The rounds are from public sources, researched on 15.11.2026. Amounts are in the round's currency.
+- `data/companies.json`: 46 companies (37 on the radar, 9 in the background: a topic far from the profile, or no round date). The rounds are from public sources, last researched on 24.12.2026. Rounds added or checked since then link to the report they come from (`round_url`). Amounts are in the round's currency.
 - `data/feed.json`: open roles and news, refreshed daily:
   - **Roles** come from the public [Ashby posting API](https://developers.ashbyhq.com/) and Personio XML feeds. They are sorted into families by the job-title rules in `lib/role-family.mjs`.
   - **News** comes from Google News RSS and always links to the original source. A company's name has to appear as a whole word; names that are also common words need a context word too. Where a name is too ambiguous, there is no news (`[TBC]`).
