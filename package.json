@@ -18,6 +18,7 @@
     "start": "node scripts/serve-out.mjs",
     "typecheck": "tsc --noEmit",
     "lint": "eslint",
+    "test": "node --experimental-strip-types --test lib/*.test.mjs",
     "cost-guard": "node scripts/cost-guard.mjs",
     "test:e2e": "playwright test"
   },

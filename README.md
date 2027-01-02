@@ -50,7 +50,7 @@ The chance is points out of 100, not money (money is the bubble size). Five fact
 
 On the page, **How chance works** next to the chart and the ⓘ in the Chance column show the same table.
 
-The rules live in `lib/radar.ts`. Gaps in the data stay `[TBC]`; nothing is estimated to fill them.
+The rules live in `lib/radar.ts`. The groups (Apply, Role open, Warm intro, Background) follow the roles open in the latest snapshot: when a design role closes, the company moves to Warm intro. That rule is in `lib/group.ts`, with tests in `pnpm test`. Gaps in the data stay `[TBC]`; nothing is estimated to fill them.
 
 ## Data
 
