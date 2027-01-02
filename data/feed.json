@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "companies": {
   "n8n": {
    "roles": {
@@ -105,7 +105,7 @@
      "other": 65
     },
     "source": "ashby",
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "history": [
      {
       "date": "2026-11-17",
@@ -634,10 +634,30 @@
        "data": 0,
        "other": 65
       }
+     },
+     {
+      "date": "2027-01-02",
+      "total": 79,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 7,
+       "product": 5,
+       "data": 0,
+       "other": 65
+      }
      }
     ]
    },
    "news": [
+    {
+     "title": "Builders & Brews: n8n Mini Hackathon | Udaipur",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV3lIWWViTnJscHlvUlllN21XZDZHSURwa2thcEJtX0owcmQ0cjdFZF8xR2xWc0lWeXpLSHg1LUlBVG8wRXVKUkxMTlFRbEZCX3VIQUpVcHYzd2huNHZlRWk2T0VzclVjS1FhZ3B3RlplMEI5M05vMzRqUVg2YlpkX0tjeDVfZW9iZFFGUDZDUmJSUnRaYTROV3RqMTV3ZV9ib0tfODJXWTBNUjhqVXlzd2piQQ?oc=5",
+     "source": "Superpower Daily",
+     "sourceUrl": "https://superpowerdaily.com",
+     "date": "2027-01-01",
+     "tag": "other"
+    },
     {
      "title": "The company behind n8n built an AI assistant that doesn't need workflows",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVkpXQ1hCOTVaZjl0MjRpcF83cUN3TWdXRUNlc212c0tOYlMzc1RFdVZ4aFExclcwZ2pEeDRUNUlLTHF1cFdXMWZuQWtrN3M4VlczWWFMLUFMZkpmYkZOb3pkNHVnVDVBNjEyMjJvcWI2VGhHSlM4aXVBaVNuemVoejEtQU5sLTdQNTVVQlQ2bjJMekZjekk4STgwVVpQcVk?oc=5",
@@ -653,17 +673,9 @@
      "sourceUrl": "https://superpowerdaily.com",
      "date": "2026-12-26",
      "tag": "other"
-    },
-    {
-     "title": "n8n fixes CVE-2026-159204, a secret leak in AI nodes",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSWJQM3huMTBZNlpEQTk0ZTF6YWMyUEVHLThQTUttSkdWNjJOUVBMSEkzdFd4bzVpdWRuSXJ0SFphekJucGNzd1U5MEgtQVlqQk5JbEp3dXk2M2M0MWJtVGFUN3Z1MzltY1VPcWdqSG54cGY5NVNraE90T0E0R0lxYm55WUM1NXBvRjB1YXpZYmR6T25pVG1hZUl5WlVIaFJ4?oc=5",
-     "source": "Observatorio Blockchain",
-     "sourceUrl": "https://observatorioblockchain.com",
-     "date": "2026-12-25",
-     "tag": "other"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Synthesia": {
    "roles": {
@@ -701,7 +713,7 @@
      "other": 11
     },
     "source": "ashby",
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "history": [
      {
       "date": "2026-11-17",
@@ -1230,6 +1242,18 @@
        "data": 0,
        "other": 11
       }
+     },
+     {
+      "date": "2027-01-02",
+      "total": 14,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 11
+      }
      }
     ]
    },
@@ -1259,7 +1283,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Parloa": {
    "roles": {
@@ -1322,7 +1346,7 @@
      "other": 18
     },
     "source": "ashby",
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "history": [
      {
       "date": "2026-11-17",
@@ -1851,6 +1875,18 @@
        "data": 0,
        "other": 18
       }
+     },
+     {
+      "date": "2027-01-02",
+      "total": 25,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 6,
+       "product": 1,
+       "data": 0,
+       "other": 18
+      }
      }
     ]
    },
@@ -1880,7 +1916,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Lovable": {
    "roles": {
@@ -2143,7 +2179,7 @@
      "other": 32
     },
     "source": "ashby",
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "history": [
      {
       "date": "2026-11-17",
@@ -2672,6 +2708,18 @@
        "data": 7,
        "other": 32
       }
+     },
+     {
+      "date": "2027-01-02",
+      "total": 72,
+      "design": 2,
+      "counts": {
+       "design": 2,
+       "engineering": 27,
+       "product": 4,
+       "data": 7,
+       "other": 32
+      }
      }
     ]
    },
@@ -2701,7 +2749,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Moss": {
    "roles": {
@@ -2731,7 +2779,7 @@
       {
        "title": "Head of Engineering (f/m/d)",
        "url": "https://jobs.ashbyhq.com/moss/285befa2-ad9e-4106-801a-593b73ef0cce",
-       "loc": "Berlin",
+       "loc": "Warsaw",
        "published": "2026-10-27"
       },
       {
@@ -2758,7 +2806,7 @@
      "other": 23
     },
     "source": "ashby",
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "history": [
      {
       "date": "2026-11-17",
@@ -3287,11 +3335,23 @@
        "data": 0,
        "other": 23
       }
+     },
+     {
+      "date": "2027-01-02",
+      "total": 29,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 0,
+       "other": 23
+      }
      }
     ]
    },
    "news": [],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Langdock": {
    "roles": {
@@ -3336,7 +3396,7 @@
      "other": 2
     },
     "source": "ashby",
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "history": [
      {
       "date": "2026-11-17",
@@ -3865,6 +3925,18 @@
        "data": 0,
        "other": 2
       }
+     },
+     {
+      "date": "2027-01-02",
+      "total": 6,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 3,
+       "product": 0,
+       "data": 0,
+       "other": 2
+      }
      }
     ]
    },
@@ -3894,7 +3966,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Pennylane": {
    "roles": {
@@ -4006,7 +4078,7 @@
      "other": 183
     },
     "source": "ashby",
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "history": [
      {
       "date": "2026-11-17",
@@ -4535,6 +4607,18 @@
        "data": 0,
        "other": 183
       }
+     },
+     {
+      "date": "2027-01-02",
+      "total": 198,
+      "design": 5,
+      "counts": {
+       "design": 5,
+       "engineering": 7,
+       "product": 3,
+       "data": 0,
+       "other": 183
+      }
      }
     ]
    },
@@ -4564,7 +4648,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Skalar": {
    "roles": {
@@ -4623,7 +4707,7 @@
      "other": 9
     },
     "source": "ashby",
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "history": [
      {
       "date": "2026-11-17",
@@ -5152,6 +5236,18 @@
        "data": 2,
        "other": 9
       }
+     },
+     {
+      "date": "2027-01-02",
+      "total": 15,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 2,
+       "product": 1,
+       "data": 2,
+       "other": 9
+      }
      }
     ]
    },
@@ -5173,7 +5269,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Avelios Medical": {
    "roles": {
@@ -5292,7 +5388,7 @@
      "other": 35
     },
     "source": "ashby",
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "history": [
      {
       "date": "2026-11-17",
@@ -5821,6 +5917,18 @@
        "data": 2,
        "other": 35
       }
+     },
+     {
+      "date": "2027-01-02",
+      "total": 51,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 9,
+       "product": 4,
+       "data": 2,
+       "other": 35
+      }
      }
     ]
    },
@@ -5850,7 +5958,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "1KOMMA5°": {
    "roles": {
@@ -6021,7 +6129,7 @@
      "other": 323
     },
     "source": "personio",
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "history": [
      {
       "date": "2026-11-17",
@@ -6550,6 +6658,18 @@
        "data": 0,
        "other": 323
       }
+     },
+     {
+      "date": "2027-01-02",
+      "total": 348,
+      "design": 0,
+      "counts": {
+       "design": 0,
+       "engineering": 17,
+       "product": 8,
+       "data": 0,
+       "other": 323
+      }
      }
     ]
    },
@@ -6579,7 +6699,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Sereact": {
    "roles": {
@@ -6643,7 +6763,7 @@
      "other": 43
     },
     "source": "ashby",
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "history": [
      {
       "date": "2026-11-17",
@@ -7172,6 +7292,18 @@
        "data": 1,
        "other": 43
       }
+     },
+     {
+      "date": "2027-01-02",
+      "total": 50,
+      "design": 1,
+      "counts": {
+       "design": 1,
+       "engineering": 5,
+       "product": 0,
+       "data": 1,
+       "other": 43
+      }
      }
     ]
    },
@@ -7201,7 +7333,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Lio": {
    "news": [
@@ -7230,7 +7362,7 @@
      "tag": "hire"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Tendos": {
    "news": [
@@ -7259,7 +7391,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Atira": {
    "news": [
@@ -7280,7 +7412,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "ClearOps": {
    "news": [
@@ -7293,10 +7425,18 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Causa Prima": {
    "news": [
+    {
+     "title": "Causa Prima Raises $20M—Its AI Network Still Needs Both Sides",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONmJmNGZWa1NtLVJUNnVOUzRaR3hQWmIya0EwWnl0MUJ4OXVEVlA3eVpYODFrX2VVNmZFQlZqMWpmQ3Q2UTM4NHAzVmZGbnk0elM0MndGSFdBZ194S0p0b2JYTTNIR0w1N2tORTBCc2Y2bFJ5U0xXNDhwU3llS2FVT0VXMUIyNTF6c0ZiREFB?oc=5",
+     "source": "quasa.io",
+     "sourceUrl": "https://quasa.io",
+     "date": "2026-10-16",
+     "tag": "funding"
+    },
     {
      "title": "Causa Prima Raises $20M to Expand US Operations, Deploy AI Agents for B2B Payments",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZW16UnhoOWcwU2oyOUdxUnd5cDFaY214ZDBaMm1rUk93RDA0WmRvek1xZDVFMDQzUFFWSi1XYWM3dUdaUkZlODdOUUJMRUtRYkVmdEZjalpCSTFSdXZYQjI2ZUd1eEFZYTNHVXJYcVNLLVUxTl93TGhHTXJpZmc3SWdkYndlQTZRWUxIZlh1NXBMRUJSREZXZk5pNHloUENvRlk2cnFrYnVwNjlGOTZIUkFyOGhMSENWRG4w?oc=5",
@@ -7312,17 +7452,9 @@
      "sourceUrl": "https://fintech.global",
      "date": "2026-10-14",
      "tag": "funding"
-    },
-    {
-     "title": "Startup Causa Prima raises $20 million to tackle billing disputes with AI agents",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONms3WE94ejlPZGFmQ3JpaE1kZ1JOdGRpRmJEdFh2UTRreENHM2hnY1lGajh6WEVYdmxLbzVQZTJBTEh2QjdkbnBaOFQ1elctRzlmUm05YWx2MnUyWkZSbUFuLTNkY3BjTWpyNW96eVJhV19OdEVheXVQQWJ6THhOWXVFczlHdWRGX1RLR3dqSDd0ZVk?oc=5",
-     "source": "Fortune",
-     "sourceUrl": "https://fortune.com",
-     "date": "2026-10-13",
-     "tag": "funding"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Lanes & Planes": {
    "news": [
@@ -7351,7 +7483,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Secfix": {
    "news": [
@@ -7362,17 +7494,9 @@
      "sourceUrl": "https://tech.eu",
      "date": "2026-02-25",
      "tag": "funding"
-    },
-    {
-     "title": "Secfix raises $12M to cut compliance work 90% for European SMBs",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0tqTmYtWHJpV3JldEs3OG51czJNbk9hVy1INWI2cWNmVXZGMkxZS25NbEdsODItYW9hdDk5VU5jN2RGd29DTU5sWHJPdERPdm1mbjBScXFKSUZfMVoyTDM4bG1iS0I2Z09TTlQ3ZW0wSnc1X2U2S1p4TEFtQkdDNno2YUdXN0FCXzBMWTFENnJnTEhK?oc=5",
-     "source": "Tech Funding News",
-     "sourceUrl": "https://techfundingnews.com",
-     "date": "2026-02-25",
-     "tag": "funding"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Voiceline": {
    "roles": {
@@ -7382,8 +7506,17 @@
     "total": null,
     "history": []
    },
-   "news": [],
-   "newsChecked": "2027-01-01"
+   "news": [
+    {
+     "title": "Voiceline: AI assistance for field sales",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOFpEcVNVUWxvZjVSRDUzclc5Q1I1eUdKVE9vMzZFS1ltaEtxQjUxZ1RnT0toWk1UWFdPbmVHOUVsRkZmSU5BdmtrWDh0WWMwdzZ4aG5TQWNkZDM2TlZYN3NuTUlPcGhSWnlsSThWc3pIWXRKc05oM05VX2xMNjNob3BYbw?oc=5",
+     "source": "Munich Startup",
+     "sourceUrl": "https://www.munich-startup.de",
+     "date": "2026-07-18",
+     "tag": "other"
+    }
+   ],
+   "newsChecked": "2027-01-02"
   },
   "Sinpex": {
    "news": [
@@ -7412,11 +7545,11 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Rencore": {
    "news": [],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Elevatry": {
    "news": [
@@ -7437,7 +7570,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Interloom": {
    "news": [
@@ -7466,11 +7599,11 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Finn": {
    "news": [],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "NavVis": {
    "news": [
@@ -7499,7 +7632,7 @@
      "tag": "launch"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Limehome": {
    "news": [
@@ -7528,7 +7661,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Microagi": {
    "news": [
@@ -7541,7 +7674,7 @@
      "tag": "funding"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Entrix": {
    "news": [
@@ -7570,7 +7703,7 @@
      "tag": "other"
     }
    ],
-   "newsChecked": "2027-01-01"
+   "newsChecked": "2027-01-02"
   },
   "Twaice": {},
   "Allo": {},
